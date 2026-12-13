@@ -82,3 +82,5 @@ theorem proof_CH00679 : verifyFinding (.modalContradiction ⟨"CH00679", "5 work
 theorem proof_CH00680 : verifyFinding (.modalContradiction ⟨"CH00680", "5/25 working days", "5/25 calendar days"⟩) = true := by decide
 theorem proof_CH00681 : verifyFinding (.modalContradiction ⟨"CH00681", "25 working days", "25 calendar days"⟩) = true := by decide
 theorem proof_CH00682 : verifyFinding (.modalContradiction ⟨"CH00682", "280 working days", "280 calendar days"⟩) = true := by decide
+theorem proof_CH00683 : verifyFinding (.modalContradiction ⟨"CH00683", "4 months", "4 years"⟩) = true := by decide
+theorem proof_CH00684 : verifyFinding (.modalContradiction ⟨"CH00684", "15 working days", "15 calendar days"⟩) = true := by decide

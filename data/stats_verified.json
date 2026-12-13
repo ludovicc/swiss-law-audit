@@ -1,12 +1,12 @@
 {
   "audit_date": "2026-12-09",
   "elapsed_s": 94.3,
-  "total_verified": 556,
+  "total_verified": 558,
   "dropped_quality": {
     "ref_nonexistent_article": 3
   },
   "dropped_dead_url": 0,
-  "live_url_verified_count": 496,
+  "live_url_verified_count": 498,
   "by_type": {
     "ref_repealed_act": 190,
     "ref_repealed_article": 116,
@@ -15,20 +15,20 @@
     "multilingual_divergence": 55,
     "repeated_word": 85,
     "impossible_date": 2,
-    "trilingual_numeric_contradiction": 32,
+    "trilingual_numeric_contradiction": 34,
     "trilingual_modal_contradiction": 9,
     "broken_ingress": 4
   },
   "by_scope": {
-    "federal": 252,
-    "cantonal": 304
+    "federal": 253,
+    "cantonal": 305
   },
   "by_confidence": {
-    "certo": 397,
+    "certo": 399,
     "probabile": 159
   },
   "by_domain": {
-    "State, People & Authorities": 72,
+    "State, People & Authorities": 74,
     "Private Law, Civil Procedure & Enforcement": 51,
     "Criminal Law, Criminal Procedure & Execution": 35,
     "Education, Science & Culture": 71,
@@ -43,8 +43,8 @@
   "by_lang": {
     "de": 357,
     "fr": 126,
-    "it": 49,
-    "fr/de": 8,
+    "it": 50,
+    "fr/de": 9,
     "de/fr": 16
   },
   "durations": {
@@ -286,14 +286,14 @@
       "name": "Fribourg / Freiburg",
       "active_acts": 811,
       "articles": 41198,
-      "errors_total": 18,
+      "errors_total": 19,
       "by_type": {
         "ref_repealed_act": 1,
         "ref_repealed_article": 4,
         "ref_nonexistent_article": 2,
         "multilingual_divergence": 4,
         "repeated_word": 3,
-        "trilingual_numeric_contradiction": 3,
+        "trilingual_numeric_contradiction": 4,
         "trilingual_modal_contradiction": 1
       },
       "sources": {
@@ -632,9 +632,9 @@
       "total": 2
     },
     "trilingual_numeric_contradiction": {
-      "federal": 25,
-      "cantonal": 7,
-      "total": 32
+      "federal": 26,
+      "cantonal": 8,
+      "total": 34
     },
     "trilingual_modal_contradiction": {
       "federal": 8,
@@ -656,17 +656,17 @@
   },
   "lean_verification": {
     "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
-    "total_findings": 556,
-    "proved_theorems": 556,
+    "total_findings": 558,
+    "proved_theorems": 558,
     "failed_batches": [],
     "batch_files": 4,
     "elapsed_s": 6.2
   },
   "precision_audit": {
     "reviewer_model": "grok-3-mini",
-    "total_audited": 176,
-    "total_confirmed": 160,
-    "overall_precision_pct": 90.9,
+    "total_audited": 178,
+    "total_confirmed": 162,
+    "overall_precision_pct": 91,
     "by_class": [
       {
         "error_type": "impossible_date",
@@ -719,9 +719,9 @@
       },
       {
         "error_type": "trilingual_numeric_contradiction",
-        "published_total": 32,
-        "audited": 32,
-        "confirmed": 32,
+        "published_total": 34,
+        "audited": 34,
+        "confirmed": 34,
         "precision_pct": 100
       },
       {
