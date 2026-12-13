@@ -1,14 +1,14 @@
 {
   "audit_date": "2026-12-09",
   "elapsed_s": 94.3,
-  "total_verified": 665,
+  "total_verified": 540,
   "dropped_quality": {
     "ref_nonexistent_article": 3
   },
   "dropped_dead_url": 0,
-  "live_url_verified_count": 604,
+  "live_url_verified_count": 480,
   "by_type": {
-    "ref_repealed_act": 315,
+    "ref_repealed_act": 190,
     "ref_repealed_article": 116,
     "ref_nonexistent_article": 59,
     "ref_future_break": 4,
@@ -21,28 +21,28 @@
   },
   "by_scope": {
     "federal": 237,
-    "cantonal": 428
+    "cantonal": 303
   },
   "by_confidence": {
-    "certo": 506,
+    "certo": 381,
     "probabile": 159
   },
   "by_domain": {
-    "State, People & Authorities": 94,
-    "Private Law, Civil Procedure & Enforcement": 55,
-    "Criminal Law, Criminal Procedure & Execution": 49,
-    "Education, Science & Culture": 89,
-    "National Defense": 31,
+    "State, People & Authorities": 67,
+    "Private Law, Civil Procedure & Enforcement": 51,
+    "Criminal Law, Criminal Procedure & Execution": 34,
+    "Education, Science & Culture": 70,
+    "National Defense": 29,
     "Finance & Taxation": 46,
-    "Public Works, Energy & Transport": 89,
-    "Health, Labor & Social Security": 126,
-    "Economy & Technical Cooperation": 79,
+    "Public Works, Energy & Transport": 75,
+    "Health, Labor & Social Security": 91,
+    "Economy & Technical Cooperation": 70,
     "Cantonal Systematic (RSG)": 1,
     "Other": 6
   },
   "by_lang": {
-    "de": 357,
-    "fr": 240,
+    "de": 356,
+    "fr": 116,
     "it": 45,
     "fr/de": 7,
     "de/fr": 16
@@ -194,25 +194,6 @@
   "cantons_covered": 26,
   "canton_breakdown": [
     {
-      "canton": "FR",
-      "name": "Fribourg / Freiburg",
-      "active_acts": 811,
-      "articles": 41198,
-      "errors_total": 141,
-      "by_type": {
-        "ref_repealed_act": 125,
-        "ref_repealed_article": 4,
-        "ref_nonexistent_article": 2,
-        "multilingual_divergence": 4,
-        "repeated_word": 3,
-        "trilingual_numeric_contradiction": 3
-      },
-      "sources": {
-        "lexwork_json": 1434,
-        "lexwork_pdf": 188
-      }
-    },
-    {
       "canton": "JU",
       "name": "Jura",
       "active_acts": 855,
@@ -298,6 +279,25 @@
       },
       "sources": {
         "lexfind_pdf": 430
+      }
+    },
+    {
+      "canton": "FR",
+      "name": "Fribourg / Freiburg",
+      "active_acts": 811,
+      "articles": 41198,
+      "errors_total": 17,
+      "by_type": {
+        "ref_repealed_act": 1,
+        "ref_repealed_article": 4,
+        "ref_nonexistent_article": 2,
+        "multilingual_divergence": 4,
+        "repeated_word": 3,
+        "trilingual_numeric_contradiction": 3
+      },
+      "sources": {
+        "lexwork_json": 1434,
+        "lexwork_pdf": 188
       }
     },
     {
@@ -464,21 +464,6 @@
       }
     },
     {
-      "canton": "AG",
-      "name": "Aargau",
-      "active_acts": 463,
-      "articles": 11247,
-      "errors_total": 6,
-      "by_type": {
-        "ref_repealed_act": 2,
-        "ref_repealed_article": 4
-      },
-      "sources": {
-        "lexwork_json": 399,
-        "lexwork_pdf": 64
-      }
-    },
-    {
       "canton": "AI",
       "name": "Appenzell Innerrhoden",
       "active_acts": 421,
@@ -508,6 +493,21 @@
       "sources": {
         "lexwork_json": 482,
         "lexwork_pdf": 7
+      }
+    },
+    {
+      "canton": "AG",
+      "name": "Aargau",
+      "active_acts": 463,
+      "articles": 11247,
+      "errors_total": 5,
+      "by_type": {
+        "ref_repealed_act": 1,
+        "ref_repealed_article": 4
+      },
+      "sources": {
+        "lexwork_json": 399,
+        "lexwork_pdf": 64
       }
     },
     {
@@ -597,8 +597,8 @@
   "by_type_scope": {
     "ref_repealed_act": {
       "federal": 38,
-      "cantonal": 277,
-      "total": 315
+      "cantonal": 152,
+      "total": 190
     },
     "ref_repealed_article": {
       "federal": 57,
@@ -650,13 +650,13 @@
     "paragraph_level_repealed": 41,
     "fed_to_fed_repealed_acts": 38,
     "cant_to_fed_repealed_acts": 143,
-    "cant_to_cant_repealed_acts": 134,
+    "cant_to_cant_repealed_acts": 9,
     "cantons_with_findings": 26
   },
   "lean_verification": {
     "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
-    "total_findings": 665,
-    "proved_theorems": 665,
+    "total_findings": 540,
+    "proved_theorems": 540,
     "failed_batches": [],
     "batch_files": 4,
     "elapsed_s": 6.2
@@ -697,7 +697,7 @@
       },
       {
         "error_type": "ref_repealed_act",
-        "published_total": 315,
+        "published_total": 190,
         "audited": 25,
         "confirmed": 16,
         "precision_pct": 64

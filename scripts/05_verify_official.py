@@ -157,6 +157,24 @@ def passes_quality_filter(f: dict) -> bool:
         rdate = f.get("repeal_date") or ""
         if rdate and rdate > "2026-12-09":
             return False
+        # Exclude cantonal-to-cantonal abrogation/amendment schedules (numbered/lettered lists of abrogated or modified acts)
+        if ex.get("cross_level") == "cantonal_to_cantonal":
+            if re.search(
+                r"(?:sont abrogé|est abrogé|est retirée des publications|est dénoncée|sont modifi|est modifi|"
+                r"werden aufgehoben|wird aufgehoben|werden wie folgt geändert|sind aufgehoben|abrogation|"
+                r"aufhebung bisherigen|änderung bisherigen|modification du droit)",
+                quote,
+                re.I,
+            ):
+                return False
+            if re.search(
+                r"(?:^|\s|;)\s*(?:[a-z]\)|[0-9]{1,2}\.)\s+(?:la loi|l'arrêté|l'ordonnance|le règlement|le décret|"
+                r"la convention|la décision|ordonnance|loi|das Gesetz|die Verordnung|der Beschluss|das Reglement|"
+                r"Gesetz über)\s+(?:du|vom|über|des)\s+",
+                quote,
+                re.I,
+            ):
+                return False
         return True
 
     return True
