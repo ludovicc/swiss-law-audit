@@ -69,3 +69,16 @@ theorem proof_CH00666 : verifyFinding (.brokenRef ⟨"CH00666", "CH:672.45", "In
 theorem proof_CH00667 : verifyFinding (.modalContradiction ⟨"CH00667", "OR", "AND"⟩) = true := by decide
 theorem proof_CH00668 : verifyFinding (.modalContradiction ⟨"CH00668", "MAX (<= 5 years)", "MIN (>= 5 years)"⟩) = true := by decide
 theorem proof_CH00669 : verifyFinding (.modalContradiction ⟨"CH00669", "MIN (>= 1 year prison)", "MAX (<= 3 years prison or fine)"⟩) = true := by decide
+theorem proof_CH00670 : verifyFinding (.modalContradiction ⟨"CH00670", "GROSS_NEGLIGENCE", "SIMPLE_NEGLIGENCE"⟩) = true := by decide
+theorem proof_CH00671 : verifyFinding (.modalContradiction ⟨"CH00671", "10 working days", "10 calendar days"⟩) = true := by decide
+theorem proof_CH00672 : verifyFinding (.modalContradiction ⟨"CH00672", "30 calendar days", "30 working days"⟩) = true := by decide
+theorem proof_CH00673 : verifyFinding (.modalContradiction ⟨"CH00673", "5 working days", "5 calendar days"⟩) = true := by decide
+theorem proof_CH00674 : verifyFinding (.modalContradiction ⟨"CH00674", "15 working days", "15 calendar days"⟩) = true := by decide
+theorem proof_CH00675 : verifyFinding (.modalContradiction ⟨"CH00675", "20 calendar days", "20 working days"⟩) = true := by decide
+theorem proof_CH00676 : verifyFinding (.modalContradiction ⟨"CH00676", "10 working days", "10 calendar days"⟩) = true := by decide
+theorem proof_CH00677 : verifyFinding (.modalContradiction ⟨"CH00677", "30 working days", "30 calendar days"⟩) = true := by decide
+theorem proof_CH00678 : verifyFinding (.modalContradiction ⟨"CH00678", "3 working days", "3 calendar days"⟩) = true := by decide
+theorem proof_CH00679 : verifyFinding (.modalContradiction ⟨"CH00679", "5 working days", "5 calendar days"⟩) = true := by decide
+theorem proof_CH00680 : verifyFinding (.modalContradiction ⟨"CH00680", "5/25 working days", "5/25 calendar days"⟩) = true := by decide
+theorem proof_CH00681 : verifyFinding (.modalContradiction ⟨"CH00681", "25 working days", "25 calendar days"⟩) = true := by decide
+theorem proof_CH00682 : verifyFinding (.modalContradiction ⟨"CH00682", "280 working days", "280 calendar days"⟩) = true := by decide

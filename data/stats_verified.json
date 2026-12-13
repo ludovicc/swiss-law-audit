@@ -1,12 +1,12 @@
 {
   "audit_date": "2026-12-09",
   "elapsed_s": 94.3,
-  "total_verified": 543,
+  "total_verified": 556,
   "dropped_quality": {
     "ref_nonexistent_article": 3
   },
   "dropped_dead_url": 0,
-  "live_url_verified_count": 483,
+  "live_url_verified_count": 496,
   "by_type": {
     "ref_repealed_act": 190,
     "ref_repealed_article": 116,
@@ -15,35 +15,35 @@
     "multilingual_divergence": 55,
     "repeated_word": 85,
     "impossible_date": 2,
-    "trilingual_numeric_contradiction": 20,
-    "trilingual_modal_contradiction": 8,
+    "trilingual_numeric_contradiction": 32,
+    "trilingual_modal_contradiction": 9,
     "broken_ingress": 4
   },
   "by_scope": {
-    "federal": 239,
+    "federal": 252,
     "cantonal": 304
   },
   "by_confidence": {
-    "certo": 384,
+    "certo": 397,
     "probabile": 159
   },
   "by_domain": {
-    "State, People & Authorities": 68,
+    "State, People & Authorities": 72,
     "Private Law, Civil Procedure & Enforcement": 51,
     "Criminal Law, Criminal Procedure & Execution": 35,
-    "Education, Science & Culture": 70,
-    "National Defense": 29,
-    "Finance & Taxation": 46,
-    "Public Works, Energy & Transport": 75,
-    "Health, Labor & Social Security": 91,
-    "Economy & Technical Cooperation": 71,
+    "Education, Science & Culture": 71,
+    "National Defense": 30,
+    "Finance & Taxation": 47,
+    "Public Works, Energy & Transport": 78,
+    "Health, Labor & Social Security": 92,
+    "Economy & Technical Cooperation": 73,
     "Cantonal Systematic (RSG)": 1,
     "Other": 6
   },
   "by_lang": {
-    "de": 356,
-    "fr": 117,
-    "it": 46,
+    "de": 357,
+    "fr": 126,
+    "it": 49,
     "fr/de": 8,
     "de/fr": 16
   },
@@ -632,14 +632,14 @@
       "total": 2
     },
     "trilingual_numeric_contradiction": {
-      "federal": 13,
+      "federal": 25,
       "cantonal": 7,
-      "total": 20
+      "total": 32
     },
     "trilingual_modal_contradiction": {
-      "federal": 7,
+      "federal": 8,
       "cantonal": 1,
-      "total": 8
+      "total": 9
     },
     "broken_ingress": {
       "federal": 4,
@@ -656,17 +656,17 @@
   },
   "lean_verification": {
     "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
-    "total_findings": 543,
-    "proved_theorems": 543,
+    "total_findings": 556,
+    "proved_theorems": 556,
     "failed_batches": [],
     "batch_files": 4,
     "elapsed_s": 6.2
   },
   "precision_audit": {
     "reviewer_model": "grok-3-mini",
-    "total_audited": 163,
-    "total_confirmed": 147,
-    "overall_precision_pct": 90.2,
+    "total_audited": 176,
+    "total_confirmed": 160,
+    "overall_precision_pct": 90.9,
     "by_class": [
       {
         "error_type": "impossible_date",
@@ -719,16 +719,16 @@
       },
       {
         "error_type": "trilingual_numeric_contradiction",
-        "published_total": 20,
-        "audited": 20,
-        "confirmed": 20,
+        "published_total": 32,
+        "audited": 32,
+        "confirmed": 32,
         "precision_pct": 100
       },
       {
         "error_type": "trilingual_modal_contradiction",
-        "published_total": 8,
-        "audited": 8,
-        "confirmed": 8,
+        "published_total": 9,
+        "audited": 9,
+        "confirmed": 9,
         "precision_pct": 100
       },
       {
