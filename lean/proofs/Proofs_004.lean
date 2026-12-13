@@ -68,3 +68,4 @@ theorem proof_CH00665 : verifyFinding (.brokenRef ⟨"CH00665", "CH:641.912.21",
 theorem proof_CH00666 : verifyFinding (.brokenRef ⟨"CH00666", "CH:672.45", "Ingress", "672.4", none, (.repealed ⟨2026, 7, 1⟩), ⟨2026, 12, 12⟩, false⟩) = true := by decide
 theorem proof_CH00667 : verifyFinding (.modalContradiction ⟨"CH00667", "OR", "AND"⟩) = true := by decide
 theorem proof_CH00668 : verifyFinding (.modalContradiction ⟨"CH00668", "MAX (<= 5 years)", "MIN (>= 5 years)"⟩) = true := by decide
+theorem proof_CH00669 : verifyFinding (.modalContradiction ⟨"CH00669", "MIN (>= 1 year prison)", "MAX (<= 3 years prison or fine)"⟩) = true := by decide

@@ -15872,5 +15872,39 @@
     "target_url_http": 200,
     "verified_official": true,
     "verification_method": "Official LexWork bilingual JSON (FR/DE) + manual verbatim verification"
+  },
+  {
+    "error_type": "trilingual_modal_contradiction",
+    "scope": "federal",
+    "jurisdiction": "CH",
+    "lang": "it",
+    "source_sr": "321.0",
+    "source_title": "Militärstrafgesetz (MStG)",
+    "source_url": "https://www.fedlex.admin.ch/eli/cc/43/359_375_369/it#art_162",
+    "source_art": "Art. 162 Abs. 1",
+    "target_sr": "321.0",
+    "target_title": "Militärstrafgesetz (MStG)",
+    "target_url": "https://www.fedlex.admin.ch/eli/cc/43/359_375_369/de#art_162",
+    "target_art": "Minimum >= 1 year prison (DE/FR) vs Maximum <= 3 years prison or fine (IT)",
+    "repeal_date": "",
+    "repeal_note": "",
+    "broken_days": null,
+    "quote": "[DE] Wer vorsätzlich und in verbrecherischer Absicht durch Sprengstoffe oder giftige Gase Leib und Leben von Menschen oder fremdes Eigentum in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft. | [FR] Quiconque, intentionnellement et dans un dessein délictueux, au moyen d’explosifs ou de gaz toxiques, expose à un danger la vie ou l’intégrité corporelle des personnes ou la propriété d’autrui, est puni d’une peine privative de liberté d’un an au moins. | [IT] Chiunque, intenzionalmente e per fine delittuoso, mette in pericolo la vita o l’integrità delle persone o la proprietà altrui con materie esplosive o gas velenosi, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.",
+    "explanation": "In SR 321.0 (Art. 162 Abs. 1, Military Criminal Code / MStG), intentionally endangering human life or property with explosives or poison gas carries a minimum of 1 year prison (1 to 20 years) in DE and FR, whereas IT flips the bound into a maximum of 3 years prison or a monetary fine (\"sino a tre anni o con una pena pecuniaria\").",
+    "confidence": "certo",
+    "extra": {
+      "outlier_lang": "it",
+      "modality_majority": "MIN (>= 1 year prison)",
+      "modality_outlier": "MAX (<= 3 years prison or fine)",
+      "consolidation_date": "2026-06-08"
+    },
+    "id": "CH00669",
+    "domain": "Criminal Law, Criminal Procedure & Execution",
+    "source_url_http": 200,
+    "target_url_http": 200,
+    "verified_official": true,
+    "verification_method": "Fedlex Akoma Ntoso XML (DE/FR/IT synced) + manual verbatim verification",
+    "as_cite": "",
+    "oc_url": ""
   }
 ]
