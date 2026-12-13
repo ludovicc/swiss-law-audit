@@ -313,8 +313,8 @@ INDEX_HTML = """<!DOCTYPE html>
     </div>
     <div class="card">
       <div class="kpi-sub">Audited Precision &amp; 95% CI</div>
-      <div class="kpi-val">90.0%</div>
-      <div class="kpi-sub">144/160 audited · Est. 55–2,155 broken refs</div>
+      <div class="kpi-val">91.0%</div>
+      <div class="kpi-sub">162/178 audited · Est. 55–2,155 broken refs</div>
     </div>
     <div class="card">
       <div class="kpi-sub">Formal Lean 4 Proofs</div>
@@ -467,7 +467,7 @@ INDEX_HTML = """<!DOCTYPE html>
         <h2>Annotated Flagship Examples — One Per Defect Class</h2>
         <p class="kpi-sub">Every example below is live-verified on its official government portal and formally proved in Lean 4.</p>
       </div>
-      <a class="btn" href="report.html#precision">See Independent Precision Audit (90.0%) &rarr;</a>
+      <a class="btn" href="report.html#precision">See Independent Precision Audit (91.0%) &rarr;</a>
     </div>
     <div id="showcase-grid" class="showcase-grid"></div>
   </section>
@@ -505,7 +505,7 @@ INDEX_HTML = """<!DOCTYPE html>
             <tr><td><strong>Verified Errors</strong></td><td>1,658 (1,054 certain)</td><td>558 (399 certain)</td></tr>
             <tr><td><strong>Median Age (National)</strong></td><td>12.8 years</td><td>7.9 years (Federal CH)</td></tr>
             <tr><td><strong>Median Age (Sub-national)</strong></td><td>Regional</td><td>11.9 years (Cantonal)</td></tr>
-            <tr><td><strong>Audited Precision</strong></td><td>Published per class</td><td>90.0% (144/160 audited)</td></tr>
+            <tr><td><strong>Audited Precision</strong></td><td>Published per class</td><td>91.0% (162/178 audited)</td></tr>
             <tr><td><strong>Estimated Broken Refs</strong></td><td>~19,000–25,000 (95% CI)</td><td>55–2,155 (95% Wilson CI)</td></tr>
             <tr><td><strong>Multilingual Checks</strong></td><td>N/A</td><td>55 ref + 34 numeric/deadline + 9 modal/logic</td></tr>
             <tr><td><strong>Formal Prover</strong></td><td>Lean (1,658/1,658)</td><td>Lean 4.36.0 (558/558)</td></tr>
@@ -575,8 +575,8 @@ INDEX_HTML = """<!DOCTYPE html>
       <select id="f-jur"><option value="">All 27 Jurisdictions</option></select>
       <select id="f-conf">
         <option value="">All Certainty Grades</option>
-        <option value="certo">Certain — XML/JSON (506)</option>
-        <option value="probabile">Probable — PDF/HTML (160)</option>
+        <option value="certo">Certain — XML/JSON (399)</option>
+        <option value="probabile">Probable — PDF/HTML (159)</option>
       </select>
     </div>
     <div id="rows-list" class="rows-list"></div>
@@ -1184,7 +1184,7 @@ REPORT_HTML = f"""<!DOCTYPE html>
       </table>
     </div>
     <div class="callout" style="margin-top:12px;">
-      <strong>Interpretation &amp; Caveat:</strong> The lone sample hit (<code>BE 910.1 Art. 1</code>, citing repealed federal ordinances <code>SR 914.1</code> and <code>SR 916.350.1</code>) implies a conservative lower-bound 95% Wilson CI of <strong>55 – 2,155</strong> broken-reference articles nationwide — squarely bracketing our <strong>494</strong> directly verified reference findings (315 repealed acts + 116 repealed articles/paragraphs + 59 non-existent articles + 4 future breaks). Because this grounded audit excludes implicit prose citations (e.g., <em>"das vorgenannte Gesetz"</em>) and unindexed cantonal&rarr;cantonal repeals in PDF-only cantons, the true defect count including implicit citations is higher — yet still an order of magnitude cleaner than Italy's ~19,000–25,000 estimate, reflecting the rigor of Switzerland's Systematic Compilation (SR / Fedlex) and LexWork editorial platforms.
+      <strong>Interpretation &amp; Caveat:</strong> The lone sample hit (<code>BE 910.1 Art. 1</code>, citing repealed federal ordinances <code>SR 914.1</code> and <code>SR 916.350.1</code>) implies a conservative lower-bound 95% Wilson CI of <strong>55 – 2,155</strong> broken-reference articles nationwide — squarely bracketing our <strong>369</strong> directly verified reference findings (190 repealed acts + 116 repealed articles/paragraphs + 59 non-existent articles + 4 future breaks). Because this grounded audit excludes implicit prose citations (e.g., <em>"das vorgenannte Gesetz"</em>) and unindexed cantonal&rarr;cantonal repeals in PDF-only cantons, the true defect count including implicit citations is higher — yet still an order of magnitude cleaner than Italy's ~19,000–25,000 estimate, reflecting the rigor of Switzerland's Systematic Compilation (SR / Fedlex) and LexWork editorial platforms.
     </div>
   </section>
 
