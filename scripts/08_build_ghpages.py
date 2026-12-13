@@ -326,7 +326,7 @@ INDEX_HTML = """<!DOCTYPE html>
   <section id="main-findings" class="card">
     <div>
       <h2>Main Findings</h2>
-      <p class="kpi-sub">Six standout defects proved in Lean 4 — from 5× multilingual legal contradictions to impossible calendar dates.</p>
+      <p class="kpi-sub">Nine standout defects proved in Lean 4 — from 5× multilingual legal contradictions to impossible calendar dates.</p>
     </div>
     <div class="comic-grid">
       <div class="comic-bubble">
