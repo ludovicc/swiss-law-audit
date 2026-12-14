@@ -445,29 +445,46 @@
   <section id="municipal-pilot" class="card">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
       <div>
-        <h2>Municipal Pilot — Zürich, Biel/Bienne, Winterthur &amp; Luzern (1,084 Acts · 13 Findings)</h2>
-        <p class="kpi-sub">Exploratory city-level scan of major Swiss municipalities (Stadt Zürich <em>Amtliche Sammlung</em> PDFs + open LexWork JSON APIs on <code>*.tlex.ch</code>; Basel is already covered under Canton <code>BS</code>, covering 5 of Switzerland's 10 largest cities). Kept separate from the 568-finding Federal + 26-Canton census.</p>
+        <h2>Municipal Pilot — 8 Major Swiss Cities (1,528 Acts · 18 Findings)</h2>
+        <p class="kpi-sub">City-level scan across all three linguistic regions (Zürich, Biel/Bienne, Fribourg, Winterthur, Lugano, Lausanne, Luzern &amp; Genève; Basel is already covered under Canton <code>BS</code>, covering 8 of Switzerland's 10 largest cities). Kept separate from the 568-finding Federal + 26-Canton census.</p>
       </div>
-      <span class="badge">Pilot · 14,883 Articles · Live Verified</span>
+      <span class="badge">Pilot · 22,172 Articles · Live Verified</span>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-bottom:14px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px;">
       <div class="callout">
         <div class="kpi-sub">Zürich (<code>stadt-zuerich.ch</code> · DE)</div>
-        <div class="mono" style="font-size:18px;font-weight:700;">8 findings <span class="muted" style="font-size:12px;">/ 621 acts · 6,828 arts</span></div>
+        <div class="mono" style="font-size:17px;font-weight:700;">8 findings <span class="muted" style="font-size:12px;">/ 621 acts · 6,828 arts</span></div>
       </div>
       <div class="callout">
         <div class="kpi-sub">Biel/Bienne (<code>biel-bienne.tlex.ch</code> · DE/FR)</div>
-        <div class="mono" style="font-size:18px;font-weight:700;">4 findings <span class="muted" style="font-size:12px;">/ 150 acts · 2,169 arts</span></div>
+        <div class="mono" style="font-size:17px;font-weight:700;">4 findings <span class="muted" style="font-size:12px;">/ 150 acts · 2,169 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Fribourg (<code>ville-fribourg.ch</code> · DE/FR)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">4 findings <span class="muted" style="font-size:12px;">/ 107 acts · 1,702 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Lugano (<code>lugano.ch</code> · IT)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">1 finding <span class="muted" style="font-size:12px;">/ 122 acts · 2,352 arts</span></div>
       </div>
       <div class="callout">
         <div class="kpi-sub">Winterthur (<code>winterthur.tlex.ch</code> · DE)</div>
-        <div class="mono" style="font-size:18px;font-weight:700;">1 finding <span class="muted" style="font-size:12px;">/ 150 acts · 3,157 arts</span></div>
+        <div class="mono" style="font-size:17px;font-weight:700;">1 finding <span class="muted" style="font-size:12px;">/ 150 acts · 3,157 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Lausanne (<code>lausanne.ch</code> · FR)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 193 acts · 2,790 arts</span></div>
       </div>
       <div class="callout">
         <div class="kpi-sub">Luzern (<code>luzern.tlex.ch</code> · DE)</div>
-        <div class="mono" style="font-size:18px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 163 acts · 2,729 arts</span></div>
+        <div class="mono" style="font-size:17px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 163 acts · 2,729 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Genève (<code>geneve.ch</code> · FR · 22/249 live*)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 22 acts · 445 arts</span></div>
       </div>
     </div>
+    <p class="kpi-sub" style="margin:-4px 0 12px 0;">*Note on Genève: 227 of 249 municipal regulation links on <code>geneve.ch</code> returned HTTP 500 during the crawl; only the 22 live PDFs could be audited.</p>
     <div style="overflow-x:auto;">
       <table>
         <thead>
@@ -480,6 +497,41 @@
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><strong>Lugano</strong></td>
+            <td><span class="badge">Impossible Date</span></td>
+            <td class="mono">4.5 · Heating Control</td>
+            <td><em>Ordinanza municipale sulle tasse per il controllo degli impianti di combustione</em>: defines two heating seasons as running <em>“dal 1° ottobre di un anno al <strong>31 settembre</strong> di 2 anni successivi”</em> — September only has 30 days.</td>
+            <td><a href="https://www.lugano.ch/law/16176696/4-5-Ordinanza-municipale-sulle-tasse-per-il-controllo-degli-impianti-di-combustione-alimentati-con-olio-e-gas-e-potenza-termica-pari-o-inferiore-a-1-MW-legna-con-potenza-termica-pari-o-inferiore-a-70-kW-del-3-ottobre-2019" target="_blank" rel="noopener">IT &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Fribourg</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">300.16 · Déballage (FR)</td>
+            <td><em>Directives pour le déballage temporaire</em>: cites the <strong>1969 Federal Poisons Act (RS 813.0)</strong> — <strong>repealed on 1 August 2005</strong> (over 20 years ago; replaced by ChemG, RS 813.1).</td>
+            <td><a href="https://www.ville-fribourg.ch/reglements-tarifs/300-16" target="_blank" rel="noopener">FR &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Fribourg</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">300.16 · Déballage (FR)</td>
+            <td><em>Directives pour le déballage temporaire</em>: cites the <strong>1923 Federal Lotteries Act (RS 935.51)</strong> — <strong>repealed on 1 January 2019</strong> (replaced by the 2017 Gambling Act, LJAr).</td>
+            <td><a href="https://www.ville-fribourg.ch/reglements-tarifs/300-16" target="_blank" rel="noopener">FR &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Fribourg</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">300.16 · Déballage (FR)</td>
+            <td><em>Directives pour le déballage temporaire</em>: cites the <strong>2001 Medical Devices Ordinance (RS 812.213)</strong> — <strong>repealed on 26 May 2021</strong> (replaced by the 2020 ODim).</td>
+            <td><a href="https://www.ville-fribourg.ch/reglements-tarifs/300-16" target="_blank" rel="noopener">FR &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Fribourg</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">300.16 · Wanderlager (DE)</td>
+            <td><em>Richtlinien für befristete Wanderlager</em>: cites the <strong>1998 Federal Egg Ordinance (SR 916.371)</strong> — <strong>repealed on 1 January 2004</strong> (22 years ago; replaced by the 2003 EiV).</td>
+            <td><a href="https://www.ville-fribourg.ch/de/reglemente-tarife/300-16" target="_blank" rel="noopener">DE &nearr;</a></td>
+          </tr>
           <tr>
             <td><strong>Zürich</strong></td>
             <td><span class="badge">Repealed Municipal Act</span></td>
