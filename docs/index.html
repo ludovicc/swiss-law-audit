@@ -445,12 +445,16 @@
   <section id="municipal-pilot" class="card">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
       <div>
-        <h2>Municipal Pilot — Biel/Bienne, Winterthur &amp; Luzern (463 Acts · 5 Findings)</h2>
-        <p class="kpi-sub">Exploratory city-level scan of major Swiss municipalities with open LexWork JSON APIs (<code>*.tlex.ch</code>; Basel is already covered under Canton <code>BS</code>). Kept separate from the 568-finding Federal + 26-Canton census.</p>
+        <h2>Municipal Pilot — Zürich, Biel/Bienne, Winterthur &amp; Luzern (1,084 Acts · 13 Findings)</h2>
+        <p class="kpi-sub">Exploratory city-level scan of major Swiss municipalities (Stadt Zürich <em>Amtliche Sammlung</em> PDFs + open LexWork JSON APIs on <code>*.tlex.ch</code>; Basel is already covered under Canton <code>BS</code>, covering 5 of Switzerland's 10 largest cities). Kept separate from the 568-finding Federal + 26-Canton census.</p>
       </div>
-      <span class="badge">Pilot · 8,055 Articles · Live Verified</span>
+      <span class="badge">Pilot · 14,883 Articles · Live Verified</span>
     </div>
-    <div class="three-col" style="margin-bottom:14px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-bottom:14px;">
+      <div class="callout">
+        <div class="kpi-sub">Zürich (<code>stadt-zuerich.ch</code> · DE)</div>
+        <div class="mono" style="font-size:18px;font-weight:700;">8 findings <span class="muted" style="font-size:12px;">/ 621 acts · 6,828 arts</span></div>
+      </div>
       <div class="callout">
         <div class="kpi-sub">Biel/Bienne (<code>biel-bienne.tlex.ch</code> · DE/FR)</div>
         <div class="mono" style="font-size:18px;font-weight:700;">4 findings <span class="muted" style="font-size:12px;">/ 150 acts · 2,169 arts</span></div>
@@ -471,11 +475,67 @@
             <th>City</th>
             <th>Defect Class</th>
             <th>Statute &amp; Article</th>
-            <th>Verified Contradiction / Typo</th>
+            <th>Verified Defect / Contradiction</th>
             <th>Official Text</th>
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Repealed Municipal Act</span></td>
+            <td class="mono">AS 551.135 · Ziff. 3405.00</td>
+            <td><em>Gemeinderechtliches Ordnungsbussenverfahren</em>: active police fine schedule still enforces <strong>CHF 80 fines</strong> under <strong>AS 935.460</strong> (<em>Taxiverordnung</em>) and <strong>AS 935.461</strong> (<em>AB Taxiverordnung</em>) — both <strong>repealed on 1 January 2026</strong>.</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/5/551/551_135.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Wrong / Repealed SR</span></td>
+            <td class="mono">AS 551.135 · Fn. 5 &amp; 7</td>
+            <td><em>Gemeinderechtliches Ordnungsbussenverfahren</em>: cites the 2016 federal Fixed-Penalty Fines Act as <strong>SR 741.03</strong> (the repealed 1970 OBG) instead of <strong>SR 314.1</strong>.</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/5/551/551_135.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">AS 520.100 · Rechtsgrundlagen</td>
+            <td><em>Gebührenordnung Amt für baulichen Zivilschutz</em>: cites as its federal legal basis <strong>SR 520.21</strong> (1978 civil protection construction ordinance), <strong>repealed on 1 January 2004</strong> (22 years ago).</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/5/520/100.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">AS 732.319 · Art. 2 Abs. 1 &amp; Fn. 4</td>
+            <td><em>Tarif Rückvergütung Effizienzbonus (ewz)</em>: cites the repealed 1998 federal Energy Act (<em>SR 730.0</em>) and <strong>repealed Energy Ordinance (SR 730.1)</strong> — both repealed on 1 January 2018 (replaced by <strong>SR 730.01</strong>).</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/7/732/319.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Repealed Municipal Act</span></td>
+            <td class="mono">AS 704.100 · Anhang (20-StZH)</td>
+            <td><em>Städtisches Geoinformationsreglement (StGeoIR)</em>: active geodata catalog cites <strong>AS 935.460 Art. 18</strong> (<em>Taxiverordnung</em>, repealed 1 January 2026) as legal basis for taxi stands.</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/7/704/100.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Repealed Municipal Act</span></td>
+            <td class="mono">AS 681.160 · Fn. 1</td>
+            <td><em>Gebührenordnung im Bereich der Glücksspiele</em>: cites <strong>AS 172.110</strong> (<em>STRB DGA</em>), <strong>repealed on 31 December 2021</strong> (replaced by <em>ROAB</em>, AS 172.101).</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/6/681/160.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">AS 236.821 · Fn. 2</td>
+            <td><em>Reglement Videoüberwachung Liegenschaften</em>: cites the <strong>repealed 1992 federal Data Protection Act</strong> (<em>DSG vom 19. Juni 1992, SR 235.1</em>, repealed 1 September 2023).</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/2/236/821.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Zürich</strong></td>
+            <td><span class="badge">Non-Existent SR</span></td>
+            <td class="mono">AS 551.131 · Fn. 7</td>
+            <td><em>Verordnung über den Einsatz von Bodycams bei der Stadtpolizei</em>: cites <strong>SR 312</strong> (non-existent number; the 2007 Swiss Criminal Procedure Code is <strong>SR 312.0</strong>).</td>
+            <td><a href="https://www.stadt-zuerich.ch/de/politik-und-verwaltung/politik-und-recht/amtliche-sammlung/5/551/131.html" target="_blank" rel="noopener">AS &nearr;</a></td>
+          </tr>
           <tr>
             <td><strong>Biel/Bienne</strong></td>
             <td><span class="badge">Bilingual Monetary</span></td>
