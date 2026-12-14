@@ -548,12 +548,12 @@ INDEX_HTML = """<!DOCTYPE html>
   <section id="municipal-pilot" class="card">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
       <div>
-        <h2>Municipal Pilot — 8 Major Swiss Cities (1,528 Acts · 18 Findings)</h2>
-        <p class="kpi-sub">City-level scan across all three linguistic regions (Zürich, Biel/Bienne, Fribourg, Winterthur, Lugano, Lausanne, Luzern &amp; Genève; Basel is already covered under Canton <code>BS</code>, covering 8 of Switzerland's 10 largest cities). Kept separate from the 568-finding Federal + 26-Canton census.</p>
+        <h2>Municipal Pilot — 11 Major Swiss Cities (2,005 Acts · 21 Findings)</h2>
+        <p class="kpi-sub">City-level scan across all three linguistic regions covering <strong>all 10 of Switzerland's 10 largest cities</strong> (Basel is already covered under Canton <code>BS</code>) plus bilingual Fribourg and Schaffhausen. Kept separate from the 568-finding Federal + 26-Canton census.</p>
       </div>
-      <span class="badge">Pilot · 22,172 Articles · Live Verified</span>
+      <span class="badge">10/10 Top Cities · 29,159 Articles · Live Verified</span>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-bottom:14px;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:10px;margin-bottom:14px;">
       <div class="callout">
         <div class="kpi-sub">Zürich (<code>stadt-zuerich.ch</code> · DE)</div>
         <div class="mono" style="font-size:17px;font-weight:700;">8 findings <span class="muted" style="font-size:12px;">/ 621 acts · 6,828 arts</span></div>
@@ -567,6 +567,14 @@ INDEX_HTML = """<!DOCTYPE html>
         <div class="mono" style="font-size:17px;font-weight:700;">4 findings <span class="muted" style="font-size:12px;">/ 107 acts · 1,702 arts</span></div>
       </div>
       <div class="callout">
+        <div class="kpi-sub">Schaffhausen (<code>stadt-schaffhausen.ch</code> · DE)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">2 findings <span class="muted" style="font-size:12px;">/ 216 acts · 2,003 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Bern (<code>stadtrecht.bern.ch</code> · DE)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">1 finding <span class="muted" style="font-size:12px;">/ 86 acts · 2,332 arts</span></div>
+      </div>
+      <div class="callout">
         <div class="kpi-sub">Lugano (<code>lugano.ch</code> · IT)</div>
         <div class="mono" style="font-size:17px;font-weight:700;">1 finding <span class="muted" style="font-size:12px;">/ 122 acts · 2,352 arts</span></div>
       </div>
@@ -577,6 +585,10 @@ INDEX_HTML = """<!DOCTYPE html>
       <div class="callout">
         <div class="kpi-sub">Lausanne (<code>lausanne.ch</code> · FR)</div>
         <div class="mono" style="font-size:17px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 193 acts · 2,790 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">St. Gallen (<code>st.gallen.tlex.ch</code> · DE)</div>
+        <div class="mono" style="font-size:17px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 175 acts · 2,652 arts</span></div>
       </div>
       <div class="callout">
         <div class="kpi-sub">Luzern (<code>luzern.tlex.ch</code> · DE)</div>
@@ -600,6 +612,27 @@ INDEX_HTML = """<!DOCTYPE html>
           </tr>
         </thead>
         <tbody>
+          <tr>
+            <td><strong>Bern</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">SSSB 940.2 · Fn. Art. 18</td>
+            <td><em>Marktreglement der Stadt Bern</em>: cites the federal <strong>Mushroom Ordinance (SR 817.022.106</strong>, 23 Nov 2005) — <strong>repealed on 1 May 2017</strong> (nearly 10 years ago).</td>
+            <td><a href="https://stadtrecht.bern.ch/lex-940_2" target="_blank" rel="noopener">SSSB &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Schaffhausen</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">RSS 401.1 · Art. 2</td>
+            <td><em>Bussentarife für den unmittelbaren Busseneinzug</em>: active municipal fine decree still applies procedure under the <strong>1970 Federal Fixed-Penalty Fines Act (SR 741.03)</strong> — <strong>repealed on 1 January 2020</strong> (replaced by SR 314.1).</td>
+            <td><a href="https://www.stadt-schaffhausen.ch/_doc/3720854" target="_blank" rel="noopener">RSS &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Schaffhausen</strong></td>
+            <td><span class="badge">Repealed Federal Act</span></td>
+            <td class="mono">RSS 720.2 · Anhang</td>
+            <td><em>Schutzzonenreglement Grundwasserfassung Rheinhalde</em>: cites the <strong>1998 Federal Direct Payments Ordinance (DZV, SR 910.13)</strong> — <strong>repealed on 1 January 2014</strong> (12+ years ago).</td>
+            <td><a href="https://www.stadt-schaffhausen.ch/_doc/3720983" target="_blank" rel="noopener">RSS &nearr;</a></td>
+          </tr>
           <tr>
             <td><strong>Lugano</strong></td>
             <td><span class="badge">Impossible Date</span></td>
