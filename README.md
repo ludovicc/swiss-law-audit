@@ -60,6 +60,10 @@ Beyond the 568 corpus-wide structural/multilingual consistency proofs, this repo
 - **2026 Inheritance & Forced Heirship (`ZGB`, `SR 210`, Art. 457–473)** — [`zgb-formalization/lean/ZgbInheritance.lean`](zgb-formalization/lean/ZgbInheritance.lean): exact rational statutory-share & post-2023 forced-heirship engine proving 100% estate conservation, the ≥50% disposable quota floor, blended-family `Art. 473` usufruct bar, and the `Art. 472` pending-divorce cliff.
 - **2026 Criminal Sentencing & Limitations (`StGB`, `SR 311.0`, Art. 10, 34, 40, 49, 97, 99, 101, 103, 109)** — [`stgb-formalization/lean/StgbSentencing.lean`](stgb-formalization/lean/StgbSentencing.lean): executable offence-tier, concurrence (*Asperationsprinzip*), and limitation-period engine proving monotonicity, cap preservation, the 3-year double cliff (`7y → 10y → 15y`), and the 1-year execution cliff (`365d → 5y` vs. `366d → 15y`).
 
+### Doctrinal & Constitutional Legal Reasoning (Route C)
+
+- **Swiss Constitutional & Deontic Reasoning (`Art. 36 & 49 BV`, `Art. 14 PublG`)** — [`bv-reasoning/lean/SwissLegalReasoning.lean`](bv-reasoning/lean/SwissLegalReasoning.lean): formalizes deontic modalities (`Obligation`, `Permission`, `Prohibition`), Swiss norm hierarchy & federal supremacy (*Bundesrecht bricht kantonales Recht*), cycle-free defeasible conflict resolution (`lex superior > lex specialis > lex posterior`), the 4-prong `Art. 36 BV` fundamental-rights restriction test (inviolability of *Kerngehalt*), and `Art. 14 PublG` equal-authenticity multilingual undecidability.
+
 ---
 
 ## Repository Structure
