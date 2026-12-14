@@ -1,18 +1,18 @@
 {
   "audit_date": "2026-12-09",
   "elapsed_s": 94.3,
-  "total_verified": 558,
+  "total_verified": 562,
   "dropped_quality": {
     "ref_nonexistent_article": 3
   },
   "dropped_dead_url": 0,
-  "live_url_verified_count": 498,
+  "live_url_verified_count": 502,
   "by_type": {
     "ref_repealed_act": 190,
     "ref_repealed_article": 116,
     "ref_nonexistent_article": 59,
     "ref_future_break": 4,
-    "multilingual_divergence": 55,
+    "multilingual_divergence": 59,
     "repeated_word": 85,
     "impossible_date": 2,
     "trilingual_numeric_contradiction": 34,
@@ -20,30 +20,30 @@
     "broken_ingress": 4
   },
   "by_scope": {
-    "federal": 253,
+    "federal": 257,
     "cantonal": 305
   },
   "by_confidence": {
-    "certo": 399,
+    "certo": 403,
     "probabile": 159
   },
   "by_domain": {
     "State, People & Authorities": 74,
-    "Private Law, Civil Procedure & Enforcement": 51,
+    "Private Law, Civil Procedure & Enforcement": 52,
     "Criminal Law, Criminal Procedure & Execution": 35,
     "Education, Science & Culture": 71,
     "National Defense": 30,
     "Finance & Taxation": 47,
     "Public Works, Energy & Transport": 78,
     "Health, Labor & Social Security": 92,
-    "Economy & Technical Cooperation": 73,
+    "Economy & Technical Cooperation": 76,
     "Cantonal Systematic (RSG)": 1,
     "Other": 6
   },
   "by_lang": {
-    "de": 357,
+    "de": 359,
     "fr": 126,
-    "it": 50,
+    "it": 52,
     "fr/de": 9,
     "de/fr": 16
   },
@@ -617,9 +617,9 @@
       "total": 4
     },
     "multilingual_divergence": {
-      "federal": 39,
+      "federal": 43,
       "cantonal": 16,
-      "total": 55
+      "total": 59
     },
     "repeated_word": {
       "federal": 56,
@@ -656,17 +656,17 @@
   },
   "lean_verification": {
     "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
-    "total_findings": 558,
-    "proved_theorems": 558,
+    "total_findings": 562,
+    "proved_theorems": 562,
     "failed_batches": [],
     "batch_files": 4,
     "elapsed_s": 6.2
   },
   "precision_audit": {
     "reviewer_model": "grok-3-mini",
-    "total_audited": 178,
-    "total_confirmed": 162,
-    "overall_precision_pct": 91,
+    "total_audited": 182,
+    "total_confirmed": 166,
+    "overall_precision_pct": 91.2,
     "by_class": [
       {
         "error_type": "impossible_date",
@@ -677,10 +677,10 @@
       },
       {
         "error_type": "multilingual_divergence",
-        "published_total": 55,
-        "audited": 25,
-        "confirmed": 23,
-        "precision_pct": 92
+        "published_total": 59,
+        "audited": 29,
+        "confirmed": 27,
+        "precision_pct": 93.1
       },
       {
         "error_type": "ref_future_break",

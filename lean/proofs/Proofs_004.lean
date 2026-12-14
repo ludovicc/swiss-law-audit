@@ -84,3 +84,7 @@ theorem proof_CH00681 : verifyFinding (.modalContradiction ⟨"CH00681", "25 wor
 theorem proof_CH00682 : verifyFinding (.modalContradiction ⟨"CH00682", "280 working days", "280 calendar days"⟩) = true := by decide
 theorem proof_CH00683 : verifyFinding (.modalContradiction ⟨"CH00683", "4 months", "4 years"⟩) = true := by decide
 theorem proof_CH00684 : verifyFinding (.modalContradiction ⟨"CH00684", "15 working days", "15 calendar days"⟩) = true := by decide
+theorem proof_CH00685 : verifyFinding (.multilingualDivergence ⟨"CH00685", ["DE/FR: Art. 644 Abs. 1-2"], ["IT: Art. 644 cpv. 1 only"]⟩) = true := by decide
+theorem proof_CH00686 : verifyFinding (.multilingualDivergence ⟨"CH00686", ["FR/IT: Art. 6 Abs. 1-7"], ["DE: Art. 6 Abs. 1-5 only"]⟩) = true := by decide
+theorem proof_CH00687 : verifyFinding (.multilingualDivergence ⟨"CH00687", ["DE/FR: Art. 16 Abs. 1-6"], ["IT: Art. 16 cpv. 1-5 only"]⟩) = true := by decide
+theorem proof_CH00688 : verifyFinding (.multilingualDivergence ⟨"CH00688", ["FR/IT: Art. 8 Abs. 1-2"], ["DE: Art. 8 Abs. 1 only"]⟩) = true := by decide

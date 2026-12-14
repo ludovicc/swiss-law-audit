@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Step 8: Build standalone, zero-CDN-dependency GitHub Pages site at:
-  - docs/index.html  (interactive DVNS-Law-parity dashboard for all 558 Lean-verified findings)
+  - docs/index.html  (interactive DVNS-Law-parity dashboard for all 562 Lean-verified findings)
   - docs/report.html (dedicated methodology, precision audit, 400-clause Wilson CI, durations,
                       limitations, and 28-source official portal & licensing report)
 """
@@ -235,7 +235,7 @@ INDEX_HTML = """<!DOCTYPE html>
     <div class="header-top">
       <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
         <span class="badge badge-primary">SWISS FORMAL VERIFICATION STUDY</span>
-        <span class="badge">Lean 4.36.0 · 558/558 Proved</span>
+        <span class="badge">Lean 4.36.0 · 562/562 Proved</span>
         <span class="badge">Fedlex + All 26/26 Cantons · Dec 9, 2026</span>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
@@ -254,11 +254,11 @@ INDEX_HTML = """<!DOCTYPE html>
       <h1>Swiss Law Formal Consistency Check</h1>
     </div>
     <p class="muted" style="max-width:860px;">
-      Automated audit of <strong>846,244 articles</strong> across Swiss federal law and <strong>all 26 cantons</strong>: broken citations, impossible dates, and DE/FR/IT contradictions. All <strong id="hdr-total">558 findings</strong> are formally proved in <strong>Lean 4</strong> and independently precision-audited.
+      Automated audit of <strong>846,244 articles</strong> across Swiss federal law and <strong>all 26 cantons</strong>: broken citations, impossible dates, and DE/FR/IT contradictions. All <strong id="hdr-total">562 findings</strong> are formally proved in <strong>Lean 4</strong> and independently precision-audited.
     </p>
     <nav class="nav-bar" aria-label="Page sections">
       <a class="nav-pill" href="#canton-map">Canton Map</a>
-      <a class="nav-pill" href="#unit-section">558 Unit Grid</a>
+      <a class="nav-pill" href="#unit-section">562 Unit Grid</a>
       <a class="nav-pill" href="#types">Error Classes</a>
       <a class="nav-pill" href="#examples">Annotated Examples</a>
       <a class="nav-pill" href="#when">Duration &amp; Decades</a>
@@ -266,7 +266,7 @@ INDEX_HTML = """<!DOCTYPE html>
       <a class="nav-pill" href="#municipal-pilot">Municipal Pilot</a>
       <a class="nav-pill" href="#simplify">Simplification &amp; Chains</a>
       <a class="nav-pill" href="#burden">Regulatory Domains</a>
-      <a class="nav-pill" href="#explorer">558-Row Explorer</a>
+      <a class="nav-pill" href="#explorer">562-Row Explorer</a>
       <a class="nav-pill" href="report.html">Full Report &nearr;</a>
     </nav>
   </header>
@@ -292,15 +292,15 @@ INDEX_HTML = """<!DOCTYPE html>
     </div>
     <div id="map-status" class="map-status">
       <span>Hover a canton for details, or click to inspect its verified errors in the explorer.</span>
-      <span class="mono muted">305 cantonal · 253 federal (CH) · 558 total</span>
+      <span class="mono muted">305 cantonal · 257 federal (CH) · 562 total</span>
     </div>
   </section>
 
   <section class="kpi-grid">
     <div class="card">
       <div class="kpi-sub">Verified Errors Published</div>
-      <div class="kpi-val">558</div>
-      <div class="kpi-sub">253 federal · 305 cantonal (399 certain)</div>
+      <div class="kpi-val">562</div>
+      <div class="kpi-sub">257 federal · 305 cantonal (403 certain)</div>
     </div>
     <div class="card">
       <div class="kpi-sub">Corpus Analyzed</div>
@@ -314,12 +314,12 @@ INDEX_HTML = """<!DOCTYPE html>
     </div>
     <div class="card">
       <div class="kpi-sub">Audited Precision &amp; 95% CI</div>
-      <div class="kpi-val">91.0%</div>
-      <div class="kpi-sub">162/178 audited · Est. 55–2,155 broken refs</div>
+      <div class="kpi-val">91.2%</div>
+      <div class="kpi-sub">166/182 audited · Est. 55–2,155 broken refs</div>
     </div>
     <div class="card">
       <div class="kpi-sub">Formal Lean 4 Proofs</div>
-      <div class="kpi-val">558 / 558</div>
+      <div class="kpi-val">562 / 562</div>
       <div class="kpi-sub">100% pure-kernel <code>by decide</code> (6.2s)</div>
     </div>
   </section>
@@ -426,11 +426,11 @@ INDEX_HTML = """<!DOCTYPE html>
   <section id="unit-section" class="card">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
       <div>
-        <h2>Every Square Is a Verified Error (558 Total)</h2>
+        <h2>Every Square Is a Verified Error (562 Total)</h2>
         <p class="kpi-sub">Click any square to jump to and filter the interactive explorer below.</p>
       </div>
       <div style="display:flex;gap:14px;font-size:12px;">
-        <span><span class="sq" style="background:var(--c1);vertical-align:middle;margin-right:5px;"></span>Federal (CH): 253</span>
+        <span><span class="sq" style="background:var(--c1);vertical-align:middle;margin-right:5px;"></span>Federal (CH): 257</span>
         <span><span class="sq" style="background:var(--c2);vertical-align:middle;margin-right:5px;"></span>Cantonal (26/26 Cantons): 305</span>
       </div>
     </div>
@@ -468,7 +468,7 @@ INDEX_HTML = """<!DOCTYPE html>
         <h2>Annotated Flagship Examples — One Per Defect Class</h2>
         <p class="kpi-sub">Every example below is live-verified on its official government portal and formally proved in Lean 4.</p>
       </div>
-      <a class="btn" href="report.html#precision">See Independent Precision Audit (91.0%) &rarr;</a>
+      <a class="btn" href="report.html#precision">See Independent Precision Audit (91.2%) &rarr;</a>
     </div>
     <div id="showcase-grid" class="showcase-grid"></div>
   </section>
@@ -503,13 +503,13 @@ INDEX_HTML = """<!DOCTYPE html>
           <thead><tr><th>Dimension</th><th>DVNS Law (Italy)</th><th>This Study (CH)</th></tr></thead>
           <tbody>
             <tr><td><strong>Active Acts</strong></td><td>~122,000</td><td>22,616 (6,621 CH + 15,995 cant.)</td></tr>
-            <tr><td><strong>Verified Errors</strong></td><td>1,658 (1,054 certain)</td><td>558 (399 certain)</td></tr>
+            <tr><td><strong>Verified Errors</strong></td><td>1,658 (1,054 certain)</td><td>562 (403 certain)</td></tr>
             <tr><td><strong>Median Age (National)</strong></td><td>12.8 years</td><td>7.9 years (Federal CH)</td></tr>
             <tr><td><strong>Median Age (Sub-national)</strong></td><td>Regional</td><td>11.9 years (Cantonal)</td></tr>
-            <tr><td><strong>Audited Precision</strong></td><td>Published per class</td><td>91.0% (162/178 audited)</td></tr>
+            <tr><td><strong>Audited Precision</strong></td><td>Published per class</td><td>91.2% (166/182 audited)</td></tr>
             <tr><td><strong>Estimated Broken Refs</strong></td><td>~19,000–25,000 (95% CI)</td><td>55–2,155 (95% Wilson CI)</td></tr>
-            <tr><td><strong>Multilingual Checks</strong></td><td>N/A</td><td>55 ref + 34 numeric/deadline + 9 modal/logic</td></tr>
-            <tr><td><strong>Formal Prover</strong></td><td>Lean (1,658/1,658)</td><td>Lean 4.36.0 (558/558)</td></tr>
+            <tr><td><strong>Multilingual Checks</strong></td><td>N/A</td><td>59 ref/struct + 34 numeric/deadline + 9 modal/logic</td></tr>
+            <tr><td><strong>Formal Prover</strong></td><td>Lean (1,658/1,658)</td><td>Lean 4.36.0 (562/562)</td></tr>
             <tr><td><strong>Copyright</strong></td><td>Mixed regional terms</td><td>Public domain (Art. 5 URG)</td></tr>
           </tbody>
         </table>
@@ -521,7 +521,7 @@ INDEX_HTML = """<!DOCTYPE html>
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
       <div>
         <h2>Subject-Matter &amp; Regulatory Domain Breakdown (Official SR Classification)</h2>
-        <p class="kpi-sub">Distribution of all 558 verified defects across the official Swiss Systematic Compilation (SR) 9-domain taxonomy.</p>
+        <p class="kpi-sub">Distribution of all 562 verified defects across the official Swiss Systematic Compilation (SR) 9-domain taxonomy.</p>
       </div>
       <span class="badge">No synthetic CHF cost invented</span>
     </div>
@@ -549,7 +549,7 @@ INDEX_HTML = """<!DOCTYPE html>
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
       <div>
         <h2>Municipal Pilot — Biel/Bienne, Winterthur &amp; Luzern (463 Acts · 5 Findings)</h2>
-        <p class="kpi-sub">Exploratory city-level scan of major Swiss municipalities with open LexWork JSON APIs (<code>*.tlex.ch</code>; Basel is already covered under Canton <code>BS</code>). Kept separate from the 558-finding Federal + 26-Canton census.</p>
+        <p class="kpi-sub">Exploratory city-level scan of major Swiss municipalities with open LexWork JSON APIs (<code>*.tlex.ch</code>; Basel is already covered under Canton <code>BS</code>). Kept separate from the 562-finding Federal + 26-Canton census.</p>
       </div>
       <span class="badge">Pilot · 8,055 Articles · Live Verified</span>
     </div>
@@ -630,12 +630,12 @@ INDEX_HTML = """<!DOCTYPE html>
     <div class="filters">
       <input id="f-search" type="text" placeholder="Search SR, title, quote, ID..." />
       <select id="f-type">
-        <option value="">All 10 Active Error Classes (558)</option>
+        <option value="">All 10 Active Error Classes (562)</option>
         <option value="ref_repealed_act">Reference to repealed act (190)</option>
         <option value="ref_repealed_article">Reference to repealed article / para (116)</option>
         <option value="repeated_word">Repeated word typo (85)</option>
         <option value="ref_nonexistent_article">Reference to non-existent article (59)</option>
-        <option value="multilingual_divergence">Multilingual ref divergence DE/FR/IT (55)</option>
+        <option value="multilingual_divergence">Multilingual ref / structure divergence DE/FR/IT (59)</option>
         <option value="trilingual_numeric_contradiction">Multilingual numeric / deadline contradiction DE/FR/IT (34)</option>
         <option value="trilingual_modal_contradiction">Multilingual modal / logic flip DE/FR/IT (9)</option>
         <option value="broken_ingress">Orphaned ordinance / repealed Ingress basis (4)</option>
@@ -644,13 +644,13 @@ INDEX_HTML = """<!DOCTYPE html>
       </select>
       <select id="f-scope">
         <option value="">Federal + Cantonal</option>
-        <option value="federal">Federal (CH — 253)</option>
+        <option value="federal">Federal (CH — 257)</option>
         <option value="cantonal">Cantonal (26 Cantons — 305)</option>
       </select>
       <select id="f-jur"><option value="">All 27 Jurisdictions</option></select>
       <select id="f-conf">
         <option value="">All Certainty Grades</option>
-        <option value="certo">Certain — XML/JSON (399)</option>
+        <option value="certo">Certain — XML/JSON (403)</option>
         <option value="probabile">Probable — PDF/HTML (159)</option>
       </select>
     </div>
@@ -1140,7 +1140,7 @@ REPORT_HTML = f"""<!DOCTYPE html>
       <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
         <span class="badge badge-primary">METHODOLOGY &amp; VERIFICATION REPORT</span>
         <span class="badge">Snapshot: Dec 9, 2026</span>
-        <span class="badge">Lean 4.36.0 · 558/558 Proved</span>
+        <span class="badge">Lean 4.36.0 · 562/562 Proved</span>
       </div>
       <div style="display:flex;gap:8px;align-items:center;">
         <a class="btn" href="index.html">&larr; Interactive Dashboard</a>

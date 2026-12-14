@@ -16413,5 +16413,153 @@
     "target_url_http": 200,
     "verified_official": true,
     "verification_method": "Official LexWork bilingual JSON (FR/DE) + manual verbatim verification"
+  },
+  {
+    "error_type": "multilingual_divergence",
+    "scope": "federal",
+    "jurisdiction": "CH",
+    "lang": "it",
+    "source_sr": "220",
+    "source_title": "Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)",
+    "source_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/it#art_644",
+    "source_art": "Art. 644 Abs. 2",
+    "target_sr": "220",
+    "target_title": "Obligationenrecht (OR)",
+    "target_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de#art_644",
+    "target_art": "Abs. 2 present in DE/FR, omitted in IT",
+    "repeal_date": "",
+    "repeal_note": "",
+    "broken_days": null,
+    "quote": "[DE] 2 Wer vor der Eintragung Aktien ausgibt, wird für allen dadurch verursachten Schaden haftbar. | [FR] 2 Les auteurs de l’émission sont responsables de tout le dommage causé. | [IT] [MISSING — Art. 644 ends after cpv. 1]",
+    "explanation": "In SR 220 (Art. 644, Swiss Code of Obligations / OR), DE and FR contain Abs. 2 establishing liability for issuing shares prior to commercial-register entry, whereas the Italian text stops after cpv. 1 and completely omits Abs. 2.",
+    "confidence": "certo",
+    "extra": {
+      "refs_a": [
+        "DE/FR: Art. 644 Abs. 1-2"
+      ],
+      "refs_b": [
+        "IT: Art. 644 cpv. 1 only"
+      ],
+      "consolidation_date": "2026-10-01"
+    },
+    "id": "CH00685",
+    "domain": "Private Law, Civil Procedure & Enforcement",
+    "source_url_http": 200,
+    "target_url_http": 200,
+    "verified_official": true,
+    "verification_method": "Fedlex Akoma Ntoso XML (DE/FR/IT synced) + manual verbatim verification",
+    "as_cite": "",
+    "oc_url": ""
+  },
+  {
+    "error_type": "multilingual_divergence",
+    "scope": "federal",
+    "jurisdiction": "CH",
+    "lang": "de",
+    "source_sr": "941.101",
+    "source_title": "Münzverordnung (MünzV)",
+    "source_url": "https://www.fedlex.admin.ch/eli/cc/2000/194/de#art_6",
+    "source_art": "Art. 6 Abs. 6–7",
+    "target_sr": "941.101",
+    "target_title": "Münzverordnung (MünzV)",
+    "target_url": "https://www.fedlex.admin.ch/eli/cc/2000/194/fr#art_6",
+    "target_art": "Abs. 6–7 present in FR/IT, omitted in DE",
+    "repeal_date": "",
+    "repeal_note": "",
+    "broken_days": null,
+    "quote": "[DE] [MISSING — Art. 6 ends after Abs. 5] | [FR] 6 La Banque nationale suisse peut prélever une indemnité correspondant au temps de travail extraordinaire… 7 Tout litige est réglé par décision de l’Administration fédérale des finances. | [IT] 6 Per i lavori straordinari eseguiti in relazione all’accettazione… 7 In caso di controversie, l’Amministrazione federale delle finanze (AFF) emana una decisione.",
+    "explanation": "In SR 941.101 (Art. 6, Coinage Ordinance), FR and IT contain Abs. 6–7 (fee for extraordinary work on damaged coins and FFA dispute ruling), whereas the German text stops after Abs. 5 and omits both paragraphs.",
+    "confidence": "certo",
+    "extra": {
+      "refs_a": [
+        "FR/IT: Art. 6 Abs. 1-7"
+      ],
+      "refs_b": [
+        "DE: Art. 6 Abs. 1-5 only"
+      ],
+      "consolidation_date": "2021-03-01"
+    },
+    "id": "CH00686",
+    "domain": "Economy & Technical Cooperation",
+    "source_url_http": 200,
+    "target_url_http": 200,
+    "verified_official": true,
+    "verification_method": "Fedlex Akoma Ntoso XML (DE/FR/IT synced) + manual verbatim verification",
+    "as_cite": "",
+    "oc_url": ""
+  },
+  {
+    "error_type": "multilingual_divergence",
+    "scope": "federal",
+    "jurisdiction": "CH",
+    "lang": "it",
+    "source_sr": "921.01",
+    "source_title": "Verordnung über den Wald (WaV)",
+    "source_url": "https://www.fedlex.admin.ch/eli/cc/1992/2538_2538_2538/it#art_16",
+    "source_art": "Art. 16 Abs. 6",
+    "target_sr": "921.01",
+    "target_title": "Verordnung über den Wald (WaV)",
+    "target_url": "https://www.fedlex.admin.ch/eli/cc/1992/2538_2538_2538/de#art_16",
+    "target_art": "Abs. 6 present in DE/FR, omitted in IT",
+    "repeal_date": "",
+    "repeal_note": "",
+    "broken_days": null,
+    "quote": "[DE] 6 Sie stellen die erarbeiteten Grundlagen allen Interessierten unentgeltlich zur Verfügung. | [FR] 6 Ils mettent gratuitement les études de base à la disposition de tous. | [IT] [MISSING — Art. 16 ends after cpv. 5]",
+    "explanation": "In SR 921.01 (Art. 16, Forest Ordinance / WaV), DE and FR contain Abs. 6 requiring baseline natural-hazard studies to be made available free of charge to all interested parties, whereas IT stops after cpv. 5 and omits Abs. 6.",
+    "confidence": "certo",
+    "extra": {
+      "refs_a": [
+        "DE/FR: Art. 16 Abs. 1-6"
+      ],
+      "refs_b": [
+        "IT: Art. 16 cpv. 1-5 only"
+      ],
+      "consolidation_date": "2025-08-01"
+    },
+    "id": "CH00687",
+    "domain": "Economy & Technical Cooperation",
+    "source_url_http": 200,
+    "target_url_http": 200,
+    "verified_official": true,
+    "verification_method": "Fedlex Akoma Ntoso XML (DE/FR/IT synced) + manual verbatim verification",
+    "as_cite": "",
+    "oc_url": ""
+  },
+  {
+    "error_type": "multilingual_divergence",
+    "scope": "federal",
+    "jurisdiction": "CH",
+    "lang": "de",
+    "source_sr": "916.443.116",
+    "source_title": "Verordnung des BLV über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza",
+    "source_url": "https://www.fedlex.admin.ch/eli/cc/2024/774/de#art_8",
+    "source_art": "Art. 8 Abs. 2",
+    "target_sr": "916.443.116",
+    "target_title": "Verordnung des BLV über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza",
+    "target_url": "https://www.fedlex.admin.ch/eli/cc/2024/774/fr#art_8",
+    "target_art": "Abs. 2 present in FR/IT, omitted in DE",
+    "repeal_date": "",
+    "repeal_note": "",
+    "broken_days": null,
+    "quote": "[DE] [MISSING — Art. 8 has only 1 paragraph] | [FR] 2 Le vétérinaire cantonal peut accorder des dérogations. | [IT] 2 Il veterinario cantonale può autorizzare deroghe.",
+    "explanation": "In SR 916.443.116 (Art. 8, Avian Influenza Ordinance), FR and IT contain Abs. 2 authorizing the cantonal veterinarian to grant derogations, whereas the German text omits Abs. 2.",
+    "confidence": "certo",
+    "extra": {
+      "refs_a": [
+        "FR/IT: Art. 8 Abs. 1-2"
+      ],
+      "refs_b": [
+        "DE: Art. 8 Abs. 1 only"
+      ],
+      "consolidation_date": "2025-01-16"
+    },
+    "id": "CH00688",
+    "domain": "Economy & Technical Cooperation",
+    "source_url_http": 200,
+    "target_url_http": 200,
+    "verified_official": true,
+    "verification_method": "Fedlex Akoma Ntoso XML (DE/FR/IT synced) + manual verbatim verification",
+    "as_cite": "",
+    "oc_url": ""
   }
 ]
