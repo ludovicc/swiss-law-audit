@@ -1,0 +1,150 @@
+# Company proof layer (Switzerland)
+
+A company compliance layer built on top of swiss-law-audit's corpus method.
+It answers, with evidence and machine-checked proofs, two questions for a
+company operating in Switzerland:
+
+  1. which obligations apply to us, given our facts?
+  2. where does the answer stop being a computation and need a lawyer?
+
+It is not legal advice. It is a proof layer: a decision engine over hand-encoded
+rules, each rule tied to a verbatim article of an official Fedlex text, with an
+explicit escalation when the law is open-ended.
+
+## The seven layers and where each lives
+
+  1. Applicability
+     company/registry/sources.json   acts in force, pinned version, article list,
+                                     sha256 of every DE/FR/IT XML file
+     company/acts/*.json             articles modelled, per act
+     Company.Core registrySound      every rule lands on a modelled article
+  2. Facts
+     Company.Core Company           typed facts only, no string atoms
+     company/profiles/*.json        company profiles, generated into Lean
+  3. Obligations as code
+     Company.Core Rule             kind, actor, condition, override edges,
+                                     requirement, provenance
+     company/acts/*.json            one encoded provision per rule
+  4. Decision
+     Company.Core decide            applicable rules -> obligations, in order
+     Company.Tests                 golden decisions per profile (#guard)
+  5. Assurance
+     Company.Core theorems         meaning of thresholds, boundary pairs,
+                                     weakening, conjunction/disjunction
+                                     elimination, engine properties
+     Company.Tests                 boundary pairs for every threshold used,
+                                     registry/provenance/override checks
+     company/tools/check.py        axiom check: only propext,
+                                     Classical.choice, Quot.sound
+  6. Evidence
+     Company.Core Provenance       act, article, paragraph, version,
+                                     source hash, verbatim quote
+     company/registry/evidence     official text of every cited article
+     company/registry/sources     XML hashes and multilingual article lists
+  7. Judgment
+     company/registry/reviews.json review level per act (ai-checked,
+                                     third-party, expert)
+     requirement .openEnded        the only thing that escalates
+     company/tools/check.py        a human review level needs reviewer + date
+
+## What is borrowed, and from where
+
+  From swiss-law-audit: Fedlex as the source of truth, DE/FR/IT versions kept
+  together, sha256 pinning, honest classification of what is proved versus
+  what is a candidate, and a cross-check against the existing corpus findings.
+
+  From eu-law-lean: one act per module, an article ledger with a mechanical
+  citation check, general theorems instead of point instances, no sorry and
+  no native_decide, an axiom gate, shared core used by every act, and
+  generated coverage files that are never hand-edited.
+
+  From lean-canadian-law: rules as typed data (conditions, overrides, formulas,
+  amounts, definition links), a property layer over the full input range,
+  the hard separation between kernel-proved and executable checks, independent
+  verification, and the discipline that a candidate is never a verdict.
+
+## Commands
+
+  python3 company/tools/fetch_act.py       download the modelled acts (network)
+  python3 company/tools/generate_rules.py  acts JSON -> Lean, evidence, tests
+  python3 company/tools/check.py           all checks, including the Lean build
+  python3 company/tools/check.py --no-lean data checks only
+
+The whole pipeline costs seconds, not hours: two acts, 25 rules, one SPARQL
+lookup per act, no LLM call anywhere.
+
+## Adding an act
+
+  1. create company/acts/<sr>.json with sr, module, articles (covered/partly/
+     notModelled) and rules; each rule needs id, kind, actor, statement,
+     article, quote, appliesWhen and requirement;
+  2. run fetch_act.py (fills sources.json and the parsed cache);
+  3. run generate_rules.py (fails if a quote is not verbatim, an article is not
+     in the official list, or a covered article has no rule);
+  4. run check.py and fix what it reports;
+  5. add a review entry in reviews.json, honestly (an AI check is ai-checked).
+
+The condition vocabulary is closed: adding a fact means adding a field to
+Company and a constructor to Condition in Company/Core.lean, with the rule that
+needs it. Nothing in an act JSON can test a fact that the core does not define.
+
+## What is checked
+
+  - every rule cites an article in the official article list;
+  - every quote is a verbatim substring of the official German text;
+  - evidence version and source hash equal the registry's;
+  - every covered article is cited, every rule id is unique;
+  - rules carry complete provenance, and registrySound holds (by decide);
+  - escalation is exactly an open-ended requirement (general theorem);
+  - the decision engine emits at most one obligation per rule;
+  - golden decisions match per company profile (#guard at build time);
+  - the Lean build passes and only standard axioms are used;
+  - a human review level has a named reviewer and date;
+  - generated files are not stale;
+  - modelled articles missing from FR or IT versions are reported;
+  - broken references in the existing swiss-law-audit findings for the
+    modelled acts are reported (company/registry/corpus_report.json).
+
+## Current state
+
+  Acts: nDSG (SR 235.1, version 2025-07-07) and OR (SR 220, version 2026-10-01)
+  Rules: 25 over 15 articles
+  Profiles: exampleCompany (mid-sized services corporation),
+            smallShop (sole proprietorship, small-company paths)
+  Independent legal review: none yet; both acts are AI-checked only.
+
+## Readings recorded as assumptions
+
+Each is a legal reading, not a fact proved by the kernel:
+
+  - nDSG Art. 12(5) is modelled as a direct SME exemption. In the statute it
+    empowers the Federal Council to provide exceptions; the ordinance (DSV)
+    is not modelled.
+  - nDSG Art. 24 "high risk" is a company fact (reportableBreach), and
+    Art. 22 "high risk" is a company fact (highRiskProcessing). The engine
+    does not assess risk.
+  - nDSG Art. 19(5) "one month" is deadlineMonths 1; Art. 25(7) "as a rule
+    within 30 days" is deadlineDays 30.
+  - OR Art. 716a is modelled for corporations only; the GmbH parallel
+    (Art. 810 OR) is not modelled.
+  - OR Art. 962 "listed and the exchange requires it" is one fact, isListed;
+    the exchange's own requirement is not modelled.
+  - "juristische Personen" (OR 957) is the legalPerson condition:
+    corporation, limited liability company, association, foundation.
+  - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01).
+    Rerunning fetch_act.py can advance them, and then everything is regenerated
+    and re-checked.
+
+## Limits
+
+  - Only two acts are modelled. The remaining company-relevant acts (GwG,
+    MWSTG, UVG, AHVG, ArG, BEHG, ...) are not covered.
+  - The extraction from XML to facts is code, not proof; the registry records
+    the exact source hashes so a reader can refetch and compare.
+  - Rules are hand-encoded, and a quote match proves the words exist, not that
+    the encoding is the correct legal reading. Legal review is the missing
+    layer, and reviews.json says so.
+  - Conditions are a fixed vocabulary. Facts outside it (intent, reasonableness,
+    case law) are not modelled; open-ended duties escalate instead.
+  - No cantonal law, no case law, no procedural deadlines beyond the modelled
+    articles.

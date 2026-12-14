@@ -1,0 +1,26 @@
+{
+  "name": "smallShop",
+  "description": "A sole proprietorship with 3 employees and CHF 100,000 turnover: low-risk customer data, no processor, no automated decisions, no audit. Exercises the small-company path, including the nDSG Art. 12(5) record exemption and the OR Art. 957(2) reduced bookkeeping.",
+  "facts": {
+    "legalForm": "soleProprietorship",
+    "sector": "retail",
+    "employees": 3,
+    "annualTurnoverChf": 100000,
+    "processesPersonalData": true,
+    "usesProcessor": false,
+    "lowProcessingRisk": true,
+    "collectsDataDirectly": true,
+    "usesAutomatedDecisions": false,
+    "highRiskProcessing": false,
+    "reportableBreach": false,
+    "receivedAccessRequest": false,
+    "isListed": false,
+    "controlsOtherCompanies": false,
+    "hasAudit": false
+  },
+  "expectedAll": [
+    "OR-957-2",
+    "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5",
+    "DSG-19-1"
+  ]
+}

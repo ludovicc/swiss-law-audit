@@ -11,6 +11,10 @@ data/artifact_*.json
 
 # Lean compiled artifacts (reproducible via scripts/06_lean_verify.py)
 lean/build/
+.lake/
+
+# Company layer: fetched XML and parsed text (reproducible via company/tools/fetch_act.py)
+company/.cache/
 
 # Local Antigravity-themed preview copy (GitHub Pages uses standalone docs/index.html)
 dashboard/

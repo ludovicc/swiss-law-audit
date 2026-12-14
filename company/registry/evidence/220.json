@@ -1,0 +1,64 @@
+{
+  "sr": "220",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377",
+  "lang": "de",
+  "version": "2026-10-01",
+  "sourceSha": "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/de/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20261001-de-xml-5.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "716a": {
+      "heading": "",
+      "text": "Art. 716a1 Der Verwaltungsrat hat folgende unübertragbare und unentziehbare Aufgaben:1. die Oberleitung der Gesellschaft und die Erteilung der nötigen Weisungen; 2. die Festlegung der Organisation; 3. die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung, sofern diese für die Führung der Gesellschaft notwendig ist; 4. die Ernennung und Abberufung der mit der Geschäftsführung und der Vertretung betrauten Personen; 5. die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente und Weisungen; 6. die Erstellung des Geschäftsberichtes sowie die Vorbereitung der Generalversammlung und die Ausführung ihrer Beschlüsse; 7. die Einreichung eines Gesuchs um Nachlassstundung und die Benachrichtigung des Gerichts im Falle der Überschuldung; 8. bei Gesellschaften, deren Aktien an einer Börse kotiert sind: die Erstellung des Vergütungsberichts. 2 Der Verwaltungsrat kann die Vorbereitung und die Ausführung seiner Beschlüsse oder die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er hat für eine angemessene Berichterstattung an seine Mitglieder zu sorgen.",
+      "rules": [
+        "OR-716a-1",
+        "OR-716a-2"
+      ]
+    },
+    "728": {
+      "heading": "",
+      "text": "Art. 7281 Die Revisionsstelle muss unabhängig sein und sich ihr Prüfungsurteil objektiv bilden. Die Unabhängigkeit darf weder tatsächlich noch dem Anschein nach beeinträchtigt sein. 2 Mit der Unabhängigkeit nicht vereinbar ist insbesondere:1. die Mitgliedschaft im Verwaltungsrat, eine andere Entscheidfunktion in der Gesellschaft oder ein arbeitsrechtliches Verhältnis zu ihr; 2. eine direkte oder bedeutende indirekte Beteiligung am Aktienkapital oder eine wesentliche Forderung oder Schuld gegenüber der Gesellschaft; 3. eine enge Beziehung des leitenden Prüfers zu einem Mitglied des Verwaltungsrats, zu einer anderen Person mit Entscheidfunktion oder zu einem bedeutenden Aktionär; 4. das Mitwirken bei der Buchführung sowie das Erbringen anderer Dienstleistungen, durch die das Risiko entsteht, als Revisionsstelle eigene Arbeiten überprüfen zu müssen; 5. die Übernahme eines Auftrags, der zur wirtschaftlichen Abhängigkeit führt; 6. der Abschluss eines Vertrags zu nicht marktkonformen Bedingungen oder eines Vertrags, der ein Interesse der Revisionsstelle am Prüfergebnis begründet; 7. die Annahme von wertvollen Geschenken oder von besonderen Vorteilen. 3 Die Bestimmungen über die Unabhängigkeit gelten für alle an der Revision beteiligten Personen. Ist die Revisionsstelle eine Personengesellschaft oder eine juristische Person, so gelten die Bestimmungen über die Unabhängigkeit auch für die Mitglieder des obersten Leitungs- oder Verwaltungsorgans und für andere Personen mit Entscheidfunktion. 4 Arbeitnehmer der Revisionsstelle, die nicht an der Revision beteiligt sind, dürfen in der zu prüfenden Gesellschaft weder Mitglied des Verwaltungsrates sein noch eine andere Entscheidfunktion ausüben. 5 Die Unabhängigkeit ist auch dann nicht gegeben, wenn Personen die Unabhängigkeitsvoraussetzungen nicht erfüllen, die der Revisionsstelle, den an der Revision beteiligten Personen, den Mitgliedern des obersten Leitungs- oder Verwaltungsorgans oder anderen Personen mit Entscheidfunktion nahe stehen. 6 Die Bestimmungen über die Unabhängigkeit erfassen auch Unternehmen, die durch die Gesellschaft oder die Revisionsstelle kontrolliert werden oder die Gesellschaft oder die Revisionsstelle kontrollieren.",
+      "rules": [
+        "OR-728-1"
+      ]
+    },
+    "957": {
+      "heading": "",
+      "text": "Art. 9571 Der Pflicht zur Buchführung und Rechnungslegung gemäss den nachfolgenden Bestimmungen unterliegen:1. Einzelunternehmen und Personengesellschaften, die einen Umsatzerlös von mindestens 500 000 Franken im letzten Geschäftsjahr erzielt haben; 2. juristische Personen. 2 Lediglich über die Einnahmen und Ausgaben sowie über die Vermögenslage müssen Buch führen:1. Einzelunternehmen und Personengesellschaften mit weniger als 500 000 Franken Umsatzerlös im letzten Geschäftsjahr; 2. diejenigen Vereine und Stiftungen, die nicht verpflichtet sind, sich ins Handelsregister eintragen zu lassen; 3. Stiftungen, die nach Artikel 83b Absatz 2 ZGB von der Pflicht zur Bezeichnung einer Revisionsstelle befreit sind. 3 Für die Unternehmen nach Absatz 2 gelten die Grundsätze ordnungsmässiger Buchführung sinngemäss.",
+      "rules": [
+        "OR-957-1",
+        "OR-957-2"
+      ]
+    },
+    "958": {
+      "heading": "",
+      "text": "Art. 9581 Die Rechnungslegung soll die wirtschaftliche Lage des Unternehmens so darstellen, dass sich Dritte ein zuverlässiges Urteil bilden können. 2 Die Rechnungslegung erfolgt im Geschäftsbericht. Dieser enthält die Jahresrechnung (Einzelabschluss), die sich aus der Bilanz, der Erfolgsrechnung und dem Anhang zusammensetzt. Die Vorschriften für grössere Unternehmen und Konzerne bleiben vorbehalten. 3 Der Geschäftsbericht muss innerhalb von sechs Monaten nach Ablauf des Geschäftsjahres erstellt und dem zuständigen Organ oder den zuständigen Personen zur Genehmigung vorgelegt werden. Er ist vom Vorsitzenden des obersten Leitungs- oder Verwaltungsorgans und der innerhalb des Unternehmens für die Rechnungslegung zuständigen Person zu unterzeichnen.",
+      "rules": [
+        "OR-958-1",
+        "OR-958-3"
+      ]
+    },
+    "958f": {
+      "heading": "",
+      "text": "Art. 958f1 Die Geschäftsbücher und die Buchungsbelege sowie der Geschäftsbericht und der Revisionsbericht sind während zehn Jahren aufzubewahren. Die Aufbewahrungsfrist beginnt mit dem Ablauf des Geschäftsjahres. 2 Der Geschäftsbericht und der Revisionsbericht sind schriftlich und unterzeichnet aufzubewahren. 3 Die Geschäftsbücher und die Buchungsbelege können auf Papier, elektronisch oder in vergleichbarer Weise aufbewahrt werden, soweit dadurch die Übereinstimmung mit den zugrunde liegenden Geschäftsvorfällen und Sachverhalten gewährleistet ist und wenn sie jederzeit wieder lesbar gemacht werden können. 4 Der Bundesrat erlässt die Vorschriften über die zu führenden Geschäftsbücher, die Grundsätze zu deren Führung und Aufbewahrung sowie über die verwendbaren Informationsträger.",
+      "rules": [
+        "OR-958f-1"
+      ]
+    },
+    "962": {
+      "heading": "",
+      "text": "Art. 9621 Es müssen zusätzlich zur Jahresrechnung nach diesem Titel einen Abschluss nach einem anerkannten Standard zur Rechnungslegung erstellen:1. Gesellschaften, deren Beteiligungspapiere an einer Börse kotiert sind, wenn die Börse dies verlangt; 2. Genossenschaften mit mindestens 2000 Genossenschaftern; 3. Stiftungen, die von Gesetzes wegen zu einer ordentlichen Revision verpflichtet sind. 2 Es können zudem einen Abschluss nach einem anerkannten Standard verlangen:1. Gesellschafter, die mindestens 20 Prozent des Grundkapitals vertreten; 2. 10 Prozent der Genossenschafter oder 20 Prozent der Vereinsmitglieder; 3. Gesellschafter oder Mitglieder, die einer persönlichen Haftung oder einer Nachschusspflicht unterliegen. 3 Die Pflicht zur Erstellung eines Abschlusses nach einem anerkannten Standard entfällt, wenn eine Konzernrechnung nach einem anerkannten Standard erstellt wird. 4 Das oberste Leitungs- oder Verwaltungsorgan ist für die Wahl des anerkannten Standards zuständig, sofern die Statuten, der Gesellschaftsvertrag oder die Stiftungsurkunde keine anderslautenden Vorgaben enthalten oder das oberste Organ den anerkannten Standard nicht festlegt.",
+      "rules": [
+        "OR-962-1"
+      ]
+    },
+    "963": {
+      "heading": "",
+      "text": "Art. 9631 Kontrolliert eine rechnungslegungspflichtige juristische Person ein oder mehrere rechnungslegungspflichtige Unternehmen, so muss sie im Geschäftsbericht für die Gesamtheit der kontrollierten Unternehmen eine konsolidierte Jahresrechnung (Konzernrechnung) erstellen. 2 Eine juristische Person kontrolliert ein anderes Unternehmen, wenn sie:1. direkt oder indirekt über die Mehrheit der Stimmen im obersten Organ verfügt; 2. direkt oder indirekt über das Recht verfügt, die Mehrheit der Mitglieder des obersten Leitungs- oder Verwaltungsorgans zu bestellen oder abzuberufen; oder 3. aufgrund der Statuten, der Stiftungsurkunde, eines Vertrags oder vergleichbarer Instrumente einen beherrschenden Einfluss ausüben kann. 3 Ein nach Artikel 963b anerkannter Standard kann den Kreis der zu konsolidierenden Unternehmen definieren. 4 Vereine, Stiftungen und Genossenschaften können die Pflicht zur Erstellung einer Konzernrechnung an ein kontrolliertes Unternehmen übertragen, wenn das betreffende kontrollierte Unternehmen durch Stimmenmehrheit oder auf andere Weise sämtliche weiteren Unternehmen unter einheitlicher Leitung zusammenfasst und nachweist, dass es die Beherrschung tatsächlich ausübt.",
+      "rules": [
+        "OR-963-1"
+      ]
+    }
+  }
+}

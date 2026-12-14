@@ -1,0 +1,185 @@
+{
+  "sr": "235.1",
+  "module": "Ndsg",
+  "shortTitle": "nDSG",
+  "longTitle": "Bundesgesetz über den Datenschutz",
+  "whyCompanyRelevant": "Applies to every private controller that processes personal data, which is every company with employees or customers.",
+  "articles": {
+    "6": "covered",
+    "8": "covered",
+    "12": "covered",
+    "19": "covered",
+    "21": "covered",
+    "22": "covered",
+    "24": "covered",
+    "25": "covered"
+  },
+  "rules": [
+    {
+      "id": "DSG-6-1",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "Personal data must be processed lawfully.",
+      "article": "6",
+      "paragraph": "1",
+      "quote": "Personendaten müssen rechtmässig bearbeitet werden.",
+      "appliesWhen": {"processesPersonalData": true},
+      "requirement": {"action": "establish and document a lawful basis for each processing activity"}
+    },
+    {
+      "id": "DSG-6-2",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "Processing must be in good faith and proportionate.",
+      "article": "6",
+      "paragraph": "2",
+      "quote": "Die Bearbeitung muss nach Treu und Glauben erfolgen und verhältnismässig sein.",
+      "appliesWhen": {"processesPersonalData": true},
+      "requirement": {"openEnded": "proportionality is a legal judgment that the engine cannot settle"}
+    },
+    {
+      "id": "DSG-6-4",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "Data must be destroyed or anonymised once no longer needed for the purpose.",
+      "article": "6",
+      "paragraph": "4",
+      "quote": "Sie werden vernichtet oder anonymisiert, sobald sie zum Zweck der Bearbeitung nicht mehr erforderlich sind.",
+      "appliesWhen": {"processesPersonalData": true},
+      "requirement": {"action": "define retention periods and delete or anonymise at expiry"}
+    },
+    {
+      "id": "DSG-8-1",
+      "kind": "duty",
+      "actor": "controller or processor",
+      "statement": "Technical and organisational measures must give data security appropriate to the risk.",
+      "article": "8",
+      "paragraph": "1",
+      "quote": "Der Verantwortliche und der Auftragsbearbeiter gewährleisten durch geeignete technische und organisatorische Massnahmen eine dem Risiko angemessene Datensicherheit.",
+      "appliesWhen": {"processesPersonalData": true},
+      "requirement": {"action": "implement and review technical and organisational security measures"}
+    },
+    {
+      "id": "DSG-12-1",
+      "kind": "duty",
+      "actor": "controller or processor",
+      "statement": "Controllers and processors each keep a record of processing activities.",
+      "article": "12",
+      "paragraph": "1",
+      "quote": "Die Verantwortlichen und Auftragsbearbeiter führen je ein Verzeichnis ihrer Bearbeitungstätigkeiten.",
+      "appliesWhen": {"processesPersonalData": true},
+      "requirement": {"action": "maintain a record of processing activities with the minimum content of Art. 12(2)"}
+    },
+    {
+      "id": "DSG-12-5",
+      "kind": "exemption",
+      "actor": "controller",
+      "statement": "The record may be omitted for companies under 250 employees whose processing carries low risk.",
+      "article": "12",
+      "paragraph": "5",
+      "quote": "Der Bundesrat sieht Ausnahmen für Unternehmen vor, die weniger als 250 Mitarbeiterinnen und Mitarbeiter beschäftigen und deren Datenbearbeitung ein geringes Risiko von Verletzungen der Persönlichkeit der betroffenen Personen mit sich bringt.",
+      "appliesWhen": {"and": [{"not": {"employeesAtLeast": 250}}, {"lowProcessingRisk": true}]},
+      "overrides": [{"target": "DSG-12-1", "kind": "exception", "note": "Both the headcount and the risk condition must hold; the risk is a typed fact, not a guess by the engine."}],
+      "requirement": {"none": true}
+    },
+    {
+      "id": "DSG-19-1",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "The controller informs the data subject about the collection of personal data.",
+      "article": "19",
+      "paragraph": "1",
+      "quote": "Der Verantwortliche informiert die betroffene Person angemessen über die Beschaffung von Personendaten; diese Informationspflicht gilt auch, wenn die Daten nicht bei der betroffenen Person beschafft werden.",
+      "appliesWhen": {"processesPersonalData": true},
+      "requirement": {"action": "give the minimum information of Art. 19(2) at collection"}
+    },
+    {
+      "id": "DSG-19-5",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "If data are not collected from the subject, information is due within one month of receipt.",
+      "article": "19",
+      "paragraph": "5",
+      "quote": "Werden die Daten nicht bei der betroffenen Person beschafft, so teilt er ihr die Informationen nach den Absätzen 2–4 spätestens einen Monat, nachdem er die Daten erhalten hat, mit.",
+      "appliesWhen": {"and": [{"processesPersonalData": true}, {"not": {"collectsDataDirectly": true}}]},
+      "requirement": {"deadlineMonths": 1}
+    },
+    {
+      "id": "DSG-21-1",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "The controller informs the data subject about solely automated individual decisions.",
+      "article": "21",
+      "paragraph": "1",
+      "quote": "Der Verantwortliche informiert die betroffene Person über eine Entscheidung, die ausschliesslich auf einer automatisierten Bearbeitung beruht und die für sie mit einer Rechtsfolge verbunden ist oder sie erheblich beeinträchtigt (automatisierte Einzelentscheidung).",
+      "appliesWhen": {"and": [{"processesPersonalData": true}, {"usesAutomatedDecisions": true}]},
+      "requirement": {"action": "inform the data subject about each automated individual decision"}
+    },
+    {
+      "id": "DSG-21-2",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "The data subject can state their view and request human review of an automated decision.",
+      "article": "21",
+      "paragraph": "2",
+      "quote": "Er gibt der betroffenen Person auf Antrag die Möglichkeit, ihren Standpunkt darzulegen. Die betroffene Person kann verlangen, dass die automatisierte Einzelentscheidung von einer natürlichen Person überprüft wird.",
+      "appliesWhen": {"and": [{"processesPersonalData": true}, {"usesAutomatedDecisions": true}]},
+      "requirement": {"action": "provide a channel for the view and for human review"}
+    },
+    {
+      "id": "DSG-22-1",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "A data protection impact assessment is made in advance for high-risk processing.",
+      "article": "22",
+      "paragraph": "1",
+      "quote": "Der Verantwortliche erstellt vorgängig eine Datenschutz-Folgenabschätzung, wenn eine Bearbeitung ein hohes Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person mit sich bringen kann.",
+      "appliesWhen": {"and": [{"processesPersonalData": true}, {"highRiskProcessing": true}]},
+      "requirement": {"action": "carry out and document a DPIA before the processing starts"}
+    },
+    {
+      "id": "DSG-24-1",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "A security breach likely to cause high risk is reported to the EDÖB as soon as possible.",
+      "article": "24",
+      "paragraph": "1",
+      "quote": "Der Verantwortliche meldet dem EDÖB so rasch als möglich eine Verletzung der Datensicherheit, die voraussichtlich zu einem hohen Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person führt.",
+      "appliesWhen": {"reportableBreach": true},
+      "requirement": {"action": "notify the EDÖB with the nature, consequences and measures of Art. 24(2)"}
+    },
+    {
+      "id": "DSG-24-3",
+      "kind": "duty",
+      "actor": "processor",
+      "statement": "A processor reports a security breach to the controller as soon as possible.",
+      "article": "24",
+      "paragraph": "3",
+      "quote": "Der Auftragsbearbeiter meldet dem Verantwortlichen so rasch als möglich eine Verletzung der Datensicherheit.",
+      "appliesWhen": {"usesProcessor": true},
+      "requirement": {"action": "include breach reporting in the processor contract and monitor it"}
+    },
+    {
+      "id": "DSG-25-1",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "Anyone may ask whether personal data about them are processed.",
+      "article": "25",
+      "paragraph": "1",
+      "quote": "Jede Person kann vom Verantwortlichen Auskunft darüber verlangen, ob Personendaten über sie bearbeitet werden.",
+      "appliesWhen": {"and": [{"processesPersonalData": true}, {"receivedAccessRequest": true}]},
+      "requirement": {"action": "answer the access request with the information of Art. 25(2), free of charge"}
+    },
+    {
+      "id": "DSG-25-7",
+      "kind": "duty",
+      "actor": "controller",
+      "statement": "Access is normally given within 30 days.",
+      "article": "25",
+      "paragraph": "7",
+      "quote": "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt.",
+      "appliesWhen": {"and": [{"processesPersonalData": true}, {"receivedAccessRequest": true}]},
+      "requirement": {"deadlineDays": 30}
+    }
+  ]
+}

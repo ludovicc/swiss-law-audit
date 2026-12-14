@@ -1,6 +1,6 @@
 name = "swiss-law-audit"
 version = "0.1.0"
-defaultTargets = ["SwissLawAudit", "Proofs", "DbgFormal", "ElgFormal", "ZgbInheritance", "StgbSentencing", "SwissLegalReasoning"]
+defaultTargets = ["SwissLawAudit", "Proofs", "DbgFormal", "ElgFormal", "ZgbInheritance", "StgbSentencing", "SwissLegalReasoning", "Company"]
 
 [[lean_lib]]
 name = "SwissLawAudit"
@@ -30,3 +30,7 @@ srcDir = "stgb-formalization/lean"
 [[lean_lib]]
 name = "SwissLegalReasoning"
 srcDir = "bv-reasoning/lean"
+
+[[lean_lib]]
+name = "Company"
+srcDir = "company/lean"

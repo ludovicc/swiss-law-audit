@@ -1,0 +1,27 @@
+{
+  "name": "exampleCompany",
+  "description": "A mid-sized Swiss services company: corporation, 120 employees, CHF 40 million turnover, processes personal data, uses a processor, does not collect all data directly, uses automated decisions, has an auditor.",
+  "facts": {
+    "legalForm": "corporation",
+    "sector": "services",
+    "employees": 120,
+    "annualTurnoverChf": 40000000,
+    "processesPersonalData": true,
+    "usesProcessor": true,
+    "lowProcessingRisk": false,
+    "collectsDataDirectly": false,
+    "usesAutomatedDecisions": true,
+    "highRiskProcessing": false,
+    "reportableBreach": false,
+    "receivedAccessRequest": true,
+    "isListed": false,
+    "controlsOtherCompanies": false,
+    "hasAudit": true
+  },
+  "expectedAll": [
+    "OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1",
+    "OR-728-1",
+    "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1",
+    "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7"
+  ]
+}

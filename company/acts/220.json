@@ -1,0 +1,129 @@
+{
+  "sr": "220",
+  "module": "OrCompany",
+  "shortTitle": "OR",
+  "longTitle": "Obligationenrecht",
+  "whyCompanyRelevant": "The company's own constitution: board duties, bookkeeping, annual accounts, consolidation and audit.",
+  "articles": {
+    "716a": "covered",
+    "728": "covered",
+    "957": "covered",
+    "958": "covered",
+    "958f": "covered",
+    "962": "covered",
+    "963": "covered"
+  },
+  "rules": [
+    {
+      "id": "OR-716a-1",
+      "kind": "duty",
+      "actor": "board of directors",
+      "statement": "The board has inalienable and non-delegable duties: overall management, organisation, accounting and financial control, appointment and removal of management.",
+      "article": "716a",
+      "paragraph": "1",
+      "quote": "Der Verwaltungsrat hat folgende unübertragbare und unentziehbare Aufgaben:",
+      "appliesWhen": {"legalFormIs": "corporation"},
+      "requirement": {"action": "reserve the Art. 716a(1) matters to the full board and minute their exercise"}
+    },
+    {
+      "id": "OR-716a-2",
+      "kind": "power",
+      "actor": "board of directors",
+      "statement": "The board may assign preparation, execution or supervision to committees or members, and must report adequately to the board.",
+      "article": "716a",
+      "paragraph": "2",
+      "quote": "Der Verwaltungsrat kann die Vorbereitung und die Ausführung seiner Beschlüsse oder die Überwachung von Geschäften Ausschüssen oder einzelnen Mitgliedern zuweisen. Er hat für eine angemessene Berichterstattung an seine Mitglieder zu sorgen.",
+      "appliesWhen": {"legalFormIs": "corporation"},
+      "requirement": {"action": "define the delegation and the reporting it requires"}
+    },
+    {
+      "id": "OR-957-1",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "Companies with turnover of at least CHF 500,000 and all legal persons must keep proper books and accounts.",
+      "article": "957",
+      "paragraph": "1",
+      "quote": "Der Pflicht zur Buchführung und Rechnungslegung gemäss den nachfolgenden Bestimmungen unterliegen:",
+      "appliesWhen": {"or": [{"turnoverAtLeast": 500000}, {"legalPerson": true}]},
+      "requirement": {"action": "keep complete books and prepare financial statements"}
+    },
+    {
+      "id": "OR-957-2",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "Sole proprietors and partnerships below CHF 500,000 turnover only record income, expenditure and assets.",
+      "article": "957",
+      "paragraph": "2",
+      "quote": "Lediglich über die Einnahmen und Ausgaben sowie über die Vermögenslage müssen Buch führen:",
+      "appliesWhen": {"and": [{"not": {"turnoverAtLeast": 500000}}, {"not": {"legalPerson": true}}]},
+      "overrides": [{"target": "OR-957-1", "kind": "exception", "note": "The reduced record duty replaces the full bookkeeping duty of Abs. 1 for small non-legal persons."}],
+      "requirement": {"action": "record income, expenditure and assets; apply the principles of proper bookkeeping by analogy"}
+    },
+    {
+      "id": "OR-958-1",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "Financial reporting must present the economic position so that third parties can form a reliable judgment.",
+      "article": "958",
+      "paragraph": "1",
+      "quote": "Die Rechnungslegung soll die wirtschaftliche Lage des Unternehmens so darstellen, dass sich Dritte ein zuverlässiges Urteil bilden können.",
+      "appliesWhen": {"or": [{"turnoverAtLeast": 500000}, {"legalPerson": true}]},
+      "requirement": {"openEnded": "true and fair presentation is a professional accounting judgment"}
+    },
+    {
+      "id": "OR-958-3",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "The annual report is prepared within six months of the fiscal year end, submitted for approval and signed.",
+      "article": "958",
+      "paragraph": "3",
+      "quote": "Der Geschäftsbericht muss innerhalb von sechs Monaten nach Ablauf des Geschäftsjahres erstellt und dem zuständigen Organ oder den zuständigen Personen zur Genehmigung vorgelegt werden.",
+      "appliesWhen": {"or": [{"turnoverAtLeast": 500000}, {"legalPerson": true}]},
+      "requirement": {"deadlineMonths": 6}
+    },
+    {
+      "id": "OR-958f-1",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "Books, vouchers, the annual report and the audit report are kept for ten years.",
+      "article": "958f",
+      "paragraph": "1",
+      "quote": "Die Geschäftsbücher und die Buchungsbelege sowie der Geschäftsbericht und der Revisionsbericht sind während zehn Jahren aufzubewahren.",
+      "appliesWhen": {"or": [{"turnoverAtLeast": 500000}, {"legalPerson": true}]},
+      "requirement": {"action": "retain the records for ten years from the end of the fiscal year, readable at any time"}
+    },
+    {
+      "id": "OR-962-1",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "A listed company whose exchange requires it must also prepare statements under a recognised accounting standard.",
+      "article": "962",
+      "paragraph": "1",
+      "quote": "Gesellschaften, deren Beteiligungspapiere an einer Börse kotiert sind, wenn die Börse dies verlangt",
+      "appliesWhen": {"isListed": true},
+      "requirement": {"action": "prepare an additional statement under a recognised standard chosen under Art. 962(4)"}
+    },
+    {
+      "id": "OR-963-1",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "A legal person controlling other companies prepares consolidated accounts.",
+      "article": "963",
+      "paragraph": "1",
+      "quote": "so muss sie im Geschäftsbericht für die Gesamtheit der kontrollierten Unternehmen eine konsolidierte Jahresrechnung (Konzernrechnung) erstellen.",
+      "appliesWhen": {"and": [{"legalPerson": true}, {"controlsOtherCompanies": true}]},
+      "requirement": {"action": "prepare consolidated financial statements for all controlled companies"}
+    },
+    {
+      "id": "OR-728-1",
+      "kind": "duty",
+      "actor": "company",
+      "statement": "The auditor must be independent and form an objective audit opinion.",
+      "article": "728",
+      "paragraph": "1",
+      "quote": "Die Revisionsstelle muss unabhängig sein und sich ihr Prüfungsurteil objektiv bilden.",
+      "appliesWhen": {"hasAudit": true},
+      "requirement": {"action": "check auditor independence against Art. 728(2) and document it"}
+    }
+  ]
+}
