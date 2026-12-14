@@ -1,6 +1,6 @@
 name = "swiss-law-audit"
 version = "0.1.0"
-defaultTargets = ["SwissLawAudit", "Proofs"]
+defaultTargets = ["SwissLawAudit", "Proofs", "DbgFormal", "ElgFormal"]
 
 [[lean_lib]]
 name = "SwissLawAudit"
@@ -10,3 +10,11 @@ srcDir = "lean"
 name = "Proofs"
 srcDir = "lean/proofs"
 roots = ["Proofs_001", "Proofs_002", "Proofs_003", "Proofs_004"]
+
+[[lean_lib]]
+name = "DbgFormal"
+srcDir = "dbg-formalization/lean"
+
+[[lean_lib]]
+name = "ElgFormal"
+srcDir = "elg-formalization/lean"

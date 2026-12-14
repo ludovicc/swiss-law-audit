@@ -51,6 +51,15 @@ Inspired by [DVNS Law](https://www.dovevannoinostrisoldi.com/studi/dvns-law) (*e
 
 ---
 
+## Executable Semantic Formalizations (Bommarito L3)
+
+Beyond the 568 corpus-wide structural/multilingual consistency proofs, this repository includes two **executable Lean 4 statutory engines** (zero `sorry`, built and kernel-verified by `lake build` in CI):
+
+- **2026 Federal Direct Tax (`DBG`, `SR 642.11`, Art. 16–36)** — [`dbg-formalization/lean/DbgFormal.lean`](dbg-formalization/lean/DbgFormal.lean): exact integer-Rappen tax & deduction engine with formal property proofs (tariff monotonicity, rounding boundaries, marriage penalty, dual-earner cliff) plus a **20-case live differential test** against the official ESTV Tax Calculator ([`dbg-formalization/data/estv_differential_2026.json`](dbg-formalization/data/estv_differential_2026.json)).
+- **2026 Supplementary Benefits (`ELG`, `SR 831.30`, Art. 9, 9a, 10, 11)** — [`elg-formalization/lean/ElgFormal.lean`](elg-formalization/lean/ElgFormal.lean): executable household eligibility & benefit calculation engine with formal proofs of wealth-threshold cliffs and marginal-benefit paradoxes.
+
+---
+
 ## Repository Structure
 
 ```text
@@ -61,16 +70,23 @@ Inspired by [DVNS Law](https://www.dovevannoinostrisoldi.com/studi/dvns-law) (*e
 │   ├── findings_verified.json       # All 568 verified findings with quotes, metadata & official links
 │   ├── swiss_law_findings.csv       # Flat CSV export of all 568 verified findings
 │   ├── stats_verified.json          # Corpus, duration, cluster, domain, chain & 26-canton statistics
-│   ├── precision_audit.json         # Stratified 160-item independent precision audit (90.0%)
+│   ├── precision_audit.json         # Stratified 188-item independent precision audit (91.5%)
 │   ├── wilson_estimate.json         # Ground-truth 400-clause 95% Wilson CI statistical extrapolation
 │   └── lean_verification.json       # Lean 4.36.0 compiler verification report
+├── dbg-formalization/
+│   ├── lean/DbgFormal.lean          # Executable 2026 DBG (SR 642.11) tax engine & Lean 4 proofs
+│   ├── data/estv_differential_2026.json  # 20-case differential test vs. live ESTV calculator
+│   └── scripts/                     # Property verification & ESTV differential test scripts
+├── elg-formalization/
+│   ├── lean/ElgFormal.lean          # Executable 2026 ELG (SR 831.30) benefits engine & cliff proofs
+│   └── scripts/                     # Property verification scripts
 ├── lean/
 │   ├── SwissLawAudit.lean           # Formal Lean 4 specification of legislative integrity rules
 │   └── proofs/
 │       ├── Proofs_001.lean          # Theorems CH00001–CH00200 (by decide)
 │       ├── Proofs_002.lean          # Theorems CH00201–CH00400 (by decide)
 │       ├── Proofs_003.lean          # Theorems CH00401–CH00600 (by decide)
-│       └── Proofs_004.lean          # Theorems CH00601–CH00666 (by decide)
+│       └── Proofs_004.lean          # Theorems CH00601–CH00694 (by decide)
 └── scripts/
     ├── 01_harvest_fedlex.py         # Fedlex SPARQL keyset catalog + Akoma Ntoso XML downloader
     ├── 02_parse_fedlex.py           # Akoma Ntoso XML parser (articles, paragraphs, footnotes, <ref>)
