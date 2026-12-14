@@ -13,27 +13,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install Lean 4 (elan)
-        run: |
-          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:stable
-          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build and verify all Lean 4 proofs (lake build)
+        uses: leanprover/lean-action@v1
 
-      - name: Verify Lean 4 version
-        run: lean --version
-
-      - name: Compile SwissLawAudit specification
+      - name: Verify zero sorry/axiom and exact theorem count parity
         run: |
-          mkdir -p lean/build
-          lean -o lean/build/SwissLawAudit.olean lean/SwissLawAudit.lean
-
-      - name: Verify all 666 formal proof theorems
-        run: |
-          total=0
-          for f in lean/proofs/Proofs_*.lean; do
-            echo "Verifying $f ..."
-            LEAN_PATH=lean/build lean "$f"
-            count=$(grep -c '^theorem proof_CH' "$f")
-            total=$((total + count))
-          done
-          echo "Successfully verified $total theorems in pure Lean 4 kernel."
-          test "$total" -eq 666
+          if grep -rnE '\b(sorry|axiom)\b' lean/; then
+            echo "ERROR: Found sorry or axiom in lean/!"
+            exit 1
+          fi
+          lean_count=$(grep -h '^theorem proof_CH' lean/proofs/Proofs_*.lean | wc -l)
+          json_count=$(python3 -c "import json; print(len(json.load(open('data/findings_verified.json'))))")
+          echo "Verified $lean_count Lean 4 theorems (data/findings_verified.json has $json_count findings)."
+          test "$lean_count" -eq "$json_count"

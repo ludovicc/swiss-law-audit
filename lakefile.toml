@@ -1,0 +1,12 @@
+name = "swiss-law-audit"
+version = "0.1.0"
+defaultTargets = ["SwissLawAudit", "Proofs"]
+
+[[lean_lib]]
+name = "SwissLawAudit"
+srcDir = "lean"
+
+[[lean_lib]]
+name = "Proofs"
+srcDir = "lean/proofs"
+roots = ["Proofs_001", "Proofs_002", "Proofs_003", "Proofs_004"]
