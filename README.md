@@ -53,10 +53,12 @@ Inspired by [DVNS Law](https://www.dovevannoinostrisoldi.com/studi/dvns-law) (*e
 
 ## Executable Semantic Formalizations (Bommarito L3)
 
-Beyond the 568 corpus-wide structural/multilingual consistency proofs, this repository includes two **executable Lean 4 statutory engines** (zero `sorry`, built and kernel-verified by `lake build` in CI):
+Beyond the 568 corpus-wide structural/multilingual consistency proofs, this repository includes four **executable Lean 4 statutory engines** (zero `sorry`, built and kernel-verified by `lake build` in CI):
 
 - **2026 Federal Direct Tax (`DBG`, `SR 642.11`, Art. 16–36)** — [`dbg-formalization/lean/DbgFormal.lean`](dbg-formalization/lean/DbgFormal.lean): exact integer-Rappen tax & deduction engine with formal property proofs (tariff monotonicity, rounding boundaries, marriage penalty, dual-earner cliff) plus a **20-case live differential test** against the official ESTV Tax Calculator ([`dbg-formalization/data/estv_differential_2026.json`](dbg-formalization/data/estv_differential_2026.json)).
 - **2026 Supplementary Benefits (`ELG`, `SR 831.30`, Art. 9, 9a, 10, 11)** — [`elg-formalization/lean/ElgFormal.lean`](elg-formalization/lean/ElgFormal.lean): executable household eligibility & benefit calculation engine with formal proofs of wealth-threshold cliffs and marginal-benefit paradoxes.
+- **2026 Inheritance & Forced Heirship (`ZGB`, `SR 210`, Art. 457–473)** — [`zgb-formalization/lean/ZgbInheritance.lean`](zgb-formalization/lean/ZgbInheritance.lean): exact rational statutory-share & post-2023 forced-heirship engine proving 100% estate conservation, the ≥50% disposable quota floor, blended-family `Art. 473` usufruct bar, and the `Art. 472` pending-divorce cliff.
+- **2026 Criminal Sentencing & Limitations (`StGB`, `SR 311.0`, Art. 10, 34, 40, 49, 97, 99, 101, 103, 109)** — [`stgb-formalization/lean/StgbSentencing.lean`](stgb-formalization/lean/StgbSentencing.lean): executable offence-tier, concurrence (*Asperationsprinzip*), and limitation-period engine proving monotonicity, cap preservation, the 3-year double cliff (`7y → 10y → 15y`), and the 1-year execution cliff (`365d → 5y` vs. `366d → 15y`).
 
 ---
 

@@ -18,11 +18,11 @@ jobs:
 
       - name: Verify zero sorry/axiom and exact theorem count parity
         run: |
-          if grep -rnE '\b(sorry|axiom)\b' lean/ dbg-formalization/lean/ elg-formalization/lean/; then
+          if grep -rnE '\b(sorry|axiom)\b' lean/ dbg-formalization/lean/ elg-formalization/lean/ zgb-formalization/lean/ stgb-formalization/lean/; then
             echo "ERROR: Found sorry or axiom in Lean proof files!"
             exit 1
           fi
           lean_count=$(grep -h '^theorem proof_CH' lean/proofs/Proofs_*.lean | wc -l)
           json_count=$(python3 -c "import json; print(len(json.load(open('data/findings_verified.json'))))")
-          echo "Verified $lean_count audit theorems + DbgFormal + ElgFormal (data/findings_verified.json has $json_count findings)."
+          echo "Verified $lean_count audit theorems + DbgFormal + ElgFormal + ZgbInheritance + StgbSentencing (data/findings_verified.json has $json_count findings)."
           test "$lean_count" -eq "$json_count"
