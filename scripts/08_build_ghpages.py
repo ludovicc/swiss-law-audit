@@ -226,6 +226,15 @@ INDEX_HTML = """<!DOCTYPE html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Swiss Law Audit — Formal Verification (Lean 4) of Federal &amp; 26-Canton Legislation</title>
+<meta property="og:title" content="Swiss Law Audit — 846,244 Articles Checked in Lean 4" />
+<meta property="og:description" content="568 Lean 4 proofs across Swiss federal law, all 26 cantons &amp; all 10 largest cities, plus 4 executable L3 statutory engines (DBG, ELG, ZGB, StGB) and Route C constitutional reasoning." />
+<meta property="og:image" content="https://mancap314.github.io/swiss-law-audit/og-card.png" />
+<meta property="og:url" content="https://mancap314.github.io/swiss-law-audit/" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Swiss Law Audit — 846,244 Articles Checked in Lean 4" />
+<meta name="twitter:description" content="568 Lean 4 proofs across Swiss federal law, all 26 cantons &amp; all 10 largest cities, plus 4 executable L3 engines (Route A + B + C)." />
+<meta name="twitter:image" content="https://mancap314.github.io/swiss-law-audit/og-card.png" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <style>__SHARED_CSS__</style>
 </head>
