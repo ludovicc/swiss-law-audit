@@ -1,5 +1,6 @@
 {
   "name": "exampleCompany",
+  "subject": "company",
   "description": "A mid-sized Swiss services company: corporation, 120 employees, CHF 40 million turnover, processes personal data, uses a processor, does not collect all data directly, uses automated decisions, has an auditor.",
   "facts": {
     "legalForm": "corporation",

@@ -7,6 +7,7 @@ namespace Company
 
 def rule_or_716a_1 : Rule :=
   { id := "OR-716a-1",
+    subject := .company,
     kind := .duty,
     actor := "board of directors",
     statement := "The board has inalienable and non-delegable duties: overall management, organisation, accounting and financial control, appointment and removal of management.",
@@ -16,6 +17,7 @@ def rule_or_716a_1 : Rule :=
 
 def rule_or_716a_2 : Rule :=
   { id := "OR-716a-2",
+    subject := .company,
     kind := .power,
     actor := "board of directors",
     statement := "The board may assign preparation, execution or supervision to committees or members, and must report adequately to the board.",
@@ -25,6 +27,7 @@ def rule_or_716a_2 : Rule :=
 
 def rule_or_957_1 : Rule :=
   { id := "OR-957-1",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "Companies with turnover of at least CHF 500,000 and all legal persons must keep proper books and accounts.",
@@ -34,6 +37,7 @@ def rule_or_957_1 : Rule :=
 
 def rule_or_957_2 : Rule :=
   { id := "OR-957-2",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "Sole proprietors and partnerships below CHF 500,000 turnover only record income, expenditure and assets.",
@@ -44,6 +48,7 @@ def rule_or_957_2 : Rule :=
 
 def rule_or_958_1 : Rule :=
   { id := "OR-958-1",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "Financial reporting must present the economic position so that third parties can form a reliable judgment.",
@@ -53,6 +58,7 @@ def rule_or_958_1 : Rule :=
 
 def rule_or_958_3 : Rule :=
   { id := "OR-958-3",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "The annual report is prepared within six months of the fiscal year end, submitted for approval and signed.",
@@ -62,6 +68,7 @@ def rule_or_958_3 : Rule :=
 
 def rule_or_958f_1 : Rule :=
   { id := "OR-958f-1",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "Books, vouchers, the annual report and the audit report are kept for ten years.",
@@ -71,6 +78,7 @@ def rule_or_958f_1 : Rule :=
 
 def rule_or_962_1 : Rule :=
   { id := "OR-962-1",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "A listed company whose exchange requires it must also prepare statements under a recognised accounting standard.",
@@ -80,6 +88,7 @@ def rule_or_962_1 : Rule :=
 
 def rule_or_963_1 : Rule :=
   { id := "OR-963-1",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "A legal person controlling other companies prepares consolidated accounts.",
@@ -89,6 +98,7 @@ def rule_or_963_1 : Rule :=
 
 def rule_or_728_1 : Rule :=
   { id := "OR-728-1",
+    subject := .company,
     kind := .duty,
     actor := "company",
     statement := "The auditor must be independent and form an objective audit opinion.",
@@ -96,14 +106,114 @@ def rule_or_728_1 : Rule :=
     requirement := .action "check auditor independence against Art. 728(2) and document it",
     provenance := { sr := "220", article := "728", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Die Revisionsstelle muss unabhängig sein und sich ihr Prüfungsurteil objektiv bilden." } }
 
+def rule_or_p_321a_1 : Rule :=
+  { id := "OR-P-321a-1",
+    subject := .individual,
+    kind := .duty,
+    actor := "employee",
+    statement := "Perform the assigned work carefully and protect the employer's legitimate interests in good faith.",
+    appliesWhen := Condition.employed,
+    requirement := .action "do the work with due care and keep the employer's legitimate interests in view",
+    provenance := { sr := "220", article := "321a", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitnehmer hat die ihm übertragene Arbeit sorgfältig auszuführen und die berechtigten Interessen des Arbeitgebers in guten Treuen zu wahren." } }
+
+def rule_or_p_321a_4 : Rule :=
+  { id := "OR-P-321a-4",
+    subject := .individual,
+    kind := .duty,
+    actor := "employee",
+    statement := "Keep business secrets during employment and afterwards while the employer's interest requires it.",
+    appliesWhen := Condition.employed,
+    requirement := .action "keep the secrets, also after the employment ends",
+    provenance := { sr := "220", article := "321a", paragraph := "4", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitnehmer darf geheim zu haltende Tatsachen, wie namentlich Fabrikations- und Geschäftsgeheimnisse, von denen er im Dienst des Arbeitgebers Kenntnis erlangt, während des Arbeitsverhältnisses nicht verwerten oder anderen mitteilen; auch nach dessen Beendigung bleibt er zur Verschwiegenheit verpflichtet, soweit es zur Wahrung der berechtigten Interessen des Arbeitgebers erforderlich ist." } }
+
+def rule_or_p_322_1 : Rule :=
+  { id := "OR-P-322-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "You are entitled to the wage agreed, customary, or set by a standard or collective agreement.",
+    appliesWhen := Condition.employed,
+    requirement := .action "claim the agreed wage and check it against the NAV or CBA",
+    provenance := { sr := "220", article := "322", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitgeber hat dem Arbeitnehmer den Lohn zu entrichten, der verabredet oder üblich oder durch Normalarbeitsvertrag oder Gesamtarbeitsvertrag bestimmt ist." } }
+
+def rule_or_p_324a_1 : Rule :=
+  { id := "OR-P-324a-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "If you are unable to work through no fault of your own, the employer pays your wage for a limited time when the employment lasted or was agreed for more than three months.",
+    appliesWhen := Condition.and (Condition.employed) (Condition.workIncapacity),
+    requirement := .action "claim continued wage payment and check the three-month threshold",
+    provenance := { sr := "220", article := "324a", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Wird der Arbeitnehmer aus Gründen, die in seiner Person liegen, wie Krankheit, Unfall, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes, ohne sein Verschulden an der Arbeitsleistung verhindert, so hat ihm der Arbeitgeber für eine beschränkte Zeit den darauf entfallenden Lohn zu entrichten, samt einer angemessenen Vergütung für ausfallenden Naturallohn, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen ist." } }
+
+def rule_or_p_324a_2 : Rule :=
+  { id := "OR-P-324a-2",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "In the first service year the employer pays three weeks; afterwards a longer period set by agreement, NAV or CBA, or an appropriate period.",
+    appliesWhen := Condition.and (Condition.employed) (Condition.and (Condition.workIncapacity) (Condition.yearsOfServiceAtLeast 1)),
+    requirement := .action "after the first year, claim the longer period",
+    provenance := { sr := "220", article := "324a", paragraph := "2", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Sind durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag nicht längere Zeitabschnitte bestimmt, so hat der Arbeitgeber im ersten Dienstjahr den Lohn für drei Wochen und nachher für eine angemessene längere Zeit zu entrichten, je nach der Dauer des Arbeitsverhältnisses und den besonderen Umständen." } }
+
+def rule_or_p_329a_1 : Rule :=
+  { id := "OR-P-329a-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee under 20",
+    statement := "Until the completed 20th year you are entitled to at least five weeks of holidays per service year.",
+    appliesWhen := Condition.and (Condition.employed) (Condition.not (Condition.ageAtLeast 20)),
+    requirement := .action "take at least five weeks of holidays",
+    provenance := { sr := "220", article := "329a", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf Wochen Ferien zu gewähren." } }
+
+def rule_or_p_329a_2 : Rule :=
+  { id := "OR-P-329a-2",
+    subject := .individual,
+    kind := .power,
+    actor := "employee aged 20 or more",
+    statement := "From the completed 20th year you are entitled to at least four weeks of holidays per service year.",
+    appliesWhen := Condition.and (Condition.employed) (Condition.ageAtLeast 20),
+    requirement := .action "take at least four weeks of holidays",
+    provenance := { sr := "220", article := "329a", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf Wochen Ferien zu gewähren." } }
+
+def rule_or_p_335_2 : Rule :=
+  { id := "OR-P-335-2",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "You can ask for the termination to be justified in writing.",
+    appliesWhen := Condition.employed,
+    requirement := .action "request written reasons for the termination",
+    provenance := { sr := "220", article := "335", paragraph := "2", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Kündigende muss die Kündigung schriftlich begründen, wenn die andere Partei dies verlangt." } }
+
+def rule_or_p_336_1 : Rule :=
+  { id := "OR-P-336-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "A termination is abusive in the cases of Art. 336; you can object to it.",
+    appliesWhen := Condition.employed,
+    requirement := .openEnded "whether a termination is abusive is a legal judgment",
+    provenance := { sr := "220", article := "336", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Die Kündigung eines Arbeitsverhältnisses ist missbräuchlich, wenn eine Partei sie ausspricht:" } }
+
+def rule_or_p_341_1 : Rule :=
+  { id := "OR-P-341-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "During employment and one month after, you cannot waive claims under mandatory law or a mandatory collective agreement.",
+    appliesWhen := Condition.employed,
+    requirement := .action "do not waive mandatory claims; take advice before signing any waiver",
+    provenance := { sr := "220", article := "341", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Während der Dauer des Arbeitsverhältnisses und eines Monats nach dessen Beendigung kann der Arbeitnehmer auf Forderungen, die sich aus unabdingbaren Vorschriften des Gesetzes oder aus unabdingbaren Bestimmungen eines Gesamtarbeitsvertrages ergeben, nicht verzichten." } }
+
 def orCompanyRules : List Rule :=
-  [rule_or_716a_1, rule_or_716a_2, rule_or_957_1, rule_or_957_2, rule_or_958_1, rule_or_958_3, rule_or_958f_1, rule_or_962_1, rule_or_963_1, rule_or_728_1]
+  [rule_or_716a_1, rule_or_716a_2, rule_or_957_1, rule_or_957_2, rule_or_958_1, rule_or_958_3, rule_or_958f_1, rule_or_962_1, rule_or_963_1, rule_or_728_1, rule_or_p_321a_1, rule_or_p_321a_4, rule_or_p_322_1, rule_or_p_324a_1, rule_or_p_324a_2, rule_or_p_329a_1, rule_or_p_329a_2, rule_or_p_335_2, rule_or_p_336_1, rule_or_p_341_1]
 
 def orCompanyRegistry : ActRegistry :=
   { sr := "220"
     title := "Bundesgesetz"
     version := "2026-10-01"
     sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94"
-    articles := [⟨"716a", .covered⟩, ⟨"728", .covered⟩, ⟨"957", .covered⟩, ⟨"958", .covered⟩, ⟨"958f", .covered⟩, ⟨"962", .covered⟩, ⟨"963", .covered⟩] }
+    articles := [⟨"321a", .covered⟩, ⟨"322", .covered⟩, ⟨"324a", .covered⟩, ⟨"329a", .covered⟩, ⟨"335", .covered⟩, ⟨"336", .covered⟩, ⟨"341", .covered⟩, ⟨"716a", .covered⟩, ⟨"728", .covered⟩, ⟨"957", .covered⟩, ⟨"958", .covered⟩, ⟨"958f", .covered⟩, ⟨"962", .covered⟩, ⟨"963", .covered⟩] }
 
 end Company

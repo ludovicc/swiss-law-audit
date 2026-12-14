@@ -1,5 +1,6 @@
 {
   "name": "smallShop",
+  "subject": "company",
   "description": "A sole proprietorship with 3 employees and CHF 100,000 turnover: low-risk customer data, no processor, no automated decisions, no audit. Exercises the small-company path, including the nDSG Art. 12(5) record exemption and the OR Art. 957(2) reduced bookkeeping.",
   "facts": {
     "legalForm": "soleProprietorship",

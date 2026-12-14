@@ -180,6 +180,54 @@
       "quote": "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt.",
       "appliesWhen": {"and": [{"processesPersonalData": true}, {"receivedAccessRequest": true}]},
       "requirement": {"deadlineDays": 30}
+    },
+    {
+      "id": "DSG-P-19",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "data subject",
+      "statement": "You must be informed appropriately when your personal data are collected.",
+      "article": "19",
+      "paragraph": "1",
+      "quote": "Der Verantwortliche informiert die betroffene Person angemessen über die Beschaffung von Personendaten; diese Informationspflicht gilt auch, wenn die Daten nicht bei der betroffenen Person beschafft werden.",
+      "appliesWhen": {"dataProcessed": true},
+      "requirement": {"action": "ask for the information listed in Art. 19(2)"}
+    },
+    {
+      "id": "DSG-P-21",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "data subject",
+      "statement": "You can ask that a solely automated decision be reviewed by a natural person.",
+      "article": "21",
+      "paragraph": "2",
+      "quote": "Die betroffene Person kann verlangen, dass die automatisierte Einzelentscheidung von einer natürlichen Person überprüft wird.",
+      "appliesWhen": {"automatedDecision": true},
+      "requirement": {"action": "request human review and state your position first"}
+    },
+    {
+      "id": "DSG-P-25",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "data subject",
+      "statement": "You may ask whether personal data about you are processed.",
+      "article": "25",
+      "paragraph": "1",
+      "quote": "Jede Person kann vom Verantwortlichen Auskunft darüber verlangen, ob Personendaten über sie bearbeitet werden.",
+      "appliesWhen": {"dataProcessed": true},
+      "requirement": {"action": "send an access request to the controller"}
+    },
+    {
+      "id": "DSG-P-25-7",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "data subject",
+      "statement": "Once you ask, access is normally given within 30 days.",
+      "article": "25",
+      "paragraph": "7",
+      "quote": "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt.",
+      "appliesWhen": {"requestedAccess": true},
+      "requirement": {"deadlineDays": 30}
     }
   ]
 }

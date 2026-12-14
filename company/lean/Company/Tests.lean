@@ -13,24 +13,36 @@ example : rulesHaveUniqueIds allRules = true := by decide
 example : overridesResolve allRules = true := by decide
 
 -- Golden decisions: the exact obligation list per profile, in rule order.
-#guard (decide allRules exampleCompany).map (fun o => o.ruleId) ==
+#guard (decide allRules (companyFacts exampleCompany)).map (fun o => o.ruleId) ==
   ["OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7"]
-#guard (decide allRules smallShop).map (fun o => o.ruleId) ==
+#guard (decide allRules (individualFacts exampleEmployee)).map (fun o => o.ruleId) ==
+  ["OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7"]
+#guard (decide allRules (companyFacts smallShop)).map (fun o => o.ruleId) ==
   ["OR-957-2", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5", "DSG-19-1"]
+#guard (decide allRules (individualFacts youngApprentice)).map (fun o => o.ruleId) ==
+  ["OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-324a-1", "OR-P-324a-2", "OR-P-329a-1", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1"]
 
 -- Boundary pairs for every numeric threshold used by a rule:
 -- exactly n satisfies the threshold, n - 1 does not.
-example : (Condition.employeesAtLeast 250).holds { exampleCompany with employees := 249 } = false :=
+example : (Condition.employeesAtLeast 250).holds (companyFacts { exampleCompany with employees := 249 }) = false :=
   employeesAtLeast_below 250 (by decide) exampleCompany
-example : (Condition.employeesAtLeast 250).holds { exampleCompany with employees := 250 } = true :=
+example : (Condition.employeesAtLeast 250).holds (companyFacts { exampleCompany with employees := 250 }) = true :=
   employeesAtLeast_at 250 exampleCompany
-example : (Condition.turnoverAtLeast 500000).holds { exampleCompany with annualTurnoverChf := 499999 } = false :=
+example : (Condition.turnoverAtLeast 500000).holds (companyFacts { exampleCompany with annualTurnoverChf := 499999 }) = false :=
   turnoverAtLeast_below 500000 (by decide) exampleCompany
-example : (Condition.turnoverAtLeast 500000).holds { exampleCompany with annualTurnoverChf := 500000 } = true :=
+example : (Condition.turnoverAtLeast 500000).holds (companyFacts { exampleCompany with annualTurnoverChf := 500000 }) = true :=
   turnoverAtLeast_at 500000 exampleCompany
+example : (Condition.ageAtLeast 20).holds (individualFacts { exampleEmployee with age := 19 }) = false :=
+  ageAtLeast_below 20 (by decide) exampleEmployee
+example : (Condition.ageAtLeast 20).holds (individualFacts { exampleEmployee with age := 20 }) = true :=
+  ageAtLeast_at 20 exampleEmployee
+example : (Condition.yearsOfServiceAtLeast 1).holds (individualFacts { exampleEmployee with yearsOfService := 0 }) = false :=
+  yearsOfServiceAtLeast_below 1 (by decide) exampleEmployee
+example : (Condition.yearsOfServiceAtLeast 1).holds (individualFacts { exampleEmployee with yearsOfService := 1 }) = true :=
+  yearsOfServiceAtLeast_at 1 exampleEmployee
 
 -- An open-ended requirement is the only thing that escalates (general theorem).
-example (o : Obligation) (h : o ∈ decide allRules exampleCompany) :
+example (o : Obligation) (h : o ∈ decide allRules (companyFacts exampleCompany)) :
     o.escalate = true ↔ o.requirement.isOpenEnded = true := escalate_iff _ _ h
 
 end Company

@@ -1,0 +1,19 @@
+{
+  "name": "exampleEmployee",
+  "subject": "individual",
+  "description": "An employee of 32 with five years of service: personal data processed, an automated decision made, an access request pending, no work incapacity.",
+  "facts": {
+    "age": 32,
+    "employed": true,
+    "workIncapacity": false,
+    "dataProcessed": true,
+    "automatedDecision": true,
+    "requestedAccess": true,
+    "yearsOfService": 5
+  },
+  "expectedAll": [
+    "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2",
+    "OR-P-336-1", "OR-P-341-1",
+    "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7"
+  ]
+}

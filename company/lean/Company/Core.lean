@@ -1,18 +1,19 @@
 /-
-  CompanyCore.lean
-  Generic proof core for a company compliance layer over Swiss law.
+  Company/Core.lean
+  Generic proof core for a Swiss-law guidance layer over companies and individuals.
 
   Method (see company/README.md):
-  - facts: a typed Company structure, never strings;
-  - obligations: Rule values carrying a Condition, override edges and a
-    Provenance record (act, article, paragraph, version, source hash, quote);
+  - facts: typed Company and Individual structures, never strings;
+  - obligations: Rule values carrying a SubjectKind, a Condition, override
+    edges and a Provenance record (act, article, paragraph, version, source
+    hash, quote);
   - decision: decide filters the applicable rules and returns Obligations;
-  - assurance: general theorems about holds, decide and the registry,
-    plus boundary pairs for every numeric threshold;
-  - evidence: Provenance.complete and registrySound, checked on the
-    generated act data with `by decide`;
-  - judgment: the review level of an act is registry data, never a claim
-    made in Lean.
+  - assurance: general theorems about holds, decide and the registry, plus
+    boundary pairs for every numeric threshold;
+  - evidence: Provenance.complete and registrySound, checked on the generated
+    act data with `by decide`;
+  - judgment: the review level of an act is registry data, never a claim made
+    in Lean, and an open-ended requirement escalates instead of being guessed.
 
   Core Lean only, no Mathlib.
 -/
@@ -41,9 +42,8 @@ inductive Sector where
   | hospitality
   deriving DecidableEq, Repr
 
-/-- The facts the rules may depend on. Every field is typed; there is no
-    string atom and no free-form fact. Add a field only with the rule that
-    needs it. -/
+/-- The company facts the rules may depend on. Every field is typed; there is
+    no string atom and no free-form fact. -/
 structure Company where
   legalForm : LegalForm := .corporation
   sector : Sector := .services
@@ -62,8 +62,43 @@ structure Company where
   hasAudit : Bool := false
   deriving DecidableEq, Repr
 
-/-- A condition over Company facts. The constructors are the whole
-    vocabulary: a rule cannot test anything that is not here. -/
+/-- The individual facts the rules may depend on. One person in several roles
+    (data subject, employee, tenant, taxpayer), each fact typed. -/
+structure Individual where
+  age : Nat := 18
+  employed : Bool := false
+  workIncapacity : Bool := false
+  dataProcessed : Bool := false
+  automatedDecision : Bool := false
+  requestedAccess : Bool := false
+  yearsOfService : Nat := 0
+  deriving DecidableEq, Repr
+
+/-- One subject of guidance: a company, an individual, or both facts at once
+    (a sole proprietorship is a company and its owner an individual). -/
+structure Facts where
+  company : Option Company := none
+  individual : Option Individual := none
+  deriving DecidableEq, Repr
+
+def companyFacts (c : Company) : Facts := { company := some c }
+
+def individualFacts (p : Individual) : Facts := { individual := some p }
+
+/-- Evaluate a company predicate, false when no company facts are present. -/
+def inCompany (p : Company → Bool) (f : Facts) : Bool :=
+  match f.company with
+  | some c => p c
+  | none => false
+
+/-- Evaluate an individual predicate, false when no individual facts are present. -/
+def inIndividual (p : Individual → Bool) (f : Facts) : Bool :=
+  match f.individual with
+  | some i => p i
+  | none => false
+
+/-- A condition over Facts. The constructors are the whole vocabulary: a rule
+    cannot test anything that is not here. -/
 inductive Condition where
   | always
   | employeesAtLeast (n : Nat)
@@ -82,103 +117,163 @@ inductive Condition where
   | isListed
   | controlsOtherCompanies
   | hasAudit
+  | ageAtLeast (n : Nat)
+  | employed
+  | workIncapacity
+  | dataProcessed
+  | automatedDecision
+  | requestedAccess
+  | yearsOfServiceAtLeast (n : Nat)
   | and (a b : Condition)
   | or (a b : Condition)
   | not (a : Condition)
   deriving DecidableEq, Repr
 
-/-- Evaluation of a condition against a company's facts. -/
-def Condition.holds : Condition → Company → Bool
+/-- Evaluation of a condition against the facts. A company atom is false when
+    only individual facts are given, and conversely. -/
+def Condition.holds : Condition → Facts → Bool
   | .always, _ => true
-  | .employeesAtLeast n, c => decide (n ≤ c.employees)
-  | .turnoverAtLeast n, c => decide (n ≤ c.annualTurnoverChf)
-  | .legalFormIs f, c => c.legalForm == f
-  | .legalPerson, c =>
-    match c.legalForm with
-    | .corporation | .limitedLiability | .association | .foundation => true
-    | .soleProprietorship | .partnership => false
-  | .sectorIs s, c => c.sector == s
-  | .processesPersonalData, c => c.processesPersonalData
-  | .usesProcessor, c => c.usesProcessor
-  | .lowProcessingRisk, c => c.lowProcessingRisk
-  | .collectsDataDirectly, c => c.collectsDataDirectly
-  | .usesAutomatedDecisions, c => c.usesAutomatedDecisions
-  | .highRiskProcessing, c => c.highRiskProcessing
-  | .reportableBreach, c => c.reportableBreach
-  | .receivedAccessRequest, c => c.receivedAccessRequest
-  | .isListed, c => c.isListed
-  | .controlsOtherCompanies, c => c.controlsOtherCompanies
-  | .hasAudit, c => c.hasAudit
-  | .and a b, c => a.holds c && b.holds c
-  | .or a b, c => a.holds c || b.holds c
-  | .not a, c => !a.holds c
+  | .employeesAtLeast n, f => inCompany (fun c => decide (n ≤ c.employees)) f
+  | .turnoverAtLeast n, f => inCompany (fun c => decide (n ≤ c.annualTurnoverChf)) f
+  | .legalFormIs lf, f => inCompany (fun c => c.legalForm == lf) f
+  | .legalPerson, f =>
+    inCompany (fun c =>
+      match c.legalForm with
+      | .corporation | .limitedLiability | .association | .foundation => true
+      | .soleProprietorship | .partnership => false) f
+  | .sectorIs s, f => inCompany (fun c => c.sector == s) f
+  | .processesPersonalData, f => inCompany (fun c => c.processesPersonalData) f
+  | .usesProcessor, f => inCompany (fun c => c.usesProcessor) f
+  | .lowProcessingRisk, f => inCompany (fun c => c.lowProcessingRisk) f
+  | .collectsDataDirectly, f => inCompany (fun c => c.collectsDataDirectly) f
+  | .usesAutomatedDecisions, f => inCompany (fun c => c.usesAutomatedDecisions) f
+  | .highRiskProcessing, f => inCompany (fun c => c.highRiskProcessing) f
+  | .reportableBreach, f => inCompany (fun c => c.reportableBreach) f
+  | .receivedAccessRequest, f => inCompany (fun c => c.receivedAccessRequest) f
+  | .isListed, f => inCompany (fun c => c.isListed) f
+  | .controlsOtherCompanies, f => inCompany (fun c => c.controlsOtherCompanies) f
+  | .hasAudit, f => inCompany (fun c => c.hasAudit) f
+  | .ageAtLeast n, f => inIndividual (fun p => decide (n ≤ p.age)) f
+  | .employed, f => inIndividual (fun p => p.employed) f
+  | .workIncapacity, f => inIndividual (fun p => p.workIncapacity) f
+  | .dataProcessed, f => inIndividual (fun p => p.dataProcessed) f
+  | .automatedDecision, f => inIndividual (fun p => p.automatedDecision) f
+  | .requestedAccess, f => inIndividual (fun p => p.requestedAccess) f
+  | .yearsOfServiceAtLeast n, f => inIndividual (fun p => decide (n ≤ p.yearsOfService)) f
+  | .and a b, f => a.holds f && b.holds f
+  | .or a b, f => a.holds f || b.holds f
+  | .not a, f => !a.holds f
 
-@[simp] theorem holds_always (c : Company) : Condition.always.holds c = true := rfl
+@[simp] theorem holds_always (f : Facts) : Condition.always.holds f = true := rfl
 
-@[simp] theorem holds_and (a b : Condition) (c : Company) :
-    (Condition.and a b).holds c = (a.holds c && b.holds c) := rfl
+@[simp] theorem holds_and (a b : Condition) (f : Facts) :
+    (Condition.and a b).holds f = (a.holds f && b.holds f) := rfl
 
-@[simp] theorem holds_or (a b : Condition) (c : Company) :
-    (Condition.or a b).holds c = (a.holds c || b.holds c) := rfl
+@[simp] theorem holds_or (a b : Condition) (f : Facts) :
+    (Condition.or a b).holds f = (a.holds f || b.holds f) := rfl
 
-@[simp] theorem holds_not (a : Condition) (c : Company) :
-    (Condition.not a).holds c = !a.holds c := rfl
+@[simp] theorem holds_not (a : Condition) (f : Facts) :
+    (Condition.not a).holds f = !a.holds f := rfl
 
-/-- The exact meaning of a headcount threshold: this is the property the
-    boundary theorems below use. -/
+/-- A company atom is false when only individual facts are given. -/
+theorem company_atom_false_for_individual (p : Individual) :
+    Condition.processesPersonalData.holds (individualFacts p) = false := rfl
+
+/-- An individual atom is false when only company facts are given. -/
+theorem individual_atom_false_for_company (c : Company) :
+    Condition.employed.holds (companyFacts c) = false := rfl
+
+/-- The exact meaning of a headcount threshold. -/
 theorem employeesAtLeast_iff (n : Nat) (c : Company) :
-    (Condition.employeesAtLeast n).holds c = true ↔ n ≤ c.employees := by
-  simp [Condition.holds]
+    (Condition.employeesAtLeast n).holds (companyFacts c) = true ↔ n ≤ c.employees := by
+  simp [Condition.holds, companyFacts, inCompany]
 
 /-- The exact meaning of a turnover threshold. -/
 theorem turnoverAtLeast_iff (n : Nat) (c : Company) :
-    (Condition.turnoverAtLeast n).holds c = true ↔ n ≤ c.annualTurnoverChf := by
-  simp [Condition.holds]
+    (Condition.turnoverAtLeast n).holds (companyFacts c) = true ↔ n ≤ c.annualTurnoverChf := by
+  simp [Condition.holds, companyFacts, inCompany]
+
+/-- The exact meaning of an age threshold. -/
+theorem ageAtLeast_iff (n : Nat) (p : Individual) :
+    (Condition.ageAtLeast n).holds (individualFacts p) = true ↔ n ≤ p.age := by
+  simp [Condition.holds, individualFacts, inIndividual]
 
 /-- Boundary pair, accepted side: exactly n employees satisfies "at least n". -/
 theorem employeesAtLeast_at (n : Nat) (c : Company) :
-    (Condition.employeesAtLeast n).holds { c with employees := n } = true := by
-  simp [Condition.holds]
+    (Condition.employeesAtLeast n).holds (companyFacts { c with employees := n }) = true := by
+  simp [Condition.holds, companyFacts, inCompany]
 
 /-- Boundary pair, refused side: n - 1 employees does not satisfy "at least n".
     Both sides are needed: a one-sided proof also passes with the comparison
     flipped. -/
 theorem employeesAtLeast_below (n : Nat) (hn : 0 < n) (c : Company) :
-    (Condition.employeesAtLeast n).holds { c with employees := n - 1 } = false := by
+    (Condition.employeesAtLeast n).holds (companyFacts { c with employees := n - 1 }) = false := by
   have h : ¬ n ≤ n - 1 := by omega
-  simp [Condition.holds, h]
-
-/-- Weakening: a lower "at least" threshold follows from a higher one. -/
-theorem employeesAtLeast_weaken {n m : Nat} (h : n ≤ m) (c : Company)
-    (hc : (Condition.employeesAtLeast m).holds c = true) :
-    (Condition.employeesAtLeast n).holds c = true := by
-  rw [employeesAtLeast_iff] at hc ⊢
-  omega
+  simp [Condition.holds, companyFacts, inCompany, h]
 
 /-- Boundary pair, accepted side: exactly n turnover satisfies "at least n". -/
 theorem turnoverAtLeast_at (n : Nat) (c : Company) :
-    (Condition.turnoverAtLeast n).holds { c with annualTurnoverChf := n } = true := by
-  simp [Condition.holds]
+    (Condition.turnoverAtLeast n).holds (companyFacts { c with annualTurnoverChf := n }) = true := by
+  simp [Condition.holds, companyFacts, inCompany]
 
 /-- Boundary pair, refused side: n - 1 turnover does not satisfy "at least n". -/
 theorem turnoverAtLeast_below (n : Nat) (hn : 0 < n) (c : Company) :
-    (Condition.turnoverAtLeast n).holds { c with annualTurnoverChf := n - 1 } = false := by
+    (Condition.turnoverAtLeast n).holds (companyFacts { c with annualTurnoverChf := n - 1 }) = false := by
   have h : ¬ n ≤ n - 1 := by omega
-  simp [Condition.holds, h]
+  simp [Condition.holds, companyFacts, inCompany, h]
+
+/-- Boundary pair, accepted side for an age threshold. -/
+theorem ageAtLeast_at (n : Nat) (p : Individual) :
+    (Condition.ageAtLeast n).holds (individualFacts { p with age := n }) = true := by
+  simp [Condition.holds, individualFacts, inIndividual]
+
+/-- Boundary pair, refused side for an age threshold. -/
+theorem ageAtLeast_below (n : Nat) (hn : 0 < n) (p : Individual) :
+    (Condition.ageAtLeast n).holds (individualFacts { p with age := n - 1 }) = false := by
+  have h : ¬ n ≤ n - 1 := by omega
+  simp [Condition.holds, individualFacts, inIndividual, h]
+
+/-- The exact meaning of a years-of-service threshold. -/
+theorem yearsOfServiceAtLeast_iff (n : Nat) (p : Individual) :
+    (Condition.yearsOfServiceAtLeast n).holds (individualFacts p) = true ↔ n ≤ p.yearsOfService := by
+  simp [Condition.holds, individualFacts, inIndividual]
+
+/-- Boundary pair, accepted side for a years-of-service threshold. -/
+theorem yearsOfServiceAtLeast_at (n : Nat) (p : Individual) :
+    (Condition.yearsOfServiceAtLeast n).holds (individualFacts { p with yearsOfService := n }) = true := by
+  simp [Condition.holds, individualFacts, inIndividual]
+
+/-- Boundary pair, refused side for a years-of-service threshold. -/
+theorem yearsOfServiceAtLeast_below (n : Nat) (hn : 0 < n) (p : Individual) :
+    (Condition.yearsOfServiceAtLeast n).holds (individualFacts { p with yearsOfService := n - 1 }) = false := by
+  have h : ¬ n ≤ n - 1 := by omega
+  simp [Condition.holds, individualFacts, inIndividual, h]
+
+/-- Weakening: a lower "at least" threshold follows from a higher one. -/
+theorem employeesAtLeast_weaken {n m : Nat} (h : n ≤ m) (c : Company)
+    (hc : (Condition.employeesAtLeast m).holds (companyFacts c) = true) :
+    (Condition.employeesAtLeast n).holds (companyFacts c) = true := by
+  rw [employeesAtLeast_iff] at hc ⊢
+  omega
 
 /-- A conjunction can only be true when both parts are. -/
-theorem holds_and_elim {a b : Condition} {c : Company}
-    (h : (Condition.and a b).holds c = true) : a.holds c = true ∧ b.holds c = true := by
+theorem holds_and_elim {a b : Condition} {f : Facts}
+    (h : (Condition.and a b).holds f = true) : a.holds f = true ∧ b.holds f = true := by
   simpa using h
 
 /-- A disjunction is false only when both parts are. -/
-theorem holds_or_elim {a b : Condition} {c : Company}
-    (h : (Condition.or a b).holds c = false) : a.holds c = false ∧ b.holds c = false := by
+theorem holds_or_elim {a b : Condition} {f : Facts}
+    (h : (Condition.or a b).holds f = false) : a.holds f = false ∧ b.holds f = false := by
   simpa using h
 
-/-- The kind of norm a provision states. The first seven follow the rule shape
-    of lean-canadian-law; gate and saving are the extensions its pilot found
-    necessary and are kept here for the same reason. -/
+/-- The subject a rule addresses. Kept in the rule so a decision says who it is
+    for, and so the generator can refuse a rule that mixes vocabularies. -/
+inductive SubjectKind where
+  | company
+  | individual
+  deriving DecidableEq, Repr
+
+/-- The kind of norm a provision states. -/
 inductive NormKind where
   | duty
   | prohibition
@@ -191,8 +286,7 @@ inductive NormKind where
   | saving
   deriving DecidableEq, Repr
 
-/-- How one provision relates to another. Edges, not deletions: the overridden
-    rule keeps its own record. -/
+/-- How one provision relates to another. Edges, not deletions. -/
 inductive OverrideKind where
   | exception
   | specialis
@@ -207,7 +301,7 @@ structure Override where
   note : String := ""
   deriving DecidableEq, Repr
 
-/-- What the rule asks of the company. `openEnded` is the honest escape hatch:
+/-- What the rule asks of the subject. `openEnded` is the honest escape hatch:
     a duty that a machine cannot settle must escalate, not be guessed. -/
 inductive Requirement where
   | action (what : String)
@@ -241,6 +335,7 @@ def Provenance.complete (p : Provenance) : Bool :=
 /-- One encoded provision. -/
 structure Rule where
   id : String
+  subject : SubjectKind
   kind : NormKind
   actor : String
   statement : String
@@ -250,12 +345,27 @@ structure Rule where
   provenance : Provenance
   deriving DecidableEq, Repr
 
-def Rule.applicable (r : Rule) (c : Company) : Bool := r.appliesWhen.holds c
+/-- A rule only sees facts of its own subject: a company rule needs company
+    facts even when its condition is a negation. -/
+def Rule.subjectPresent (r : Rule) (f : Facts) : Bool :=
+  match r.subject with
+  | .company => f.company.isSome
+  | .individual => f.individual.isSome
 
-/-- What the company is actually asked to do, with its source article and the
+def Rule.applicable (r : Rule) (f : Facts) : Bool := r.subjectPresent f && r.appliesWhen.holds f
+
+/-- Applicability implies that the subject's facts are present. -/
+theorem applicable_subject_present (r : Rule) (f : Facts) (h : r.applicable f = true) :
+    r.subjectPresent f = true := by
+  have h' := h
+  simp [Rule.applicable] at h'
+  exact h'.1
+
+/-- What the subject is actually asked to do, with its source article and the
     exact version and hash it was read from (the audit trail of a decision). -/
 structure Obligation where
   ruleId : String
+  subject : SubjectKind
   kind : NormKind
   statement : String
   sr : String
@@ -267,11 +377,12 @@ structure Obligation where
   deriving DecidableEq, Repr
 
 /-- The decision engine: keep the rules whose condition holds, in rule order. -/
-def decide (rules : List Rule) (c : Company) : List Obligation :=
+def decide (rules : List Rule) (f : Facts) : List Obligation :=
   rules.filterMap fun r =>
-    if r.applicable c then
+    if r.applicable f then
       some
         { ruleId := r.id
+          subject := r.subject
           kind := r.kind
           statement := r.statement
           sr := r.provenance.sr
@@ -283,21 +394,21 @@ def decide (rules : List Rule) (c : Company) : List Obligation :=
     else
       none
 
-@[simp] theorem decide_nil (c : Company) : decide [] c = [] := rfl
+@[simp] theorem decide_nil (f : Facts) : decide [] f = [] := rfl
 
 /-- One applicable rule yields exactly one obligation, with its id. -/
-theorem decide_single (r : Rule) (c : Company) (h : r.applicable c = true) :
-    (decide [r] c).map (fun o => o.ruleId) = [r.id] := by
+theorem decide_single (r : Rule) (f : Facts) (h : r.applicable f = true) :
+    (decide [r] f).map (fun o => o.ruleId) = [r.id] := by
   simp [decide, h]
 
 /-- One inapplicable rule yields nothing. -/
-theorem decide_single_not (r : Rule) (c : Company) (h : r.applicable c = false) :
-    decide [r] c = [] := by
+theorem decide_single_not (r : Rule) (f : Facts) (h : r.applicable f = false) :
+    decide [r] f = [] := by
   simp [decide, h]
 
 /-- Everything decided comes from some rule that applies. -/
-theorem mem_decide {o : Obligation} {rules : List Rule} {c : Company}
-    (h : o ∈ decide rules c) : ∃ r, r ∈ rules ∧ r.applicable c = true ∧ o.ruleId = r.id := by
+theorem mem_decide {o : Obligation} {rules : List Rule} {f : Facts}
+    (h : o ∈ decide rules f) : ∃ r, r ∈ rules ∧ r.applicable f = true ∧ o.ruleId = r.id := by
   unfold decide at h
   rw [List.mem_filterMap] at h
   obtain ⟨r, hr, hsome⟩ := h
@@ -309,8 +420,8 @@ theorem mem_decide {o : Obligation} {rules : List Rule} {c : Company}
 
 /-- No rule produces two obligations: the engine keeps the rules' order and
     emits at most one obligation per rule. -/
-theorem decide_length_le (rules : List Rule) (c : Company) :
-    (decide rules c).length ≤ rules.length := by
+theorem decide_length_le (rules : List Rule) (f : Facts) :
+    (decide rules f).length ≤ rules.length := by
   unfold decide
   exact List.length_filterMap_le _ rules
 
@@ -358,8 +469,8 @@ def rulesHaveUniqueIds (rules : List Rule) : Bool :=
   (rules.map (fun r => r.id)).Nodup
 
 /-- Escalation is exactly the open-ended requirement, nothing else. -/
-theorem escalate_iff (rules : List Rule) (c : Company) {o : Obligation}
-    (h : o ∈ decide rules c) : o.escalate = true ↔ o.requirement.isOpenEnded = true := by
+theorem escalate_iff (rules : List Rule) (f : Facts) {o : Obligation}
+    (h : o ∈ decide rules f) : o.escalate = true ↔ o.requirement.isOpenEnded = true := by
   unfold decide at h
   rw [List.mem_filterMap] at h
   obtain ⟨r, _, hsome⟩ := h

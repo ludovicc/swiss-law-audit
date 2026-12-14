@@ -2,7 +2,7 @@
 
 A company compliance layer built on top of swiss-law-audit's corpus method.
 It answers, with evidence and machine-checked proofs, two questions for a
-company operating in Switzerland:
+company or an individual in Switzerland:
 
   1. which obligations apply to us, given our facts?
   2. where does the answer stop being a computation and need a lawyer?
@@ -19,11 +19,12 @@ explicit escalation when the law is open-ended.
      company/acts/*.json             articles modelled, per act
      Company.Core registrySound      every rule lands on a modelled article
   2. Facts
-     Company.Core Company           typed facts only, no string atoms
-     company/profiles/*.json        company profiles, generated into Lean
+     Company.Core Company, Individual, Facts  typed facts only, no string atoms
+     company/profiles/*.json        company and individual profiles,
+                                   generated into Lean
   3. Obligations as code
-     Company.Core Rule             kind, actor, condition, override edges,
-                                     requirement, provenance
+     Company.Core Rule             subject, kind, actor, condition, override
+                                   edges, requirement, provenance
      company/acts/*.json            one encoded provision per rule
   4. Decision
      Company.Core decide            applicable rules -> obligations, in order
@@ -34,8 +35,6 @@ explicit escalation when the law is open-ended.
                                      elimination, engine properties
      Company.Tests                 boundary pairs for every threshold used,
                                      registry/provenance/override checks
-     company/tools/check.py        axiom check: only propext,
-                                     Classical.choice, Quot.sound
   6. Evidence
      Company.Core Provenance       act, article, paragraph, version,
                                      source hash, verbatim quote
@@ -108,10 +107,12 @@ needs it. Nothing in an act JSON can test a fact that the core does not define.
 ## Current state
 
   Acts: nDSG (SR 235.1, version 2025-07-07) and OR (SR 220, version 2026-10-01)
-  Rules: 25 over 15 articles
-  Profiles: exampleCompany (mid-sized services corporation),
-            smallShop (sole proprietorship, small-company paths)
+  Rules: 39 over 22 articles: 25 for companies, 14 for individuals
+  Profiles: exampleCompany and smallShop (companies),
+            exampleEmployee and youngApprentice (individuals)
   Independent legal review: none yet; both acts are AI-checked only.
+  Measured cost: fetch of both acts 5.6 s, full Lean build 3 s, all checks 4 s,
+  zero LLM calls in the pipeline.
 
 ## Readings recorded as assumptions
 
@@ -131,6 +132,16 @@ Each is a legal reading, not a fact proved by the kernel:
     the exchange's own requirement is not modelled.
   - "juristische Personen" (OR 957) is the legalPerson condition:
     corporation, limited liability company, association, foundation.
+  - "vollendetes 20. Altersjahr" (OR 329a) is age ≥ 20, modelled as two
+    exclusive rules (five weeks below, four weeks from 20), so the boundary
+    is proved on both sides.
+  - OR Art. 324a's three weeks in the first service year are the statutory
+    default; longer periods by agreement, NAV or CBA are not modelled.
+  - The nDSG individual rules are powers (rights) of the data subject, not
+    duties: they tell a person what they can ask for, not what they must do.
+  - A rule only applies to its own subject (Rule.subjectPresent): a company
+    rule whose condition is a negation cannot fire on an individual, and
+    conversely.
   - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01).
     Rerunning fetch_act.py can advance them, and then everything is regenerated
     and re-checked.
@@ -138,7 +149,9 @@ Each is a legal reading, not a fact proved by the kernel:
 ## Limits
 
   - Only two acts are modelled. The remaining company-relevant acts (GwG,
-    MWSTG, UVG, AHVG, ArG, BEHG, ...) are not covered.
+    MWSTG, UVG, AHVG, ArG, BEHG, ...) are not covered, and individual guidance
+    covers only employment and data-subject rights, not tenancy, social
+    insurance, tax or family law.
   - The extraction from XML to facts is code, not proof; the registry records
     the exact source hashes so a reader can refetch and compare.
   - Rules are hand-encoded, and a quote match proves the words exist, not that

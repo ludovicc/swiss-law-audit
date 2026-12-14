@@ -22,6 +22,15 @@ def exampleCompany : Company :=
     controlsOtherCompanies := false,
     hasAudit := true }
 
+def exampleEmployee : Individual :=
+  { age := 32,
+    employed := true,
+    workIncapacity := false,
+    dataProcessed := true,
+    automatedDecision := true,
+    requestedAccess := true,
+    yearsOfService := 5 }
+
 def smallShop : Company :=
   { legalForm := .soleProprietorship,
     sector := .retail,
@@ -38,5 +47,14 @@ def smallShop : Company :=
     isListed := false,
     controlsOtherCompanies := false,
     hasAudit := false }
+
+def youngApprentice : Individual :=
+  { age := 17,
+    employed := true,
+    workIncapacity := true,
+    dataProcessed := false,
+    automatedDecision := false,
+    requestedAccess := false,
+    yearsOfService := 1 }
 
 end Company

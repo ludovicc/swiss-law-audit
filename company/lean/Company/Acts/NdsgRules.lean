@@ -7,6 +7,7 @@ namespace Company
 
 def rule_dsg_6_1 : Rule :=
   { id := "DSG-6-1",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "Personal data must be processed lawfully.",
@@ -16,6 +17,7 @@ def rule_dsg_6_1 : Rule :=
 
 def rule_dsg_6_2 : Rule :=
   { id := "DSG-6-2",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "Processing must be in good faith and proportionate.",
@@ -25,6 +27,7 @@ def rule_dsg_6_2 : Rule :=
 
 def rule_dsg_6_4 : Rule :=
   { id := "DSG-6-4",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "Data must be destroyed or anonymised once no longer needed for the purpose.",
@@ -34,6 +37,7 @@ def rule_dsg_6_4 : Rule :=
 
 def rule_dsg_8_1 : Rule :=
   { id := "DSG-8-1",
+    subject := .company,
     kind := .duty,
     actor := "controller or processor",
     statement := "Technical and organisational measures must give data security appropriate to the risk.",
@@ -43,6 +47,7 @@ def rule_dsg_8_1 : Rule :=
 
 def rule_dsg_12_1 : Rule :=
   { id := "DSG-12-1",
+    subject := .company,
     kind := .duty,
     actor := "controller or processor",
     statement := "Controllers and processors each keep a record of processing activities.",
@@ -52,6 +57,7 @@ def rule_dsg_12_1 : Rule :=
 
 def rule_dsg_12_5 : Rule :=
   { id := "DSG-12-5",
+    subject := .company,
     kind := .exemption,
     actor := "controller",
     statement := "The record may be omitted for companies under 250 employees whose processing carries low risk.",
@@ -62,6 +68,7 @@ def rule_dsg_12_5 : Rule :=
 
 def rule_dsg_19_1 : Rule :=
   { id := "DSG-19-1",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "The controller informs the data subject about the collection of personal data.",
@@ -71,6 +78,7 @@ def rule_dsg_19_1 : Rule :=
 
 def rule_dsg_19_5 : Rule :=
   { id := "DSG-19-5",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "If data are not collected from the subject, information is due within one month of receipt.",
@@ -80,6 +88,7 @@ def rule_dsg_19_5 : Rule :=
 
 def rule_dsg_21_1 : Rule :=
   { id := "DSG-21-1",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "The controller informs the data subject about solely automated individual decisions.",
@@ -89,6 +98,7 @@ def rule_dsg_21_1 : Rule :=
 
 def rule_dsg_21_2 : Rule :=
   { id := "DSG-21-2",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "The data subject can state their view and request human review of an automated decision.",
@@ -98,6 +108,7 @@ def rule_dsg_21_2 : Rule :=
 
 def rule_dsg_22_1 : Rule :=
   { id := "DSG-22-1",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "A data protection impact assessment is made in advance for high-risk processing.",
@@ -107,6 +118,7 @@ def rule_dsg_22_1 : Rule :=
 
 def rule_dsg_24_1 : Rule :=
   { id := "DSG-24-1",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "A security breach likely to cause high risk is reported to the EDÖB as soon as possible.",
@@ -116,6 +128,7 @@ def rule_dsg_24_1 : Rule :=
 
 def rule_dsg_24_3 : Rule :=
   { id := "DSG-24-3",
+    subject := .company,
     kind := .duty,
     actor := "processor",
     statement := "A processor reports a security breach to the controller as soon as possible.",
@@ -125,6 +138,7 @@ def rule_dsg_24_3 : Rule :=
 
 def rule_dsg_25_1 : Rule :=
   { id := "DSG-25-1",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "Anyone may ask whether personal data about them are processed.",
@@ -134,6 +148,7 @@ def rule_dsg_25_1 : Rule :=
 
 def rule_dsg_25_7 : Rule :=
   { id := "DSG-25-7",
+    subject := .company,
     kind := .duty,
     actor := "controller",
     statement := "Access is normally given within 30 days.",
@@ -141,8 +156,48 @@ def rule_dsg_25_7 : Rule :=
     requirement := .deadlineDays 30,
     provenance := { sr := "235.1", article := "25", paragraph := "7", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt." } }
 
+def rule_dsg_p_19 : Rule :=
+  { id := "DSG-P-19",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "You must be informed appropriately when your personal data are collected.",
+    appliesWhen := Condition.dataProcessed,
+    requirement := .action "ask for the information listed in Art. 19(2)",
+    provenance := { sr := "235.1", article := "19", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Der Verantwortliche informiert die betroffene Person angemessen über die Beschaffung von Personendaten; diese Informationspflicht gilt auch, wenn die Daten nicht bei der betroffenen Person beschafft werden." } }
+
+def rule_dsg_p_21 : Rule :=
+  { id := "DSG-P-21",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "You can ask that a solely automated decision be reviewed by a natural person.",
+    appliesWhen := Condition.automatedDecision,
+    requirement := .action "request human review and state your position first",
+    provenance := { sr := "235.1", article := "21", paragraph := "2", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die betroffene Person kann verlangen, dass die automatisierte Einzelentscheidung von einer natürlichen Person überprüft wird." } }
+
+def rule_dsg_p_25 : Rule :=
+  { id := "DSG-P-25",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "You may ask whether personal data about you are processed.",
+    appliesWhen := Condition.dataProcessed,
+    requirement := .action "send an access request to the controller",
+    provenance := { sr := "235.1", article := "25", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Jede Person kann vom Verantwortlichen Auskunft darüber verlangen, ob Personendaten über sie bearbeitet werden." } }
+
+def rule_dsg_p_25_7 : Rule :=
+  { id := "DSG-P-25-7",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "Once you ask, access is normally given within 30 days.",
+    appliesWhen := Condition.requestedAccess,
+    requirement := .deadlineDays 30,
+    provenance := { sr := "235.1", article := "25", paragraph := "7", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt." } }
+
 def ndsgRules : List Rule :=
-  [rule_dsg_6_1, rule_dsg_6_2, rule_dsg_6_4, rule_dsg_8_1, rule_dsg_12_1, rule_dsg_12_5, rule_dsg_19_1, rule_dsg_19_5, rule_dsg_21_1, rule_dsg_21_2, rule_dsg_22_1, rule_dsg_24_1, rule_dsg_24_3, rule_dsg_25_1, rule_dsg_25_7]
+  [rule_dsg_6_1, rule_dsg_6_2, rule_dsg_6_4, rule_dsg_8_1, rule_dsg_12_1, rule_dsg_12_5, rule_dsg_19_1, rule_dsg_19_5, rule_dsg_21_1, rule_dsg_21_2, rule_dsg_22_1, rule_dsg_24_1, rule_dsg_24_3, rule_dsg_25_1, rule_dsg_25_7, rule_dsg_p_19, rule_dsg_p_21, rule_dsg_p_25, rule_dsg_p_25_7]
 
 def ndsgRegistry : ActRegistry :=
   { sr := "235.1"
