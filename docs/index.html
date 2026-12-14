@@ -160,6 +160,7 @@
       <a class="nav-pill" href="#examples">Annotated Examples</a>
       <a class="nav-pill" href="#when">Duration &amp; Decades</a>
       <a class="nav-pill" href="#where">All 26 Cantons</a>
+      <a class="nav-pill" href="#municipal-pilot">Municipal Pilot</a>
       <a class="nav-pill" href="#simplify">Simplification &amp; Chains</a>
       <a class="nav-pill" href="#burden">Regulatory Domains</a>
       <a class="nav-pill" href="#explorer">558-Row Explorer</a>
@@ -439,6 +440,80 @@
       </div>
     </div>
     <div id="canton-grid" class="canton-grid"></div>
+  </section>
+
+  <section id="municipal-pilot" class="card">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+      <div>
+        <h2>Municipal Pilot — Biel/Bienne, Winterthur &amp; Luzern (463 Acts · 5 Findings)</h2>
+        <p class="kpi-sub">Exploratory city-level scan of major Swiss municipalities with open LexWork JSON APIs (<code>*.tlex.ch</code>; Basel is already covered under Canton <code>BS</code>). Kept separate from the 558-finding Federal + 26-Canton census.</p>
+      </div>
+      <span class="badge">Pilot · 8,055 Articles · Live Verified</span>
+    </div>
+    <div class="three-col" style="margin-bottom:14px;">
+      <div class="callout">
+        <div class="kpi-sub">Biel/Bienne (<code>biel-bienne.tlex.ch</code> · DE/FR)</div>
+        <div class="mono" style="font-size:18px;font-weight:700;">4 findings <span class="muted" style="font-size:12px;">/ 150 acts · 2,169 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Winterthur (<code>winterthur.tlex.ch</code> · DE)</div>
+        <div class="mono" style="font-size:18px;font-weight:700;">1 finding <span class="muted" style="font-size:12px;">/ 150 acts · 3,157 arts</span></div>
+      </div>
+      <div class="callout">
+        <div class="kpi-sub">Luzern (<code>luzern.tlex.ch</code> · DE)</div>
+        <div class="mono" style="font-size:18px;font-weight:700;">0 findings <span class="muted" style="font-size:12px;">/ 163 acts · 2,729 arts</span></div>
+      </div>
+    </div>
+    <div style="overflow-x:auto;">
+      <table>
+        <thead>
+          <tr>
+            <th>City</th>
+            <th>Defect Class</th>
+            <th>Statute &amp; Article</th>
+            <th>Verified Contradiction / Typo</th>
+            <th>Official Text</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Biel/Bienne</strong></td>
+            <td><span class="badge">Bilingual Monetary</span></td>
+            <td class="mono">4.3.1-2 · Art. 4 Abs. 1</td>
+            <td><em>Stiftung Krippen- und Pflegekinder</em>: annual spending cap is <strong>CHF 20,000/year in German</strong> (<em>höchstens aber CHF 20'000 pro Jahr</em>) vs. <strong>CHF 30,000/year in French</strong> (<em>au maximum CHF 30'000 par an</em>).</td>
+            <td><a href="https://biel-bienne.tlex.ch/app/de/texts_of_law/4.3.1-2" target="_blank" rel="noopener">DE &nearr;</a> · <a href="https://biel-bienne.tlex.ch/app/fr/texts_of_law/4.3.1-2" target="_blank" rel="noopener">FR &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Biel/Bienne</strong></td>
+            <td><span class="badge">Working vs. Calendar Days</span></td>
+            <td class="mono">1.5.3-1.4 · Art. 4 Abs. 1</td>
+            <td><em>Städtische Fahrzeugabstellplätze</em>: private cars qualify if used <strong>&gt; 180 working days/year in German</strong> (<em>180 Arbeitstagen</em>) vs. <strong>&gt; 180 calendar days/year in French</strong> (<em>180 jours</em>).</td>
+            <td><a href="https://biel-bienne.tlex.ch/app/de/texts_of_law/1.5.3-1.4" target="_blank" rel="noopener">DE &nearr;</a> · <a href="https://biel-bienne.tlex.ch/app/fr/texts_of_law/1.5.3-1.4" target="_blank" rel="noopener">FR &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Biel/Bienne</strong></td>
+            <td><span class="badge">Repeated Word Typo</span></td>
+            <td class="mono">1.0-2 · Art. 3 (DE)</td>
+            <td><em>Rat für französischsprachige Angelegenheiten</em>: <em>“zur Wahl <strong>vorgeschlagen vorgeschlagen</strong>.”</em></td>
+            <td><a href="https://biel-bienne.tlex.ch/app/de/texts_of_law/1.0-2" target="_blank" rel="noopener">DE &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Biel/Bienne</strong></td>
+            <td><span class="badge">Repeated Word Typo</span></td>
+            <td class="mono">4.3.1-3 · Art. 3 (FR)</td>
+            <td><em>Fondation gérée Jardin d'enfants</em>: <em>“financée par des contributions de <strong>tiers tiers</strong> ainsi que...”</em></td>
+            <td><a href="https://biel-bienne.tlex.ch/app/fr/texts_of_law/4.3.1-3" target="_blank" rel="noopener">FR &nearr;</a></td>
+          </tr>
+          <tr>
+            <td><strong>Winterthur</strong></td>
+            <td><span class="badge">Repeated Word Typo</span></td>
+            <td class="mono">4.1-1.2 · Art. 12 (DE)</td>
+            <td><em>Finanzstatut für die Volksschule</em>: <em>“gemäss Anhang 2 <strong>für für</strong> die allgemeinen Betriebskosten...”</em></td>
+            <td><a href="https://winterthur.tlex.ch/app/de/texts_of_law/4.1-1.2" target="_blank" rel="noopener">DE &nearr;</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <section id="explorer" class="card">
