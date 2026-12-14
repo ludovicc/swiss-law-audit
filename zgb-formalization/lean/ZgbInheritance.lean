@@ -108,7 +108,7 @@ def canGrantArt473Usufruct (f : Family) : Bool :=
   f.hasSpouse && f.hasDescendants && !f.hasNonCommonChild && !f.divorcePending
 
 -- =========================================================================
--- 4. Formal Verification Theorems (Zero sorry, Pure Lean 4 Kernel)
+-- 4. Formal Verification Theorems (Pure Lean 4 Kernel)
 -- =========================================================================
 
 /-- Theorem 1 (Exhaustive Conservation, Art. 457–466 ZGB):

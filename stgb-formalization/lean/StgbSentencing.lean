@@ -103,7 +103,7 @@ def asperationMonetaryMax (heaviestMaxUnits : Nat) : Nat :=
   min (heaviestMaxUnits + heaviestMaxUnits / 2) maxFineUnits
 
 -- =========================================================================
--- 5. Formal Verification Theorems (Zero sorry, Pure Lean 4 Kernel)
+-- 5. Formal Verification Theorems (Pure Lean 4 Kernel)
 -- =========================================================================
 
 /-- Theorem 1 (Clean Tripartite Partition, Art. 10 & Art. 103 StGB):
