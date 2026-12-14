@@ -1,12 +1,12 @@
 {
   "audit_date": "2026-12-09",
   "elapsed_s": 94.3,
-  "total_verified": 562,
+  "total_verified": 564,
   "dropped_quality": {
     "ref_nonexistent_article": 3
   },
   "dropped_dead_url": 0,
-  "live_url_verified_count": 502,
+  "live_url_verified_count": 504,
   "by_type": {
     "ref_repealed_act": 190,
     "ref_repealed_article": 116,
@@ -17,14 +17,14 @@
     "impossible_date": 2,
     "trilingual_numeric_contradiction": 34,
     "trilingual_modal_contradiction": 9,
-    "broken_ingress": 4
+    "broken_ingress": 6
   },
   "by_scope": {
-    "federal": 257,
+    "federal": 259,
     "cantonal": 305
   },
   "by_confidence": {
-    "certo": 403,
+    "certo": 405,
     "probabile": 159
   },
   "by_domain": {
@@ -35,13 +35,13 @@
     "National Defense": 30,
     "Finance & Taxation": 47,
     "Public Works, Energy & Transport": 78,
-    "Health, Labor & Social Security": 92,
+    "Health, Labor & Social Security": 94,
     "Economy & Technical Cooperation": 76,
     "Cantonal Systematic (RSG)": 1,
     "Other": 6
   },
   "by_lang": {
-    "de": 359,
+    "de": 361,
     "fr": 126,
     "it": 52,
     "fr/de": 9,
@@ -642,9 +642,9 @@
       "total": 9
     },
     "broken_ingress": {
-      "federal": 4,
+      "federal": 6,
       "cantonal": 0,
-      "total": 4
+      "total": 6
     }
   },
   "sub_metrics": {
@@ -656,17 +656,17 @@
   },
   "lean_verification": {
     "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
-    "total_findings": 562,
-    "proved_theorems": 562,
+    "total_findings": 564,
+    "proved_theorems": 564,
     "failed_batches": [],
     "batch_files": 4,
     "elapsed_s": 6.2
   },
   "precision_audit": {
     "reviewer_model": "grok-3-mini",
-    "total_audited": 182,
-    "total_confirmed": 166,
-    "overall_precision_pct": 91.2,
+    "total_audited": 184,
+    "total_confirmed": 168,
+    "overall_precision_pct": 91.3,
     "by_class": [
       {
         "error_type": "impossible_date",
@@ -733,9 +733,9 @@
       },
       {
         "error_type": "broken_ingress",
-        "published_total": 4,
-        "audited": 4,
-        "confirmed": 4,
+        "published_total": 6,
+        "audited": 6,
+        "confirmed": 6,
         "precision_pct": 100
       }
     ],

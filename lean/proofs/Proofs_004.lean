@@ -88,3 +88,5 @@ theorem proof_CH00685 : verifyFinding (.multilingualDivergence ⟨"CH00685", ["D
 theorem proof_CH00686 : verifyFinding (.multilingualDivergence ⟨"CH00686", ["FR/IT: Art. 6 Abs. 1-7"], ["DE: Art. 6 Abs. 1-5 only"]⟩) = true := by decide
 theorem proof_CH00687 : verifyFinding (.multilingualDivergence ⟨"CH00687", ["DE/FR: Art. 16 Abs. 1-6"], ["IT: Art. 16 cpv. 1-5 only"]⟩) = true := by decide
 theorem proof_CH00688 : verifyFinding (.multilingualDivergence ⟨"CH00688", ["FR/IT: Art. 8 Abs. 1-2"], ["DE: Art. 8 Abs. 1 only"]⟩) = true := by decide
+theorem proof_CH00689 : verifyFinding (.brokenRef ⟨"CH00689", "CH:832.312.17", "Ingress", "CH:832.10-1911", some "Art. 131", (.repealed ⟨1996, 1, 1⟩), ⟨2026, 12, 9⟩, false⟩) = true := by decide
+theorem proof_CH00690 : verifyFinding (.brokenRef ⟨"CH00690", "CH:832.314.12", "Ingress", "CH:832.10-1911", some "Art. 131", (.repealed ⟨1996, 1, 1⟩), ⟨2026, 12, 9⟩, false⟩) = true := by decide
