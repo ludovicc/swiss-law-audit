@@ -127,13 +127,13 @@ theorem forced_shares_at_most_half (f : Family) :
     totalForced (forcedShares f) ≤ 4 := by
   cases f with
   | mk sp de pa gp dv nc =>
-    cases sp <;> cases de <;> cases pa <;> cases gp <;> cases dv <;> decide
+    cases sp <;> cases de <;> cases pa <;> cases gp <;> cases dv <;> cases nc <;> decide
 
 theorem disposable_quota_at_least_half (f : Family) :
     disposableQuota f ≥ 4 := by
   cases f with
   | mk sp de pa gp dv nc =>
-    cases sp <;> cases de <;> cases pa <;> cases gp <;> cases dv <;> decide
+    cases sp <;> cases de <;> cases pa <;> cases gp <;> cases dv <;> cases nc <;> decide
 
 /-- Theorem 3 (Parents' Forced Heirship Abolished, Art. 470 Abs. 1 ZGB):
     Parents never hold a forced share under active 2026 Swiss law. -/

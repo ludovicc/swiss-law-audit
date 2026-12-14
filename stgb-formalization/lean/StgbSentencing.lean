@@ -143,8 +143,11 @@ theorem prosecution_prison_monotone (a b : Nat) (h : a ≤ b) :
     | some la, some lb => la ≤ lb
     | _, _ => True := by
   simp only [prosecutionLimitationYears, threeYearsDays]
-  split <;> split <;> try omega
-  all_goals (split <;> try omega)
+  by_cases ha1 : a > 1095 <;> by_cases hb1 : b > 1095
+  · simp [ha1, hb1]
+  · omega
+  · by_cases ha2 : a = 1095 <;> simp [ha1, hb1, ha2]
+  · by_cases ha2 : a = 1095 <;> by_cases hb2 : b = 1095 <;> simp [ha1, hb1, ha2, hb2] <;> omega
 
 /-- Theorem 5 (Monotonicity of Fixed-Term Execution Limitation, Art. 99 Abs. 1):
     A longer pronounced prison sentence never produces a shorter execution
@@ -152,9 +155,12 @@ theorem prosecution_prison_monotone (a b : Nat) (h : a ≤ b) :
 theorem execution_prison_monotone (a b : Nat) (h : a ≤ b) :
     executionLimitationYears (.prison a) ≤ executionLimitationYears (.prison b) := by
   simp only [executionLimitationYears, tenYearsDays, fiveYearsDays, oneYearDays]
-  split <;> split <;> try omega
-  all_goals (try split <;> try omega)
-  all_goals (try split <;> try omega)
+  by_cases ha1 : a ≥ 3650 <;> by_cases hb1 : b ≥ 3650 <;> simp [ha1, hb1] <;> try omega
+  · by_cases ha2 : a ≥ 1825 <;> simp [ha2]
+    by_cases ha3 : a > 365 <;> simp [ha3]
+  · by_cases ha2 : a ≥ 1825 <;> by_cases hb2 : b ≥ 1825 <;> simp [ha2, hb2] <;> try omega
+    · by_cases ha3 : a > 365 <;> simp [ha3]
+    · by_cases ha3 : a > 365 <;> by_cases hb3 : b > 365 <;> simp [ha3, hb3] <;> omega
 
 /-- Theorem 6 (Asperationsprinzip Cap Preservation, Art. 49 Abs. 1 & Art. 40 Abs. 2):
     For any valid statutory prison maximum `m <= 20 years`, the combined concurrence
