@@ -36,13 +36,14 @@ COMPANY_BOOL = [
     "usesAutomatedDecisions", "highRiskProcessing", "reportableBreach", "receivedAccessRequest",
     "isListed", "controlsOtherCompanies", "hasAudit", "legalPerson", "transfersAbroad",
     "consultedAdvisor", "solvencyThreatened", "hasBonds", "officeOrTechnicalStaff",
-    "nightWork", "continuousOperation",
+    "nightWork", "continuousOperation", "payEquityExempt", "payEquityEstablished",
 ]
 COMPANY_NAT = ["employeesAtLeast", "turnoverAtLeast"]
 COMPANY_ENUM = {"legalFormIs", "sectorIs"}
 INDIVIDUAL_BOOL = [
     "employed", "workIncapacity", "dataProcessed", "automatedDecision", "requestedAccess",
     "portabilityRequest", "inaccurateData", "accuracyDisputed", "tenant", "familyDuties",
+    "discriminationVictim", "harassmentVictim", "applicationRejected", "dismissalAfterComplaint",
 ]
 INDIVIDUAL_NAT = ["ageAtLeast", "yearsOfServiceAtLeast"]
 THRESHOLD_FIELDS = {
@@ -295,7 +296,8 @@ def main() -> int:
         elif subject == "individual":
             order = ["age", "employed", "workIncapacity", "dataProcessed", "automatedDecision",
                      "requestedAccess", "yearsOfService", "portabilityRequest", "inaccurateData",
-                     "accuracyDisputed", "tenant", "familyDuties"]
+                     "accuracyDisputed", "tenant", "familyDuties", "discriminationVictim",
+                     "harassmentVictim", "applicationRejected", "dismissalAfterComplaint"]
             unknown = set(facts) - set(order)
             if unknown:
                 raise GenError("profile %s: unknown individual facts %s" % (p["name"], sorted(unknown)))

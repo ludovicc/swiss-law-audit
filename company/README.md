@@ -106,14 +106,14 @@ needs it. Nothing in an act JSON can test a fact that the core does not define.
 
 ## Current state
 
-  Acts: nDSG (SR 235.1, version 2025-07-07), OR (SR 220, version 2026-10-01)
-        and ArG (SR 822.11, version 2023-09-01)
-  Rules: 73 over 47 articles: 44 for companies, 29 for individuals
-  Profiles: exampleCompany and smallShop (companies),
-            exampleEmployee and youngApprentice (individuals)
+  Acts: nDSG (SR 235.1, version 2025-07-07), OR (SR 220, version 2026-10-01),
+        ArG (SR 822.11, version 2023-09-01) and GlG (SR 151.1)
+  Rules: 89 over 58 articles: 54 for companies, 35 for individuals
+  Profiles: exampleCompany and smallShop (companies), exampleEmployee,
+            harassedEmployee and youngApprentice (individuals)
   Existing engines registered: 5 (DBG, ELG, ZGB, StGB, BV), never re-encoded
-  Independent legal review: none yet; all three acts are AI-checked only.
-  Measured cost: fetch of three acts 7 s, full Lean build 3 s, all checks 5 s,
+  Independent legal review: none yet; all four acts are AI-checked only.
+  Measured cost: fetch of four acts 8 s, full Lean build 3 s, all checks 6 s,
   zero LLM calls in the pipeline.
 
 ## Readings recorded as assumptions
@@ -157,16 +157,22 @@ Each is a legal reading, not a fact proved by the kernel:
   - ArG family duties (Art. 36) is one fact. The statutory definition
     (children under 15, dependent relatives) is not modelled, and the
     employer's duties are stated as the employee's powers.
+  - GlG Art. 13a to 13i (pay equity analysis) is modelled for private
+    employers with 100+ employees. The Art. 13b exemption grounds are one
+    fact (payEquityExempt), and the analysis method itself is not modelled.
+  - GlG discrimination is a victim fact (discriminationVictim,
+    harassmentVictim), not an adjudicated finding; the burden-of-proof rule
+    (Art. 6) is a power of the employee, not an automatic finding.
   - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01,
-    ArG 2023-09-01). Rerunning fetch_act.py can advance them, and then
-    everything is regenerated and re-checked.
+    ArG 2023-09-01, GlG 2020-07-01). Rerunning fetch_act.py can advance them,
+    and then everything is regenerated and re-checked.
 
 ## Limits
 
-  - Only three acts are modelled. The remaining company-relevant acts (GwG,
+  - Only four acts are modelled. The remaining company-relevant acts (GwG,
     MWSTG, UVG, AHVG, BEHG, ...) are not covered, and individual guidance
-    covers only employment, tenancy basics and data-subject rights, not
-    social insurance, tax or family law.
+    covers only employment, tenancy basics, equality and data-subject rights,
+    not social insurance, tax or family law.
   - The extraction from XML to facts is code, not proof; the registry records
     the exact source hashes so a reader can refetch and compare.
   - Rules are hand-encoded, and a quote match proves the words exist, not that

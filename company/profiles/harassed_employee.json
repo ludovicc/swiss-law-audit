@@ -1,0 +1,29 @@
+{
+  "name": "harassedEmployee",
+  "subject": "individual",
+  "description": "An employee of 40 with three years of service who was harassed and discriminated against: exercises the GlG remedies and the burden-of-proof rule.",
+  "facts": {
+    "age": 40,
+    "employed": true,
+    "workIncapacity": false,
+    "dataProcessed": false,
+    "automatedDecision": false,
+    "requestedAccess": false,
+    "yearsOfService": 3,
+    "portabilityRequest": false,
+    "inaccurateData": false,
+    "accuracyDisputed": false,
+    "tenant": false,
+    "familyDuties": false,
+    "discriminationVictim": true,
+    "harassmentVictim": true,
+    "applicationRejected": false,
+    "dismissalAfterComplaint": false
+  },
+  "expectedAll": [
+    "GLG-P-5-1", "GLG-P-5-3", "GLG-P-6-1",
+    "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2",
+    "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1",
+    "OR-P-336d-1", "OR-P-337-1", "ArG-13-1"
+  ]
+}

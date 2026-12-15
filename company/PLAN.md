@@ -127,7 +127,10 @@ together (AHVG with UVG, GlG with BehiG).
 - [ ] MWSTG 641.20: registration threshold, tax period, invoicing, deduction.
 - [ ] AHVG 831.10 and UVG 832.20: contribution and insured-salary rules.
 - [ ] GwG 955.0: due diligence, identification, beneficial owner, reporting.
-- [ ] GlG 151.1: equal pay, non-discrimination, burden of proof.
+- [x] GlG 151.1: discrimination and harassment ban, remedies, burden of proof,
+      pay equity analysis for 100+ employees with its exemptions and review,
+      employee information and listed-company publication (Arts. 3, 4, 5, 6,
+      8, 10, 13a, 13b, 13d, 13g, 13h).
 - [ ] SchKG 281.1: seizure limits, wage garnishment, hardship.
 - [ ] KVG 832.10 and BVG 831.40: premiums, benefits, vesting.
 

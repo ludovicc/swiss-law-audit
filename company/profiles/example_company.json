@@ -24,9 +24,12 @@
     "hasBonds": false,
     "officeOrTechnicalStaff": true,
     "nightWork": false,
-    "continuousOperation": false
+    "continuousOperation": false,
+    "payEquityExempt": false,
+    "payEquityEstablished": false
   },
   "expectedAll": [
+    "GLG-3-1", "GLG-3-2", "GLG-4-1", "GLG-13a-1", "GLG-13a-2", "GLG-13d-1", "GLG-13g-1",
     "OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1",
     "OR-728-1", "OR-328-1", "OR-725-1",
     "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1",

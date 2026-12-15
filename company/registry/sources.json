@@ -1,8 +1,86 @@
 {
-  "generated_at": "2026-12-15T00:02:19+00:00",
+  "generated_at": "2026-12-15T00:07:14+00:00",
   "audit_date": "2026-12-15",
   "method": "Fedlex SPARQL work + XML manifestation lookup; latest dateApplicability <= audit date per language; sha256 of each XML file",
   "acts": {
+    "151.1": {
+      "eli": "https://www.fedlex.admin.ch/eli/cc/1996/1498_1498_1498",
+      "title": "Bundesgesetz",
+      "languages": {
+        "de": {
+          "version": "2020-07-01",
+          "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20200701-de-xml-6.xml",
+          "sha256": "10c6c78b2069668c667ef8b18e0845cb3e0f87af4e3fcbd6ed557dd1e5f09204",
+          "bytes": 41418,
+          "articles": 28,
+          "duplicates": []
+        },
+        "fr": {
+          "version": "2020-07-01",
+          "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20200701-fr-xml-6.xml",
+          "sha256": "b97c25b39dda1ffad73e4572d4f1ed2c917b6df007a28fb5aca64e46d3841c0a",
+          "bytes": 45924,
+          "articles": 28,
+          "duplicates": []
+        },
+        "it": {
+          "version": "2020-07-01",
+          "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1498_1498_1498/20200701/it/xml/fedlex-data-admin-ch-eli-cc-1996-1498_1498_1498-20200701-it-xml-6.xml",
+          "sha256": "8484d414593744dd37f90ff9e0a1fd854f1048af1447c5c136120a17d8f3b683",
+          "bytes": 42562,
+          "articles": 28,
+          "duplicates": []
+        }
+      },
+      "articleList": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11und12",
+        "13",
+        "13a",
+        "13b",
+        "13c",
+        "13d",
+        "13e",
+        "13f",
+        "13g",
+        "13h",
+        "13i",
+        "14",
+        "15",
+        "16",
+        "17",
+        "17a",
+        "17b",
+        "18"
+      ],
+      "divergences": {
+        "fr": {
+          "missing": [
+            "11und12"
+          ],
+          "extra": [
+            "11et12"
+          ]
+        },
+        "it": {
+          "missing": [
+            "11und12"
+          ],
+          "extra": [
+            "11e12"
+          ]
+        }
+      }
+    },
     "220": {
       "eli": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377",
       "title": "Bundesgesetz",

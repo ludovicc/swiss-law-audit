@@ -67,6 +67,8 @@ structure Company where
   officeOrTechnicalStaff : Bool := false
   nightWork : Bool := false
   continuousOperation : Bool := false
+  payEquityExempt : Bool := false
+  payEquityEstablished : Bool := false
   deriving DecidableEq, Repr
 
 /-- The individual facts the rules may depend on. One person in several roles
@@ -84,6 +86,10 @@ structure Individual where
   accuracyDisputed : Bool := false
   tenant : Bool := false
   familyDuties : Bool := false
+  discriminationVictim : Bool := false
+  harassmentVictim : Bool := false
+  applicationRejected : Bool := false
+  dismissalAfterComplaint : Bool := false
   deriving DecidableEq, Repr
 
 /-- One subject of guidance: a company, an individual, or both facts at once
@@ -136,6 +142,8 @@ inductive Condition where
   | officeOrTechnicalStaff
   | nightWork
   | continuousOperation
+  | payEquityExempt
+  | payEquityEstablished
   | ageAtLeast (n : Nat)
   | employed
   | workIncapacity
@@ -148,6 +156,10 @@ inductive Condition where
   | accuracyDisputed
   | tenant
   | familyDuties
+  | discriminationVictim
+  | harassmentVictim
+  | applicationRejected
+  | dismissalAfterComplaint
   | and (a b : Condition)
   | or (a b : Condition)
   | not (a : Condition)
@@ -184,6 +196,8 @@ def Condition.holds : Condition → Facts → Bool
   | .officeOrTechnicalStaff, f => inCompany (fun c => c.officeOrTechnicalStaff) f
   | .nightWork, f => inCompany (fun c => c.nightWork) f
   | .continuousOperation, f => inCompany (fun c => c.continuousOperation) f
+  | .payEquityExempt, f => inCompany (fun c => c.payEquityExempt) f
+  | .payEquityEstablished, f => inCompany (fun c => c.payEquityEstablished) f
   | .ageAtLeast n, f => inIndividual (fun p => decide (n ≤ p.age)) f
   | .employed, f => inIndividual (fun p => p.employed) f
   | .workIncapacity, f => inIndividual (fun p => p.workIncapacity) f
@@ -196,6 +210,10 @@ def Condition.holds : Condition → Facts → Bool
   | .accuracyDisputed, f => inIndividual (fun p => p.accuracyDisputed) f
   | .tenant, f => inIndividual (fun p => p.tenant) f
   | .familyDuties, f => inIndividual (fun p => p.familyDuties) f
+  | .discriminationVictim, f => inIndividual (fun p => p.discriminationVictim) f
+  | .harassmentVictim, f => inIndividual (fun p => p.harassmentVictim) f
+  | .applicationRejected, f => inIndividual (fun p => p.applicationRejected) f
+  | .dismissalAfterComplaint, f => inIndividual (fun p => p.dismissalAfterComplaint) f
   | .and a b, f => a.holds f && b.holds f
   | .or a b, f => a.holds f || b.holds f
   | .not a, f => !a.holds f
