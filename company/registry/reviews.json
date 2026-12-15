@@ -27,6 +27,13 @@
     "scope": "All 10 modelled articles checked against the German consolidated text by the drafting agent.",
     "note": "Not an independent legal review. An AI check is never recorded as third-party."
   },
+  "832.20": {
+    "level": "ai-checked",
+    "reviewer": "",
+    "date": "2026-12-14",
+    "scope": "All 5 modelled articles checked against the German consolidated text by the drafting agent.",
+    "note": "Not an independent legal review. An AI check is never recorded as third-party."
+  },
   "831.10": {
     "level": "ai-checked",
     "reviewer": "",

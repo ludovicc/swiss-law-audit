@@ -1,0 +1,51 @@
+{
+  "sr": "832.20",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/1982/1676_1676_1676",
+  "lang": "de",
+  "version": "2026-01-01",
+  "sourceSha": "b7a794b65ff58d82d6e2113439048e0b4acc9ee27ca782e3aa5412c45090b167",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20260101-de-xml.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "3": {
+      "heading": "Beginn, Ende und Ruhen der Versicherung",
+      "text": "Art. 3Beginn, Ende und Ruhen der Versicherung 1 Die Versicherung beginnt an dem Tag, an dem das Arbeitsverhältnis anfängt oder erstmals Lohnanspruch besteht, in jedem Fall aber im Zeitpunkt, da der Arbeitnehmer sich auf den Weg zur Arbeit begibt. Für arbeitslose Personen beginnt sie mit dem Tag, an dem erstmals die Anspruchsvoraussetzungen nach Artikel 8 AVIG erfüllt sind oder Entschädigungen nach Artikel 29 AVIG bezogen werden. 2 Die Versicherung endet mit dem 31. Tag nach dem Tag, an dem der Anspruch auf mindestens den halben Lohn aufhört und für arbeitslose Personen mit dem 31. Tag nach dem Tag, an dem letztmals die Anspruchsvoraussetzungen nach Artikel 8 AVIG erfüllt oder Entschädigungen nach Artikel 29 AVIG bezogen worden sind. 3 Der Versicherer hat dem Versicherten die Möglichkeit zu bieten, die Versicherung durch besondere Abrede bis zu sechs Monaten zu verlängern. 4 Die Versicherung ruht, wenn der Versicherte der Militärversicherung oder einer ausländischen obligatorischen Unfallversicherung untersteht. 5 Der Bundesrat regelt die Vergütungen und Ersatzeinkünfte, die als Lohn gelten, sowie die Form und den Inhalt von Abreden über die Verlängerung von Versicherungen.",
+      "rules": [
+        "UVG-3-1",
+        "UVG-3-2",
+        "UVG-3-3"
+      ]
+    },
+    "12": {
+      "heading": "Sachschäden",
+      "text": "Art. 12Sachschäden Der Versicherte hat Anspruch auf Deckung der durch den Unfall verursachten Schäden an Sachen, die einen Körperteil oder eine Körperfunktion ersetzen. Für Brillen, Hörapparate und Zahnprothesen besteht ein Ersatzanspruch nur, wenn eine behandlungsbedürftige Körperschädigung vorliegt.",
+      "rules": [
+        "UVG-12-1"
+      ]
+    },
+    "15": {
+      "heading": "",
+      "text": "Art. 151 Taggelder und Renten werden nach dem versicherten Verdienst bemessen. 2 Als versicherter Verdienst gilt für die Bemessung der Taggelder der letzte vor dem Unfall bezogene Lohn, für die Bemessung der Renten der innerhalb eines Jahres vor dem Unfall bezogene Lohn. 3 Bei der Festsetzung des Höchstbetrags des versicherten Verdienstes nach Artikel 18 ATSG bezeichnet der Bundesrat die dazu gehörenden Nebenbezüge und Ersatzeinkünfte. Dabei sorgt er dafür, dass in der Regel mindestens 92 Prozent, aber nicht mehr als 96 Prozent der versicherten Arbeitnehmer zum vollen Verdienst versichert sind. Er erlässt Bestimmungen über den versicherten Verdienst in Sonderfällen, namentlich bei:a. langdauernder Taggeldberechtigung; b. Berufskrankheiten; c. Versicherten, die nicht oder noch nicht den berufsüblichen Lohn erhalten; d. Versicherten, die unregelmässig beschäftigt sind.",
+      "rules": [
+        "UVG-15-1",
+        "UVG-15-2"
+      ]
+    },
+    "91": {
+      "heading": "Prämienpflicht",
+      "text": "Art. 91Prämienpflicht 1 Die Prämien für die obligatorische Versicherung der Berufsunfälle und Berufskrankheiten trägt der Arbeitgeber. 2 Die Prämien für die obligatorische Versicherung der Nichtberufsunfälle gehen zu Lasten des Arbeitnehmers. Abweichende Abreden zugunsten des Arbeitnehmers bleiben vorbehalten. 3 Der Arbeitgeber schuldet den gesamten Prämienbetrag. Er zieht den Anteil des Arbeitnehmers vom Lohn ab. Dieser Abzug darf für den auf eine Lohnperiode entfallenden Prämienbetrag nur am Lohnbetrag dieser oder der unmittelbar nachfolgenden Periode stattfinden. Jede abweichende Abrede zuungunsten der Versicherten ist ungültig. 4 Die Arbeitslosenversicherung schuldet den gesamten Prämienbetrag der arbeitslosen Personen. Sie zieht den nach Artikel 22a Absatz 4 AVIG von der arbeitslosen Person geschuldeten Anteil von der Arbeitslosenentschädigung ab. Nehmen die arbeitslosen Personen an Programmen zur vorübergehenden Beschäftigung, an Berufspraktika oder an Bildungsmassnahmen teil, so entrichtet die Ausgleichsstelle der Arbeitslosenversicherung die Prämien für das Unfallrisiko während dieser Tätigkeiten an die Suva. 5 Die Invalidenversicherung übernimmt die Prämie für die obligatorische Versicherung der Berufsunfälle und Berufskrankheiten und für die obligatorische Versicherung der Nichtberufsunfälle der versicherten Personen nach Artikel 1a Absatz 1 Buchstabe c.",
+      "rules": [
+        "UVG-91-1",
+        "UVG-91-2"
+      ]
+    },
+    "92": {
+      "heading": "Festsetzung der Prämien",
+      "text": "Art. 92Festsetzung der Prämien 1 Die Prämien werden von den Versicherern in Promillen des versicherten Verdienstes festgesetzt. Sie bestehen aus einer dem Risiko entsprechenden Nettoprämie und aus Zuschlägen für die Verwaltungskosten, für die Kosten der Verhütung von Unfällen und Berufskrankheiten, für die nicht durch Zinsüberschüsse gedeckten Teuerungszulagen und für die allfällige Äufnung eines Ausgleichsfonds bei Grossereignissen. Die Versicherer können für die beiden obligatorischen Versicherungszweige je eine vom jeweiligen Risiko unabhängige Minimalprämie erheben; der Bundesrat legt die Höchstgrenze der Minimalprämie fest. 2 Für die Bemessung der Prämien in der Berufsunfallversicherung werden die Betriebe nach ihrer Art und ihren Verhältnissen in Klassen des Prämientarifs und innerhalb dieser in Stufen eingereiht; dabei werden insbesondere Unfallgefahr und Stand der Unfallverhütung berücksichtigt. Die Arbeitnehmer eines Betriebes können nach einzelnen Gruppen verschiedenen Klassen und Stufen zugeteilt werden. 3 Bei Zuwiderhandlung gegen Vorschriften über die Verhütung von Unfällen und Berufskrankheiten können die Betriebe jederzeit und auch rückwirkend in eine höhere Gefahrenstufe versetzt werden. 4 Änderungen in der Betriebsart und in den Betriebsverhältnissen sind dem zuständigen Versicherer innert 14 Tagen anzuzeigen. Bei erheblichen Änderungen kann der Versicherer die Zuteilung zu den Klassen und Stufen des Prämientarifs ändern, gegebenenfalls rückwirkend. 5 Aufgrund der Risikoerfahrungen kann der Versicherer von sich aus oder auf Antrag von Betriebsinhabern die Zuteilung bestimmter Betriebe zu den Klassen und Stufen des Prämientarifs jeweils auf den Beginn des Rechnungsjahres ändern. 6 Für die Bemessung der Prämien in der Nichtberufsunfallversicherung können Tarifklassen gebildet werden. Die Prämien dürfen nicht nach dem Geschlecht der versicherten Personen abgestuft werden. 7 Der Zuschlag für die Verwaltungskosten dient der Deckung der ordentlichen Aufwendungen, die den Versicherern aus der Durchführung der Unfallversicherung erwachsen. Der Bundesrat kann Höchstansätze für diesen Zuschlag festlegen. Er bestimmt die Frist für die Änderung der Prämientarife und die Neuzuteilung der Betriebe in Klassen und Stufen. Er erlässt Bestimmungen über die Prämienbemessung in Sonderfällen, namentlich bei den freiwillig und den von anerkannten Krankenkassen Versicherten.",
+      "rules": [
+        "UVG-92-4"
+      ]
+    }
+  }
+}

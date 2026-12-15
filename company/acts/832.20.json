@@ -1,0 +1,117 @@
+{
+  "sr": "832.20",
+  "module": "Uvg",
+  "shortTitle": "UVG",
+  "longTitle": "Bundesgesetz über die Unfallversicherung",
+  "whyCompanyRelevant": "Every employer: compulsory accident insurance, insured salary, premiums and reporting.",
+  "articles": {
+    "3": "covered",
+    "12": "covered",
+    "15": "covered",
+    "91": "covered",
+    "92": "covered"
+  },
+  "rules": [
+    {
+      "id": "UVG-3-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Accident insurance starts with the employment or the first wage claim, and covers the way to work.",
+      "article": "3",
+      "paragraph": "1",
+      "quote": "Die Versicherung beginnt an dem Tag, an dem das Arbeitsverhältnis anfängt oder erstmals Lohnanspruch besteht, in jedem Fall aber im Zeitpunkt, da der Arbeitnehmer sich auf den Weg zur Arbeit begibt.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "register every employee with the accident insurer from the first day" }
+    },
+    {
+      "id": "UVG-3-2",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Insurance ends 31 days after the wage claim falls below half.",
+      "article": "3",
+      "paragraph": "2",
+      "quote": "Die Versicherung endet mit dem 31. Tag nach dem Tag, an dem der Anspruch auf mindestens den halben Lohn aufhört",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "keep the insurance and report the end only after the 31-day period" }
+    },
+    {
+      "id": "UVG-15-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Benefits are measured on insured earnings: the last wage for daily allowances, the wage of the year before the accident for pensions.",
+      "article": "15",
+      "paragraph": "2",
+      "quote": "Als versicherter Verdienst gilt für die Bemessung der Taggelder der letzte vor dem Unfall bezogene Lohn, für die Bemessung der Renten der innerhalb eines Jahres vor dem Unfall bezogene Lohn.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "declare earnings correctly so that benefits are not underpaid" }
+    },
+    {
+      "id": "UVG-15-2",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "The insured earnings include the fringe benefits and substitute income designated by the Federal Council.",
+      "article": "15",
+      "paragraph": "3",
+      "quote": "Bei der Festsetzung des Höchstbetrags des versicherten Verdienstes nach Artikel 18 ATSG bezeichnet der Bundesrat die dazu gehörenden Nebenbezüge und Ersatzeinkünfte.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "include regular fringe benefits in the declared salary" }
+    },
+    {
+      "id": "UVG-91-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "The employer pays the premiums for occupational accidents and diseases; the employee bears non-occupational accident premiums.",
+      "article": "91",
+      "paragraph": "1",
+      "quote": "Die Prämien für die obligatorische Versicherung der Berufsunfälle und Berufskrankheiten trägt der Arbeitgeber.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "pay the occupational premium and the whole amount to the insurer" }
+    },
+    {
+      "id": "UVG-91-2",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "The employer owes the whole premium and may deduct only the employee's non-occupational share, from that or the next wage period.",
+      "article": "91",
+      "paragraph": "3",
+      "quote": "Der Arbeitgeber schuldet den gesamten Prämienbetrag. Er zieht den Anteil des Arbeitnehmers vom Lohn ab. Dieser Abzug darf für den auf eine Lohnperiode entfallenden Prämienbetrag nur am Lohnbetrag dieser oder der unmittelbar nachfolgenden Periode stattfinden. Jede abweichende Abrede zuungunsten der Versicherten ist ungültig.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "deduct only the employee share and only in time" }
+    },
+    {
+      "id": "UVG-92-4",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Changes in the nature or circumstances of the business are reported to the insurer within 14 days.",
+      "article": "92",
+      "paragraph": "4",
+      "quote": "Änderungen in der Betriebsart und in den Betriebsverhältnissen sind dem zuständigen Versicherer innert 14 Tagen anzuzeigen.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"deadlineDays": 14}
+    },
+    {
+      "id": "UVG-3-3",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "The insurer must offer to extend the insurance by agreement for up to six months.",
+      "article": "3",
+      "paragraph": "3",
+      "quote": "Der Versicherer hat dem Versicherten die Möglichkeit zu bieten, die Versicherung durch besondere Abrede bis zu sechs Monaten zu verlängern.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "ask the insurer for the extension before the 31-day period ends" }
+    },
+    {
+      "id": "UVG-12-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "You are entitled to cover for damage to items that replace a body part or function.",
+      "article": "12",
+      "paragraph": "1",
+      "quote": "Der Versicherte hat Anspruch auf Deckung der durch den Unfall verursachten Schäden an Sachen, die einen Körperteil oder eine Körperfunktion ersetzen.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "claim the replacement cost with the accident report" }
+    }
+  ]
+}

@@ -131,7 +131,9 @@ together (AHVG with UVG, GlG with BehiG).
 - [x] AHVG 831.10: employer contribution duty, 4.35 percent, deduction and remittance,
       employee's right to have contributions paid, damage liability and the
       subsidiary liability of the board (Arts. 12, 13, 14, 52).
-- [ ] UVG 832.20: insured salary, premiums, accident reporting.
+- [x] UVG 832.20: insurance start and end, insured earnings, employer and employee
+      premium shares, deduction limits, 14-day reporting, extension and
+      replacement-cost powers (Arts. 3, 12, 15, 91, 92).
 - [ ] GwG 955.0: due diligence, identification, beneficial owner, reporting.
 - [x] GlG 151.1: discrimination and harassment ban, remedies, burden of proof,
       pay equity analysis for 100+ employees with its exemptions and review,
