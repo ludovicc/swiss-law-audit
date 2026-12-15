@@ -147,7 +147,16 @@ together (AHVG with UVG, GlG with BehiG).
 
 ### Batch 4: procedure and constitutional frame
 
-- [ ] VwVG 172.021, BGG 173.110, ZPO 272: deadlines, remedies, costs.
+Design finding (2026-12-14, from the VwVG attempt): procedure rights attach to
+the party, a role that both a company and an individual can hold, not to the
+company or individual facts. Encoding VwVG by duplicating receivedRuling,
+deadlineMissed, restorationRequested and filesRequested on both structures
+would be the wrong model. First step of this batch:
+- [ ] Add `Facts.party : Option Party` (hasRepresentative, rulingReceived,
+      deadlineMissed, restorationRequested, filesRequested) with `inParty`, and
+      let a rule of either subject test party conditions.
+- [ ] Then encode VwVG 172.021 (Arts. 11, 24, 26, 29, 30, 32, 50, 52, 55, 64).
+- [ ] BGG 173.110, ZPO 272: appeals, deadlines, remedies, costs.
 - [ ] BV 101: only the company-relevant guarantees (property, economic
       freedom, equal treatment, legal hearing), each as an open-ended rule
       that escalates.
