@@ -68,9 +68,10 @@ explicit escalation when the law is open-ended.
   python3 company/tools/generate_rules.py  acts JSON -> Lean, evidence, tests
   python3 company/tools/check.py           all checks, including the Lean build
   python3 company/tools/check.py --no-lean data checks only
+  lake env lean company/examples/startup_qa.lean   founder and owner questions
 
-The whole pipeline costs seconds, not hours: two acts, 25 rules, one SPARQL
-lookup per act, no LLM call anywhere.
+The whole pipeline costs seconds, not hours: one SPARQL lookup per act, no
+LLM call anywhere.
 
 ## Adding an act
 
