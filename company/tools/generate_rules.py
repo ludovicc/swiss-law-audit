@@ -46,6 +46,7 @@ INDIVIDUAL_BOOL = [
     "employed", "workIncapacity", "dataProcessed", "automatedDecision", "requestedAccess",
     "portabilityRequest", "inaccurateData", "accuracyDisputed", "tenant", "familyDuties",
     "discriminationVictim", "harassmentVictim", "applicationRejected", "dismissalAfterComplaint",
+    "swissResident", "hasHealthInsurance", "needsMedicalTreatment", "modestMeans",
 ]
 INDIVIDUAL_NAT = ["ageAtLeast", "yearsOfServiceAtLeast"]
 PARTY_BOOL = ["hasRepresentative", "rulingReceived", "deadlineMissed", "restorationRequested", "filesRequested"]
@@ -309,7 +310,8 @@ def main() -> int:
             order = ["age", "employed", "workIncapacity", "dataProcessed", "automatedDecision",
                      "requestedAccess", "yearsOfService", "portabilityRequest", "inaccurateData",
                      "accuracyDisputed", "tenant", "familyDuties", "discriminationVictim",
-                     "harassmentVictim", "applicationRejected", "dismissalAfterComplaint"]
+                     "harassmentVictim", "applicationRejected", "dismissalAfterComplaint",
+                     "swissResident", "hasHealthInsurance", "needsMedicalTreatment", "modestMeans"]
             unknown = set(entity) - set(order)
             if unknown:
                 raise GenError("profile %s: unknown individual facts %s" % (p["name"], sorted(unknown)))

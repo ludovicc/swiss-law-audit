@@ -25,6 +25,17 @@
         "CH00113"
       ]
     },
+    "832.10": {
+      "count": 2,
+      "byType": {
+        "ref_nonexistent_article": 1,
+        "repeated_word": 1
+      },
+      "ids": [
+        "CH00114",
+        "CH00201"
+      ]
+    },
     "641.20": {
       "count": 2,
       "byType": {

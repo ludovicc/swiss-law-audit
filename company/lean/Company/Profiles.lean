@@ -105,7 +105,11 @@ def harassedEmployee : Individual :=
     discriminationVictim := true,
     harassmentVictim := true,
     applicationRejected := false,
-    dismissalAfterComplaint := false }
+    dismissalAfterComplaint := false,
+    swissResident := true,
+    hasHealthInsurance := true,
+    needsMedicalTreatment := true,
+    modestMeans := true }
 
 def harassedEmployeeFacts : Facts :=
   { individual := some harassedEmployee }

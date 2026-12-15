@@ -143,7 +143,10 @@ together (AHVG with UVG, GlG with BehiG).
       employee information and listed-company publication (Arts. 3, 4, 5, 6,
       8, 10, 13a, 13b, 13d, 13g, 13h).
 - [ ] SchKG 281.1: seizure limits, wage garnishment, hardship.
-- [ ] KVG 832.10 and BVG 831.40: premiums, benefits, vesting.
+- [x] KVG 832.10: compulsory insurance and its three-month deadline, free choice
+      of insurer, benefits for illness, premiums, cost sharing (franchise plus
+      10 percent) and cantonal premium reduction (Arts. 3, 4, 25, 61, 64, 65).
+- [ ] BVG 831.40: occupational pension, vesting, benefits.
 
 ### Batch 4: procedure and constitutional frame
 

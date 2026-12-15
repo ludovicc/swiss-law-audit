@@ -11,15 +11,16 @@ import Company.Acts.ZpoRules
 import Company.Acts.MwstgRules
 import Company.Acts.ArGRules
 import Company.Acts.AhvgRules
+import Company.Acts.KvgRules
 import Company.Acts.UvgRules
 import Company.Acts.GwgRules
 
 namespace Company
 
 def allRules : List Rule :=
-  bvRules ++ glGRules ++ vwvgRules ++ bggRules ++ orCompanyRules ++ ndsgRules ++ zpoRules ++ mwstgRules ++ arGRules ++ ahvgRules ++ uvgRules ++ gwgRules
+  bvRules ++ glGRules ++ vwvgRules ++ bggRules ++ orCompanyRules ++ ndsgRules ++ zpoRules ++ mwstgRules ++ arGRules ++ ahvgRules ++ kvgRules ++ uvgRules ++ gwgRules
 
 def allRegistries : List ActRegistry :=
-  [bvRegistry, glGRegistry, vwvgRegistry, bggRegistry, orCompanyRegistry, ndsgRegistry, zpoRegistry, mwstgRegistry, arGRegistry, ahvgRegistry, uvgRegistry, gwgRegistry]
+  [bvRegistry, glGRegistry, vwvgRegistry, bggRegistry, orCompanyRegistry, ndsgRegistry, zpoRegistry, mwstgRegistry, arGRegistry, ahvgRegistry, kvgRegistry, uvgRegistry, gwgRegistry]
 
 end Company

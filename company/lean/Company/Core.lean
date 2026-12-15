@@ -98,6 +98,10 @@ structure Individual where
   harassmentVictim : Bool := false
   applicationRejected : Bool := false
   dismissalAfterComplaint : Bool := false
+  swissResident : Bool := true
+  hasHealthInsurance : Bool := true
+  needsMedicalTreatment : Bool := false
+  modestMeans : Bool := false
   deriving DecidableEq, Repr
 
 /-- Procedure facts: a party role that a company and an individual can both
@@ -202,6 +206,10 @@ inductive Condition where
   | deadlineMissed
   | restorationRequested
   | filesRequested
+  | swissResident
+  | hasHealthInsurance
+  | needsMedicalTreatment
+  | modestMeans
   | and (a b : Condition)
   | or (a b : Condition)
   | not (a : Condition)
@@ -270,6 +278,10 @@ def Condition.holds : Condition → Facts → Bool
   | .deadlineMissed, f => inParty (fun p => p.deadlineMissed) f
   | .restorationRequested, f => inParty (fun p => p.restorationRequested) f
   | .filesRequested, f => inParty (fun p => p.filesRequested) f
+  | .swissResident, f => inIndividual (fun p => p.swissResident) f
+  | .hasHealthInsurance, f => inIndividual (fun p => p.hasHealthInsurance) f
+  | .needsMedicalTreatment, f => inIndividual (fun p => p.needsMedicalTreatment) f
+  | .modestMeans, f => inIndividual (fun p => p.modestMeans) f
   | .and a b, f => a.holds f && b.holds f
   | .or a b, f => a.holds f || b.holds f
   | .not a, f => !a.holds f

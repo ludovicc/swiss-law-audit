@@ -1,0 +1,101 @@
+{
+  "sr": "832.10",
+  "module": "Kvg",
+  "shortTitle": "KVG",
+  "longTitle": "Bundesgesetz über die Krankenversicherung",
+  "whyCompanyRelevant": "Every person resident in Switzerland, and every employer paying wages during incapacity: compulsory insurance, benefits, cost sharing, premiums, premium reduction.",
+  "articles": {
+    "3": "covered",
+    "4": "covered",
+    "25": "covered",
+    "61": "covered",
+    "64": "covered",
+    "65": "covered"
+  },
+  "rules": [
+    {
+      "id": "KVG-3-1",
+      "subject": "individual",
+      "kind": "duty",
+      "actor": "insured person",
+      "statement": "Anyone resident in Switzerland must take health insurance within three months of taking residence or birth.",
+      "article": "3",
+      "paragraph": "1",
+      "quote": "Jede Person mit Wohnsitz in der Schweiz muss sich innert drei Monaten nach der Wohnsitznahme oder der Geburt in der Schweiz für Krankenpflege versichern oder von ihrem gesetzlichen Vertreter beziehungsweise ihrer gesetzlichen Vertreterin versichern lassen.",
+      "appliesWhen": {"swissResident": true},
+      "requirement": {"deadlineMonths": 3}
+    },
+    {
+      "id": "KVG-4-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "You may freely choose among the authorised insurers.",
+      "article": "4",
+      "paragraph": "1",
+      "quote": "Die versicherungspflichtigen Personen können unter den Versicherern, die nach dem KVAG eine Bewilligung zur Durchführung der sozialen Krankenversicherung haben, frei wählen.",
+      "appliesWhen": {"swissResident": true},
+      "requirement": {"action": "compare insurers yearly; the basic insurance benefits are the same" }
+    },
+    {
+      "id": "KVG-25-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "The compulsory insurance covers the cost of diagnosis and treatment of illness and its consequences.",
+      "article": "25",
+      "paragraph": "1",
+      "quote": "Die obligatorische Krankenpflegeversicherung übernimmt die Kosten für die Leistungen, die der Diagnose oder Behandlung einer Krankheit und ihrer Folgen dienen.",
+      "appliesWhen": {"needsMedicalTreatment": true},
+      "requirement": {"action": "claim the benefit with the insurer; check whether a cost approval is needed" }
+    },
+    {
+      "id": "KVG-61-1",
+      "subject": "individual",
+      "kind": "duty",
+      "actor": "insured person",
+      "statement": "The insurer sets the premium; insured persons pay it.",
+      "article": "61",
+      "paragraph": "1",
+      "quote": "Der Versicherer legt die Prämien für seine Versicherten fest. Soweit dieses Gesetz keine Ausnahme vorsieht, erhebt der Versicherer von seinen Versicherten die gleichen Prämien.",
+      "appliesWhen": {"hasHealthInsurance": true},
+      "requirement": {"action": "pay the premium; arrears can lead to a default notice and loss of benefits" }
+    },
+    {
+      "id": "KVG-64-1",
+      "subject": "individual",
+      "kind": "duty",
+      "actor": "insured person",
+      "statement": "Insured persons share in the cost of the benefits they receive.",
+      "article": "64",
+      "paragraph": "1",
+      "quote": "Die Versicherten beteiligen sich an den Kosten der für sie erbrachten Leistungen.",
+      "appliesWhen": {"needsMedicalTreatment": true},
+      "requirement": {"calculation": "franchise plus share, with an annual cap"}
+    },
+    {
+      "id": "KVG-64-2",
+      "subject": "individual",
+      "kind": "duty",
+      "actor": "insured person",
+      "statement": "Cost sharing is a fixed annual deductible plus 10 percent of the costs above it, capped.",
+      "article": "64",
+      "paragraph": "2",
+      "quote": "Diese Kostenbeteiligung besteht aus:a. einem festen Jahresbetrag (Franchise); und b. 10 Prozent der die Franchise übersteigenden Kosten (Selbstbehalt).",
+      "appliesWhen": {"needsMedicalTreatment": true},
+      "requirement": {"calculation": "chosen franchise + 10 percent of the excess, up to the annual Selbstbehalt cap"}
+    },
+    {
+      "id": "KVG-65-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "The canton grants premium reductions to insured persons with modest means.",
+      "article": "65",
+      "paragraph": "1",
+      "quote": "Die Kantone gewähren den Versicherten in bescheidenen wirtschaftlichen Verhältnissen Prämienverbilligungen.",
+      "appliesWhen": {"modestMeans": true},
+      "requirement": {"action": "apply to the canton; the share is set per canton" }
+    }
+  ]
+}
