@@ -1,0 +1,83 @@
+{
+  "sr": "641.20",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/2009/615",
+  "lang": "de",
+  "version": "2025-03-31",
+  "sourceSha": "3eb05b4d9b2860839cd442c22c61940049fe5c6c6507c77bdaba4b9c366d038d",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/615/20250331/de/xml/fedlex-data-admin-ch-eli-cc-2009-615-20250331-de-xml-4.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "10": {
+      "heading": "Grundsatz",
+      "text": "Art. 10Grundsatz 1 Steuerpflichtig ist, wer unabhängig von Rechtsform, Zweck und Gewinnabsicht ein Unternehmen betreibt und:a. mit diesem Unternehmen Leistungen im Inland erbringt; oder b. Sitz, Wohnsitz oder Betriebsstätte im Inland hat. 1bis Ein Unternehmen betreibt, wer:a. eine auf die nachhaltige Erzielung von Einnahmen aus Leistungen ausgerichtete berufliche oder gewerbliche Tätigkeit selbstständig ausübt, unabhängig von der Höhe des Zuflusses von Mitteln, die nach Artikel 18 Absatz 2 nicht als Entgelt gelten; und b. unter eigenem Namen nach aussen auftritt. 1ter Das Erwerben, Halten und Veräussern von Beteiligungen nach Artikel 29 Absätze 2 und 3 stellt eine unternehmerische Tätigkeit dar. 2 Von der Steuerpflicht ist befreit, wer:a. innerhalb eines Jahres im In- und Ausland weniger als 100 000 Franken Umsatz aus Leistungen erzielt, die nicht nach Artikel 21 Absatz 2 von der Steuer ausgenommen sind; b. ein Unternehmen mit Sitz, Wohnsitz oder Betriebsstätte im Ausland betreibt, das im Inland, unabhängig vom Umsatz, ausschliesslich eine oder mehrere der folgenden Leistungsarten erbringt:1. von der Steuer befreite Leistungen, 1bis. von der Steuer ausgenommene Leistungen, 2. Dienstleistungen, deren Ort sich nach Artikel 8 Absatz 1 im Inland befindet; nicht von der Steuerpflicht befreit ist jedoch, wer Telekommunikations- oder elektronische Dienstleistungen an nicht steuerpflichtige Empfänger und Empfängerinnen erbringt, 3. Lieferung von Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme an steuerpflichtige Personen im Inland; c. als nicht gewinnstrebiger, ehrenamtlich geführter Sport- oder Kulturverein oder als gemeinnützige Organisation innerhalb eines Jahres im In- und Ausland weniger als 250 000 Franken Umsatz aus Leistungen erzielt, die nicht nach Artikel 21 Absatz 2 von der Steuer ausgenommen sind; d. ein Unternehmen mit Sitz, Wohnsitz oder Betriebsstätte im Inland betreibt, das im Inland ausschliesslich von der Steuer ausgenommene Leistungen erbringt. 2bis Der Umsatz berechnet sich nach den vereinbarten Entgelten ohne die Steuer. 3 Der Sitz im Inland sowie alle inländischen Betriebsstätten bilden zusammen ein Steuersubjekt.",
+      "rules": [
+        "MWSTG-10-1",
+        "MWSTG-10-2"
+      ]
+    },
+    "25": {
+      "heading": "Steuersätze",
+      "text": "Art. 25Steuersätze 1 Die Steuer beträgt 8,1 Prozent (Normalsatz); vorbehalten bleiben die Absätze 2 und 3. 2 Der reduzierte Steuersatz von 2,6 Prozent findet Anwendung:a. auf der Lieferung folgender Gegenstände:1. Wasser in Leitungen, 2. Lebensmittel nach dem Lebensmittelgesetz vom 20. Juni 2014, mit Ausnahme alkoholischer Getränke, 3. Vieh, Geflügel, Fische, 4. Getreide, 5. Sämereien, Setzknollen und -zwiebeln, lebende Pflanzen, Stecklinge, Pfropfreiser sowie Schnittblumen und Zweige, auch zu Arrangements, Sträussen, Kränzen und dergleichen veredelt; gesonderte Rechnungsstellung vorausgesetzt, unterliegt die Lieferung dieser Gegenstände auch dann dem reduzierten Steuersatz, wenn sie in Kombination mit einer zum Normalsatz steuerbaren Leistung erbracht wird, 6. Futtermittel, Silagesäuren, Streumittel für Tiere, 7. Dünger, Pflanzenschutzmittel, Mulch und anderes pflanzliches Abdeckmaterial, 8. Medikamente, 9. Zeitungen, Zeitschriften, Bücher und andere Druckerzeugnisse ohne Reklamecharakter der vom Bundesrat zu bestimmenden Arten, 10. Produkte für die Monatshygiene; abis. auf elektronische Zeitungen, Zeitschriften und Bücher ohne Reklamecharakter der vom Bundesrat zu bestimmenden Arten; b. auf den Dienstleistungen der Radio- und Fernsehgesellschaften, mit Ausnahme der Dienstleistungen mit gewerblichem Charakter; c. auf den Leistungen nach Artikel 21 Absatz 2 Ziffern 14–16; d. auf den Leistungen im Bereich der Landwirtschaft, die in einer mit der Urproduktion in unmittelbarem Zusammenhang stehenden Bearbeitung des Bodens oder Bearbeitung von mit dem Boden verbundenen Erzeugnissen der Urproduktion bestehen. 3 Für Lebensmittel, die im Rahmen von gastgewerblichen Leistungen abgegeben werden, gilt der Normalsatz. Als gastgewerbliche Leistung gilt die Abgabe von Lebensmitteln, wenn die steuerpflichtige Person sie beim Kunden oder bei der Kundin zubereitet beziehungsweise serviert oder wenn sie für deren Konsum an Ort und Stelle besondere Vorrichtungen bereithält. Sind Lebensmittel, mit Ausnahme alkoholischer Getränke, zum Mitnehmen oder zur Auslieferung bestimmt, so findet der reduzierte Steuersatz Anwendung, sofern geeignete organisatorische Massnahmen zur Abgrenzung dieser Leistungen von den gastgewerblichen Leistungen getroffen worden sind; andernfalls gilt der Normalsatz. Werden Lebensmittel, mit Ausnahme alkoholischer Getränke, in Verpflegungsautomaten angeboten, so findet der reduzierte Steuersatz Anwendung. 4 Die Steuer auf Beherbergungsleistungen beträgt 3,8 Prozent (Sondersatz). Der Sondersatz gilt bis zum 31. Dezember 2020 oder, sofern die Frist nach Artikel 196 Ziffer 14 Absatz 1 Bundesverfassung verlängert wird, bis längstens zum 31. Dezember 2027. Als Beherbergungsleistung gilt die Gewährung von Unterkunft einschliesslich der Abgabe eines Frühstücks, auch wenn dieses separat berechnet wird. 5 Der Bundesrat bestimmt die in Absatz 2 bezeichneten Gegenstände und Dienstleistungen näher; dabei beachtet er das Gebot der Wettbewerbsneutralität.",
+      "rules": [
+        "MWSTG-25-1"
+      ]
+    },
+    "26": {
+      "heading": "Rechnung",
+      "text": "Art. 26Rechnung 1 Der Leistungserbringer oder die Leistungserbringerin hat dem Leistungsempfänger oder der Leistungsempfängerin auf Verlangen eine Rechnung auszustellen, die den Anforderungen nach den Absätzen 2 und 3 genügt. 2 Die Rechnung muss den Leistungserbringer oder die Leistungserbringerin, den Leistungsempfänger oder die Leistungsempfängerin und die Art der Leistung eindeutig identifizieren und in der Regel folgende Elemente enthalten:a. den Namen und den Ort des Leistungserbringers oder der Leistungserbringerin, wie er oder sie im Geschäftsverkehr auftritt, den Hinweis, dass er oder sie im Register der steuerpflichtigen Personen eingetragen ist, sowie die Nummer, unter der er oder sie eingetragen ist; b. den Namen und den Ort des Leistungsempfängers oder der Leistungsempfängerin, wie er oder sie im Geschäftsverkehr auftritt; c. Datum oder Zeitraum der Leistungserbringung, soweit diese nicht mit dem Rechnungsdatum übereinstimmen; d. Art, Gegenstand und Umfang der Leistung; e. das Entgelt für die Leistung; f. den anwendbaren Steuersatz und den vom Entgelt geschuldeten Steuerbetrag; schliesst das Entgelt die Steuer ein, so genügt die Angabe des anwendbaren Steuersatzes. 3 Bei Rechnungen, die von automatisierten Kassen ausgestellt werden (Kassenzettel), müssen die Angaben über den Leistungsempfänger oder die Leistungsempfängerin nicht aufgeführt sein, sofern das auf dem Beleg ausgewiesene Entgelt einen vom Bundesrat festzusetzenden Betrag nicht übersteigt.",
+      "rules": [
+        "MWSTG-26-1"
+      ]
+    },
+    "27": {
+      "heading": "Unrichtiger oder unberechtigter Steuerausweis",
+      "text": "Art. 27Unrichtiger oder unberechtigter Steuerausweis 1 Wer nicht im Register der steuerpflichtigen Personen eingetragen ist oder wer das Meldeverfahren nach Artikel 38 anwendet, darf in Rechnungen nicht auf die Steuer hinweisen. 2 Wer in einer Rechnung eine Steuer ausweist, obwohl er zu deren Ausweis nicht berechtigt ist, oder wer für eine Leistung eine zu hohe Steuer ausweist, schuldet die ausgewiesene Steuer, es sei denn:a. es erfolgt eine Korrektur der Rechnung nach Absatz 4; oder b. er oder sie macht glaubhaft, dass dem Bund kein Steuerausfall entstanden ist; kein Steuerausfall entsteht namentlich, wenn der Rechnungsempfänger oder die Rechnungsempfängerin keinen Vorsteuerabzug vorgenommen hat oder die geltend gemachte Vorsteuer dem Bund zurückerstattet worden ist. 3 Die Rechtsfolgen von Absatz 2 treten auch bei Gutschriften ein, soweit der Gutschriftsempfänger oder die Gutschriftsempfängerin einer unberechtigt ausgewiesenen Steuer oder einem zu hohen Steuerbetrag nicht schriftlich widerspricht. 4 Die nachträgliche Korrektur einer Rechnung kann innerhalb des handelsrechtlich Zulässigen durch ein empfangsbedürftiges Dokument erfolgen, das auf die ursprüngliche Rechnung verweist und diese widerruft.",
+      "rules": [
+        "MWSTG-27-1"
+      ]
+    },
+    "28": {
+      "heading": "Grundsatz",
+      "text": "Art. 28Grundsatz 1 Die steuerpflichtige Person kann im Rahmen ihrer unternehmerischen Tätigkeit, unter Vorbehalt der Artikel 29 und 33, die folgenden Vorsteuern abziehen:a. die ihr in Rechnung gestellte Inlandsteuer; b. die von ihr deklarierte Bezugsteuer (Art. 45–49); c. die von ihr entrichtete oder zu entrichtende Einfuhrsteuer, die mit unbedingter Forderung veranlagt wurde oder die mit bedingter Forderung veranlagt wurde und fällig geworden ist, sowie die von ihr für die Einfuhr von Gegenständen deklarierte Steuer (Art. 52 und 63). 2 Hat die steuerpflichtige Person bei nicht steuerpflichtigen Landwirten und Landwirtinnen, Forstwirten und Forstwirtinnen, Gärtnern und Gärtnerinnen, Viehhändlern und Viehhändlerinnen und Milchsammelstellen Erzeugnisse der Landwirtschaft, der Forstwirtschaft, der Gärtnerei, Vieh oder Milch im Rahmen ihrer zum Vorsteuerabzug berechtigenden unternehmerischen Tätigkeit bezogen, so kann sie als Vorsteuer 2,6 Prozent des ihr in Rechnung gestellten Betrags abziehen. 3 Der Abzug der Vorsteuer nach Absatz 1 ist zulässig, wenn die steuerpflichtige Person nachweist, dass sie die Vorsteuer bezahlt hat.",
+      "rules": [
+        "MWSTG-28-1"
+      ]
+    },
+    "35": {
+      "heading": "Abrechnungsperiode",
+      "text": "Art. 35Abrechnungsperiode 1 Innerhalb der Steuerperiode erfolgt die Abrechnung der Steuer vierteljährlich. Bei der Abrechnung nach Saldosteuersätzen (Art. 37 Abs. 1 und 2) erfolgt die Abrechnung halbjährlich. 1bis Auf Antrag der steuerpflichtigen Person erfolgt die Abrechnung:a. bei regelmässigem Vorsteuerüberschuss: monatlich; b. bei einem Umsatz von nicht mehr als 5 005 000 Franken pro Jahr aus steuerbaren Leistungen: jährlich. 2 Auf Antrag gestattet die ESTV in begründeten Fällen andere Abrechnungsperioden und setzt die Bedingungen dafür fest.",
+      "rules": [
+        "MWSTG-35-1"
+      ]
+    },
+    "37": {
+      "heading": "Abrechnung nach Saldo- und nach Pauschalsteuersätzen",
+      "text": "Art. 37Abrechnung nach Saldo- und nach Pauschalsteuersätzen 1 Wer als steuerpflichtige Person jährlich nicht mehr als 5 024 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 108 000 Franken Steuern, berechnet nach dem für sie massgebenden Saldosteuersatz, zu bezahlen hat, kann nach der Saldosteuersatzmethode abrechnen. 2 Bei Anwendung der Saldosteuersatzmethode wird die Steuerforderung durch Multiplikation des Totals aller in einer Abrechnungsperiode erzielten steuerbaren Entgelte, einschliesslich Steuer, mit dem von der ESTV bewilligten Saldosteuersatz ermittelt. 3 Die Saldosteuersätze berücksichtigen die branchenübliche Vorsteuerquote. Sie werden von der ESTV nach Konsultation der betroffenen Branchenverbände festgelegt. 4 Die Abrechnung nach der Saldosteuersatzmethode ist bei der ESTV zu beantragen und muss während mindestens einer Steuerperiode beibehalten werden. Entscheidet sich die steuerpflichtige Person für die effektive Abrechnungsmethode, so kann sie frühestens nach drei Jahren zur Saldosteuersatzmethode wechseln. Wechsel sind jeweils auf Beginn einer Steuerperiode möglich. 5 Gemeinwesen und verwandte Einrichtungen, namentlich private Spitäler und Schulen oder konzessionierte Transportunternehmungen, sowie Vereine und Stiftungen können nach der Pauschalsteuersatzmethode abrechnen. Der Bundesrat regelt die Einzelheiten.",
+      "rules": [
+        "MWSTG-37-1"
+      ]
+    },
+    "45": {
+      "heading": "Bezugsteuerpflicht",
+      "text": "Art. 45Bezugsteuerpflicht 1 Der Bezugsteuer unterliegen:a. Dienstleistungen, deren Ort sich nach Artikel 8 Absatz 1 im Inland befindet und die erbracht werden durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen eingetragen sind, mit Ausnahme von Telekommunikations- oder elektronischen Dienstleistungen an nicht steuerpflichtige Empfänger und Empfängerinnen; b. die Einfuhr von Datenträgern ohne Marktwert mit den darin enthaltenen Dienstleistungen und Rechten (Art. 52 Abs. 2); c. die Lieferung von unbeweglichen Gegenständen im Inland, die nicht der Einfuhrsteuer unterliegt und die erbracht wird durch Unternehmen mit Sitz im Ausland, die nicht im Register der steuerpflichtigen Personen eingetragen sind, mit Ausnahme des Überlassens solcher Gegenstände zum Gebrauch oder zur Nutzung; d. die Lieferung von Elektrizität in Leitungen, Gas über das Erdgasverteilnetz und Fernwärme durch Unternehmen mit Sitz im Ausland an steuerpflichtige Personen im Inland; e. die Übertragung von Emissionsrechten, Zertifikaten und Bescheinigungen für Emissionsverminderungen, Herkunftsnachweisen für Elektrizität und ähnlichen Rechten, Bescheinigungen und Zertifikaten durch Unternehmen mit Sitz, Wohnsitz oder Betriebsstätte im Ausland oder Inland, die nicht nach Artikel 21 Absatz 2 Ziffer 19 Buchstabe e von der Inlandsteuer ausgenommen ist. 2 Steuerpflichtig für Leistungen nach Absatz 1 ist deren Empfänger oder Empfängerin, sofern er oder sie:a. nach Artikel 10 steuerpflichtig ist; oder b. im Kalenderjahr solche Leistungen für mehr als 10 000 Franken bezieht.",
+      "rules": [
+        "MWSTG-45-1"
+      ]
+    },
+    "63": {
+      "heading": "Verlagerung der Steuerentrichtung",
+      "text": "Art. 63Verlagerung der Steuerentrichtung 1 Die folgenden steuerpflichtigen Personen können die auf der Einfuhr von Gegenständen geschuldete Steuer, statt sie dem BAZG zu entrichten, in der periodischen Steuerabrechnung mit der ESTV deklarieren (Verlagerungsverfahren):a. bei der ESTV registrierte und nach der effektiven Methode abrechnende steuerpflichtige Importeure und Importeurinnen, sofern sie regelmässig Gegenstände ein- und ausführen und sich daraus regelmässig beachtliche Vorsteuerüberschüsse ergeben; b. Leistungserbringer oder Leistungserbringerinnen nach Artikel 20a, die im Register der steuerpflichtigen Personen eingetragen sind, sofern gegen sie keine administrative Massnahme nach Artikel 79a angeordnet worden ist. 2 Werden die im Verlagerungsverfahren eingeführten Gegenstände nach der Einfuhr im Inland noch bearbeitet oder verarbeitet, so kann die ESTV steuerpflichtigen Personen bewilligen, die bearbeiteten oder verarbeiteten Gegenstände ohne Berechnung der Steuer an andere steuerpflichtige Personen zu liefern. 3 Der Bundesrat regelt die Einzelheiten des Verlagerungsverfahrens.",
+      "rules": [
+        "MWSTG-63-1"
+      ]
+    },
+    "72": {
+      "heading": "Korrektur von Mängeln in der Abrechnung",
+      "text": "Art. 72Korrektur von Mängeln in der Abrechnung 1 Stellt die steuerpflichtige Person im Rahmen der Erstellung ihres Jahresabschlusses Mängel in ihren Steuerabrechnungen fest, so muss sie diese spätestens in der Abrechnung über jene Abrechnungsperiode korrigieren, in die der 180. Tag seit Ende des betreffenden Geschäftsjahres fällt. 2 Die steuerpflichtige Person ist verpflichtet, erkannte Mängel in Abrechnungen über zurückliegende Steuerperioden nachträglich zu korrigieren, soweit die Steuerforderungen dieser Steuerperioden nicht in Rechtskraft erwachsen oder verjährt sind. 3 Die nachträglichen Korrekturen der Abrechnungen haben in der von der ESTV vorgeschriebenen Form zu erfolgen. 4 Bei schwierig ermittelbaren systematischen Fehlern kann die ESTV der steuerpflichtigen Person eine Erleichterung nach Artikel 80 gewähren.",
+      "rules": [
+        "MWSTG-72-1"
+      ]
+    }
+  }
+}

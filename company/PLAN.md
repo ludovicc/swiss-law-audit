@@ -124,7 +124,10 @@ together (AHVG with UVG, GlG with BehiG).
 - [x] ArG 822.11: weekly maximum (45/50), 14-hour day, overtime caps and
       supplement, breaks, night work permit and consent, continuous operation,
       family-duties powers (Arts. 9, 10, 12, 13, 15, 16, 17, 24, 36).
-- [ ] MWSTG 641.20: registration threshold, tax period, invoicing, deduction.
+- [x] MWSTG 641.20: registration threshold and exemption, rates, invoice content,
+      showing tax without registration, input tax, quarterly settlement, net tax
+      rate method, acquisition tax, import deferral, annual correction
+      (Arts. 10, 25, 26, 27, 28, 35, 37, 45, 63, 72).
 - [ ] AHVG 831.10 and UVG 832.20: contribution and insured-salary rules.
 - [ ] GwG 955.0: due diligence, identification, beneficial owner, reporting.
 - [x] GlG 151.1: discrimination and harassment ban, remedies, burden of proof,

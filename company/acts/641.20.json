@@ -1,0 +1,143 @@
+{
+  "sr": "641.20",
+  "module": "Mwstg",
+  "shortTitle": "MWSTG",
+  "longTitle": "Mehrwertsteuergesetz",
+  "whyCompanyRelevant": "Every business above the registration threshold: registration, rates, invoices, periods, input tax.",
+  "articles": {
+    "10": "covered",
+    "25": "covered",
+    "26": "covered",
+    "27": "covered",
+    "28": "covered",
+    "35": "covered",
+    "37": "covered",
+    "45": "covered",
+    "63": "covered",
+    "72": "covered"
+  },
+  "rules": [
+    {
+      "id": "MWSTG-10-1",
+      "kind": "duty",
+      "actor": "taxable person",
+      "statement": "You are liable for VAT, and must register, once your turnover from taxable supplies reaches CHF 100,000 a year (read a contrario from the exemption).",
+      "article": "10",
+      "paragraph": "2",
+      "quote": "innerhalb eines Jahres im In- und Ausland weniger als 100 000 Franken Umsatz aus Leistungen erzielt",
+      "appliesWhen": {"turnoverAtLeast": 100000},
+      "requirement": {"action": "register with the ESTV before starting taxable supplies"}
+    },
+    {
+      "id": "MWSTG-10-2",
+      "kind": "exemption",
+      "actor": "taxable person",
+      "statement": "Below CHF 100,000 of taxable turnover a year you are exempt from VAT liability.",
+      "article": "10",
+      "paragraph": "2",
+      "quote": "Von der Steuerpflicht ist befreit, wer:a. innerhalb eines Jahres im In- und Ausland weniger als 100 000 Franken Umsatz aus Leistungen erzielt, die nicht nach Artikel 21 Absatz 2 von der Steuer ausgenommen sind;",
+      "appliesWhen": {"not": {"turnoverAtLeast": 100000}},
+      "overrides": [{"target": "MWSTG-10-1", "kind": "exception", "note": "Exemption below the threshold; voluntary registration is still possible."}],
+      "requirement": {"none": true}
+    },
+    {
+      "id": "MWSTG-25-1",
+      "kind": "duty",
+      "actor": "taxable person",
+      "statement": "The tax is 8.1 percent standard, 2.6 percent reduced and 3.8 percent for accommodation.",
+      "article": "25",
+      "paragraph": "1",
+      "quote": "Die Steuer beträgt 8,1 Prozent (Normalsatz); vorbehalten bleiben die Absätze 2 und 3.",
+      "appliesWhen": {"vatRegistered": true},
+      "requirement": {"calculation": "8.1 percent standard, 2.6 percent reduced (Art. 25(2)), 3.8 percent accommodation (Art. 25(4))"}
+    },
+    {
+      "id": "MWSTG-26-1",
+      "kind": "duty",
+      "actor": "supplier",
+      "statement": "On request you issue an invoice with the content required by Art. 26(2) and (3).",
+      "article": "26",
+      "paragraph": "1",
+      "quote": "Der Leistungserbringer oder die Leistungserbringerin hat dem Leistungsempfänger oder der Leistungsempfängerin auf Verlangen eine Rechnung auszustellen, die den Anforderungen nach den Absätzen 2 und 3 genügt.",
+      "appliesWhen": {"and": [{"vatRegistered": true}, {"issuesInvoices": true}]},
+      "requirement": {"action": "include supplier, customer, service, amount, rate, tax and date"}
+    },
+    {
+      "id": "MWSTG-27-1",
+      "kind": "prohibition",
+      "actor": "supplier",
+      "statement": "If you are not registered, you must not show tax on invoices.",
+      "article": "27",
+      "paragraph": "1",
+      "quote": "Wer nicht im Register der steuerpflichtigen Personen eingetragen ist oder wer das Meldeverfahren nach Artikel 38 anwendet, darf in Rechnungen nicht auf die Steuer hinweisen.",
+      "appliesWhen": {"not": {"vatRegistered": true}},
+      "requirement": {"action": "remove any tax mention from invoices and credit notes"}
+    },
+    {
+      "id": "MWSTG-28-1",
+      "kind": "power",
+      "actor": "taxable person",
+      "statement": "You may deduct input tax for business-related supplies, if you can prove payment.",
+      "article": "28",
+      "paragraph": "1",
+      "quote": "Die steuerpflichtige Person kann im Rahmen ihrer unternehmerischen Tätigkeit, unter Vorbehalt der Artikel 29 und 33, die folgenden Vorsteuern abziehen:",
+      "appliesWhen": {"and": [{"vatRegistered": true}, {"hasInputTax": true}]},
+      "requirement": {"action": "keep the invoices and proof of payment for each deducted input tax"}
+    },
+    {
+      "id": "MWSTG-35-1",
+      "kind": "duty",
+      "actor": "taxable person",
+      "statement": "Within the tax period, VAT is settled quarterly (monthly or yearly on request, half-yearly under the net tax rate method).",
+      "article": "35",
+      "paragraph": "1",
+      "quote": "Innerhalb der Steuerperiode erfolgt die Abrechnung der Steuer vierteljährlich.",
+      "appliesWhen": {"vatRegistered": true},
+      "requirement": {"deadlineMonths": 3}
+    },
+    {
+      "id": "MWSTG-37-1",
+      "kind": "power",
+      "actor": "taxable person",
+      "statement": "Up to CHF 5,024,000 turnover and CHF 108,000 tax you may settle using the net tax rate method.",
+      "article": "37",
+      "paragraph": "1",
+      "quote": "Wer als steuerpflichtige Person jährlich nicht mehr als 5 024 000 Franken Umsatz aus steuerbaren Leistungen erzielt und im gleichen Zeitraum nicht mehr als 108 000 Franken Steuern, berechnet nach dem für sie massgebenden Saldosteuersatz, zu bezahlen hat, kann nach der Saldosteuersatzmethode abrechnen.",
+      "appliesWhen": {"vatRegistered": true},
+      "requirement": {"action": "apply to the ESTV and keep the method for at least one period"}
+    },
+    {
+      "id": "MWSTG-45-1",
+      "kind": "duty",
+      "actor": "recipient",
+      "statement": "You owe acquisition tax on foreign services if you are taxable or buy more than CHF 10,000 a year.",
+      "article": "45",
+      "paragraph": "2",
+      "quote": "Steuerpflichtig für Leistungen nach Absatz 1 ist deren Empfänger oder Empfängerin, sofern er oder sie:a. nach Artikel 10 steuerpflichtig ist; oder b. im Kalenderjahr solche Leistungen für mehr als 10 000 Franken bezieht.",
+      "appliesWhen": {"acquiresForeignServices": true},
+      "requirement": {"action": "declare the acquisition tax in the period of the service" }
+    },
+    {
+      "id": "MWSTG-63-1",
+      "kind": "power",
+      "actor": "importing taxable person",
+      "statement": "Registered importers may declare import tax in the periodic settlement instead of paying it at the border.",
+      "article": "63",
+      "paragraph": "1",
+      "quote": "Die folgenden steuerpflichtigen Personen können die auf der Einfuhr von Gegenständen geschuldete Steuer, statt sie dem BAZG zu entrichten, in der periodischen Steuerabrechnung mit der ESTV deklarieren (Verlagerungsverfahren):",
+      "appliesWhen": {"and": [{"vatRegistered": true}, {"importsGoods": true}]},
+      "requirement": {"action": "apply for the deferral procedure if you import and export regularly" }
+    },
+    {
+      "id": "MWSTG-72-1",
+      "kind": "duty",
+      "actor": "taxable person",
+      "statement": "Errors found in the annual accounts are corrected by the settlement falling 180 days after the fiscal year end.",
+      "article": "72",
+      "paragraph": "1",
+      "quote": "Stellt die steuerpflichtige Person im Rahmen der Erstellung ihres Jahresabschlusses Mängel in ihren Steuerabrechnungen fest, so muss sie diese spätestens in der Abrechnung über jene Abrechnungsperiode korrigieren, in die der 180. Tag seit Ende des betreffenden Geschäftsjahres fällt.",
+      "appliesWhen": {"vatRegistered": true},
+      "requirement": {"deadlineDays": 180}
+    }
+  ]
+}

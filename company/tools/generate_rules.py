@@ -37,6 +37,7 @@ COMPANY_BOOL = [
     "isListed", "controlsOtherCompanies", "hasAudit", "legalPerson", "transfersAbroad",
     "consultedAdvisor", "solvencyThreatened", "hasBonds", "officeOrTechnicalStaff",
     "nightWork", "continuousOperation", "payEquityExempt", "payEquityEstablished",
+    "vatRegistered", "issuesInvoices", "hasInputTax", "acquiresForeignServices", "importsGoods",
 ]
 COMPANY_NAT = ["employeesAtLeast", "turnoverAtLeast"]
 COMPANY_ENUM = {"legalFormIs", "sectorIs"}

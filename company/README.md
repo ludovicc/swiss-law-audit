@@ -107,13 +107,14 @@ needs it. Nothing in an act JSON can test a fact that the core does not define.
 ## Current state
 
   Acts: nDSG (SR 235.1, version 2025-07-07), OR (SR 220, version 2026-10-01),
-        ArG (SR 822.11, version 2023-09-01) and GlG (SR 151.1)
-  Rules: 89 over 58 articles: 54 for companies, 35 for individuals
+        ArG (SR 822.11, version 2023-09-01), GlG (SR 151.1, version 2020-07-01)
+        and MWSTG (SR 641.20, version 2025-03-31)
+  Rules: 100 over 68 articles: 65 for companies, 35 for individuals
   Profiles: exampleCompany and smallShop (companies), exampleEmployee,
             harassedEmployee and youngApprentice (individuals)
   Existing engines registered: 5 (DBG, ELG, ZGB, StGB, BV), never re-encoded
-  Independent legal review: none yet; all four acts are AI-checked only.
-  Measured cost: fetch of four acts 8 s, full Lean build 3 s, all checks 6 s,
+  Independent legal review: none yet; all five acts are AI-checked only.
+  Measured cost: fetch of five acts 9 s, full Lean build 3 s, all checks 6 s,
   zero LLM calls in the pipeline.
 
 ## Readings recorded as assumptions
@@ -163,9 +164,14 @@ Each is a legal reading, not a fact proved by the kernel:
   - GlG discrimination is a victim fact (discriminationVictim,
     harassmentVictim), not an adjudicated finding; the burden-of-proof rule
     (Art. 6) is a power of the employee, not an automatic finding.
+  - MWSTG registration is modelled from Art. 10(2)(a) a contrario: at CHF
+    100,000 turnover the liability starts (the text exempts "less than").
+    That is why smallShop was lowered to CHF 90,000. The 2.6 percent reduced
+    rate and the 3.8 percent accommodation rate are stated as a calculation,
+    not applied to a specific supply.
   - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01,
-    ArG 2023-09-01, GlG 2020-07-01). Rerunning fetch_act.py can advance them,
-    and then everything is regenerated and re-checked.
+    ArG 2023-09-01, GlG 2020-07-01, MWSTG 2025-03-31). Rerunning fetch_act.py
+    can advance them, and then everything is regenerated and re-checked.
 
 ## Limits
 

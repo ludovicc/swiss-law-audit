@@ -26,7 +26,12 @@
     "nightWork": false,
     "continuousOperation": false,
     "payEquityExempt": false,
-    "payEquityEstablished": false
+    "payEquityEstablished": false,
+    "vatRegistered": true,
+    "issuesInvoices": true,
+    "hasInputTax": true,
+    "acquiresForeignServices": true,
+    "importsGoods": false
   },
   "expectedAll": [
     "GLG-3-1", "GLG-3-2", "GLG-4-1", "GLG-13a-1", "GLG-13a-2", "GLG-13d-1", "GLG-13g-1",
@@ -35,6 +40,8 @@
     "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1",
     "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7",
     "DSG-13-1", "DSG-16-1", "DSG-17-1",
+    "MWSTG-10-1", "MWSTG-25-1", "MWSTG-26-1", "MWSTG-28-1", "MWSTG-35-1",
+    "MWSTG-37-1", "MWSTG-45-1", "MWSTG-72-1",
     "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1"
   ]
 }

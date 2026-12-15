@@ -1,6 +1,16 @@
 {
   "note": "Broken references in the existing swiss-law-audit findings for the modelled acts. A warning, not a company duty: the act's own cross-references are unreliable at these points, so a rule resting on them needs care.",
   "acts": {
+    "641.20": {
+      "count": 2,
+      "byType": {
+        "repeated_word": 2
+      },
+      "ids": [
+        "CH00175",
+        "CH00176"
+      ]
+    },
     "220": {
       "count": 1,
       "byType": {

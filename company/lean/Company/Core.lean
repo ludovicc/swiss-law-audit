@@ -69,6 +69,11 @@ structure Company where
   continuousOperation : Bool := false
   payEquityExempt : Bool := false
   payEquityEstablished : Bool := false
+  vatRegistered : Bool := false
+  issuesInvoices : Bool := false
+  hasInputTax : Bool := false
+  acquiresForeignServices : Bool := false
+  importsGoods : Bool := false
   deriving DecidableEq, Repr
 
 /-- The individual facts the rules may depend on. One person in several roles
@@ -144,6 +149,11 @@ inductive Condition where
   | continuousOperation
   | payEquityExempt
   | payEquityEstablished
+  | vatRegistered
+  | issuesInvoices
+  | hasInputTax
+  | acquiresForeignServices
+  | importsGoods
   | ageAtLeast (n : Nat)
   | employed
   | workIncapacity
@@ -198,6 +208,11 @@ def Condition.holds : Condition → Facts → Bool
   | .continuousOperation, f => inCompany (fun c => c.continuousOperation) f
   | .payEquityExempt, f => inCompany (fun c => c.payEquityExempt) f
   | .payEquityEstablished, f => inCompany (fun c => c.payEquityEstablished) f
+  | .vatRegistered, f => inCompany (fun c => c.vatRegistered) f
+  | .issuesInvoices, f => inCompany (fun c => c.issuesInvoices) f
+  | .hasInputTax, f => inCompany (fun c => c.hasInputTax) f
+  | .acquiresForeignServices, f => inCompany (fun c => c.acquiresForeignServices) f
+  | .importsGoods, f => inCompany (fun c => c.importsGoods) f
   | .ageAtLeast n, f => inIndividual (fun p => decide (n ≤ p.age)) f
   | .employed, f => inIndividual (fun p => p.employed) f
   | .workIncapacity, f => inIndividual (fun p => p.workIncapacity) f

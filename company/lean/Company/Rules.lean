@@ -4,14 +4,15 @@
 import Company.Acts.GlGRules
 import Company.Acts.OrCompanyRules
 import Company.Acts.NdsgRules
+import Company.Acts.MwstgRules
 import Company.Acts.ArGRules
 
 namespace Company
 
 def allRules : List Rule :=
-  glGRules ++ orCompanyRules ++ ndsgRules ++ arGRules
+  glGRules ++ orCompanyRules ++ ndsgRules ++ mwstgRules ++ arGRules
 
 def allRegistries : List ActRegistry :=
-  [glGRegistry, orCompanyRegistry, ndsgRegistry, arGRegistry]
+  [glGRegistry, orCompanyRegistry, ndsgRegistry, mwstgRegistry, arGRegistry]
 
 end Company

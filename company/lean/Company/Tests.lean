@@ -14,13 +14,13 @@ example : overridesResolve allRules = true := by decide
 
 -- Golden decisions: the exact obligation list per profile, in rule order.
 #guard (decide allRules (companyFacts exampleCompany)).map (fun o => o.ruleId) ==
-  ["GLG-3-1", "GLG-3-2", "GLG-4-1", "GLG-13a-1", "GLG-13a-2", "GLG-13d-1", "GLG-13g-1", "OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "OR-328-1", "OR-725-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7", "DSG-13-1", "DSG-16-1", "DSG-17-1", "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1"]
+  ["GLG-3-1", "GLG-3-2", "GLG-4-1", "GLG-13a-1", "GLG-13a-2", "GLG-13d-1", "GLG-13g-1", "OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "OR-328-1", "OR-725-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7", "DSG-13-1", "DSG-16-1", "DSG-17-1", "MWSTG-10-1", "MWSTG-25-1", "MWSTG-26-1", "MWSTG-28-1", "MWSTG-35-1", "MWSTG-37-1", "MWSTG-45-1", "MWSTG-72-1", "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1"]
 #guard (decide allRules (individualFacts exampleEmployee)).map (fun o => o.ruleId) ==
   ["GLG-P-6-1", "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7", "DSG-P-28", "DSG-P-32-2", "ArG-13-1", "ArG-P-36-1", "ArG-P-36-3", "ArG-P-36-4"]
 #guard (decide allRules (individualFacts harassedEmployee)).map (fun o => o.ruleId) ==
   ["GLG-P-5-1", "GLG-P-5-3", "GLG-P-6-1", "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "ArG-13-1"]
 #guard (decide allRules (companyFacts smallShop)).map (fun o => o.ruleId) ==
-  ["GLG-3-1", "GLG-3-2", "GLG-4-1", "OR-957-2", "OR-328-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5", "DSG-19-1", "DSG-13-1", "ArG-9-50", "ArG-10-3", "ArG-12-2", "ArG-15-1"]
+  ["GLG-3-1", "GLG-3-2", "GLG-4-1", "OR-957-2", "OR-328-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5", "DSG-19-1", "DSG-13-1", "MWSTG-10-2", "MWSTG-27-1", "ArG-9-50", "ArG-10-3", "ArG-12-2", "ArG-15-1"]
 #guard (decide allRules (individualFacts youngApprentice)).map (fun o => o.ruleId) ==
   ["GLG-P-6-1", "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-324a-1", "OR-P-324a-2", "OR-P-329a-1", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "ArG-13-1"]
 
@@ -38,6 +38,10 @@ example : (Condition.employeesAtLeast 250).holds (companyFacts { exampleCompany 
   employeesAtLeast_below 250 (by decide) exampleCompany
 example : (Condition.employeesAtLeast 250).holds (companyFacts { exampleCompany with employees := 250 }) = true :=
   employeesAtLeast_at 250 exampleCompany
+example : (Condition.turnoverAtLeast 100000).holds (companyFacts { exampleCompany with annualTurnoverChf := 99999 }) = false :=
+  turnoverAtLeast_below 100000 (by decide) exampleCompany
+example : (Condition.turnoverAtLeast 100000).holds (companyFacts { exampleCompany with annualTurnoverChf := 100000 }) = true :=
+  turnoverAtLeast_at 100000 exampleCompany
 example : (Condition.turnoverAtLeast 500000).holds (companyFacts { exampleCompany with annualTurnoverChf := 499999 }) = false :=
   turnoverAtLeast_below 500000 (by decide) exampleCompany
 example : (Condition.turnoverAtLeast 500000).holds (companyFacts { exampleCompany with annualTurnoverChf := 500000 }) = true :=
