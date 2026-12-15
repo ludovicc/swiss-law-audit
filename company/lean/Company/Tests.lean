@@ -6,6 +6,8 @@ import Company.Profiles
 
 namespace Company
 
+-- The registry and provenance checks are large decidable evaluations.
+set_option maxRecDepth 100000
 -- Evidence invariants over the generated act data (kernel-checked by decide).
 example : registrySound allRegistries allRules = true := by decide
 example : rulesProvenanced allRules = true := by decide
@@ -17,6 +19,8 @@ example : overridesResolve allRules = true := by decide
   ["GLG-3-1", "GLG-3-2", "GLG-4-1", "GLG-13a-1", "GLG-13a-2", "GLG-13d-1", "GLG-13g-1", "OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "OR-328-1", "OR-725-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7", "DSG-13-1", "DSG-16-1", "DSG-17-1", "MWSTG-10-1", "MWSTG-25-1", "MWSTG-26-1", "MWSTG-28-1", "MWSTG-35-1", "MWSTG-37-1", "MWSTG-45-1", "MWSTG-72-1", "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1", "AHVG-12-1", "AHVG-13-1", "AHVG-14-1", "AHVG-52-1", "AHVG-52-2", "UVG-3-1", "UVG-3-2", "UVG-15-1", "UVG-15-2", "UVG-91-1", "UVG-91-2", "UVG-92-4"]
 #guard (decide allRules (individualFacts exampleEmployee)).map (fun o => o.ruleId) ==
   ["GLG-P-6-1", "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7", "DSG-P-28", "DSG-P-32-2", "ArG-13-1", "ArG-P-36-1", "ArG-P-36-3", "ArG-P-36-4", "AHVG-14-5", "UVG-3-3", "UVG-12-1"]
+#guard (decide allRules (companyFacts financialIntermediaryCompany)).map (fun o => o.ruleId) ==
+  ["GLG-3-1", "GLG-3-2", "GLG-4-1", "OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "OR-328-1", "OR-725-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-13-1", "MWSTG-10-1", "MWSTG-25-1", "MWSTG-26-1", "MWSTG-35-1", "MWSTG-37-1", "MWSTG-72-1", "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1", "AHVG-12-1", "AHVG-13-1", "AHVG-14-1", "AHVG-52-1", "AHVG-52-2", "UVG-3-1", "UVG-3-2", "UVG-15-1", "UVG-15-2", "UVG-91-1", "UVG-91-2", "UVG-92-4", "GwG-3-1", "GwG-4-1", "GwG-6-1", "GwG-6-2", "GwG-7-1", "GwG-7-3", "GwG-8-1", "GwG-9-1", "GwG-10-2", "GwG-11-1"]
 #guard (decide allRules (individualFacts harassedEmployee)).map (fun o => o.ruleId) ==
   ["GLG-P-5-1", "GLG-P-5-3", "GLG-P-6-1", "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "ArG-13-1", "AHVG-14-5", "UVG-3-3", "UVG-12-1"]
 #guard (decide allRules (companyFacts smallShop)).map (fun o => o.ruleId) ==

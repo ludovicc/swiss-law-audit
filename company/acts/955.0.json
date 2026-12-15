@@ -1,0 +1,129 @@
+{
+  "sr": "955.0",
+  "module": "Gwg",
+  "shortTitle": "GwG",
+  "longTitle": "Bundesgesetz über die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung",
+  "whyCompanyRelevant": "Every financial intermediary: due diligence, beneficial owner, monitoring, reporting, training.",
+  "articles": {
+    "3": "covered",
+    "4": "covered",
+    "6": "covered",
+    "7": "covered",
+    "8": "covered",
+    "9": "covered",
+    "10": "covered",
+    "11": "covered"
+  },
+  "rules": [
+    {
+      "id": "GwG-3-1",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "At the start of a business relationship you identify the contracting party from a conclusive document.",
+      "article": "3",
+      "paragraph": "1",
+      "quote": "Der Finanzintermediär muss bei der Aufnahme von Geschäftsbeziehungen die Vertragspartei aufgrund eines beweiskräftigen Dokumentes identifizieren.",
+      "appliesWhen": {"financialIntermediary": true},
+      "requirement": {"action": "identify the contracting party and, for legal persons, their signing authority" }
+    },
+    {
+      "id": "GwG-4-1",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "You establish and verify the beneficial owner with due diligence and obtain a written declaration.",
+      "article": "4",
+      "paragraph": "1",
+      "quote": "Der Finanzintermediär muss mit der nach den Umständen gebotenen Sorgfalt die wirtschaftlich berechtigte Person feststellen und deren Identität überprüfen, um sich zu vergewissern, wer die wirtschaftlich berechtigte Person ist.",
+      "appliesWhen": {"financialIntermediary": true},
+      "requirement": {"action": "document the beneficial owner and the basis of the determination" }
+    },
+    {
+      "id": "GwG-6-1",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "You identify the nature and purpose of the business relationship the party wants.",
+      "article": "6",
+      "paragraph": "1",
+      "quote": "Der Finanzintermediär ist verpflichtet, Art und Zweck der von der Vertragspartei gewünschten Geschäftsbeziehung zu identifizieren.",
+      "appliesWhen": {"financialIntermediary": true},
+      "requirement": {"action": "record the nature and purpose and the level at which the relationship is approved" }
+    },
+    {
+      "id": "GwG-6-2",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "You clarify the background and purpose of an unusual transaction or relationship.",
+      "article": "6",
+      "paragraph": "2",
+      "quote": "Der Finanzintermediär muss die Hintergründe und den Zweck einer Transaktion oder einer Geschäftsbeziehung abklären, wenn:",
+      "appliesWhen": {"and": [{"financialIntermediary": true}, {"unusualTransaction": true}]},
+      "requirement": {"action": "investigate, document the explanation, and escalate if it does not hold" }
+    },
+    {
+      "id": "GwG-7-1",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "You keep records of transactions and clarifications so that an expert third party can judge them.",
+      "article": "7",
+      "paragraph": "1",
+      "quote": "Der Finanzintermediär muss über die getätigten Transaktionen und über die nach diesem Gesetz erforderlichen Abklärungen Belege so erstellen",
+      "appliesWhen": {"financialIntermediary": true},
+      "requirement": {"action": "write the record so that a third expert can reconstruct the decision" }
+    },
+    {
+      "id": "GwG-7-3",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "Records are kept for at least ten years after the relationship or transaction ends.",
+      "article": "7",
+      "paragraph": "3",
+      "quote": "Nach Beendigung der Geschäftsbeziehung oder nach Abschluss der Transaktion bewahrt er die Belege mindestens während zehn Jahren auf.",
+      "appliesWhen": {"financialIntermediary": true},
+      "requirement": {"action": "retain the records for ten years and produce them on request" }
+    },
+    {
+      "id": "GwG-8-1",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "You take the organisational measures needed against money laundering and terrorist financing, including staff training and controls.",
+      "article": "8",
+      "paragraph": "1",
+      "quote": "Die Finanzintermediäre treffen in ihrem Bereich die organisatorischen Massnahmen, die zur Verhinderung der Geldwäscherei und der Terrorismusfinanzierung sowie von Verstössen gegen Zwangsmassnahmen nach dem EmbG notwendig sind.",
+      "appliesWhen": {"financialIntermediary": true},
+      "requirement": {"action": "appoint an AML function, train staff and run controls" }
+    },
+    {
+      "id": "GwG-9-1",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "You report to MROS without delay when you know or reasonably suspect that assets are linked to a predicate offence or terrorist financing.",
+      "article": "9",
+      "paragraph": "1",
+      "quote": "Ein Finanzintermediär muss der Meldestelle für Geldwäscherei nach Artikel 23 (Meldestelle) unverzüglich Meldung erstatten, wenn er:",
+      "appliesWhen": {"and": [{"financialIntermediary": true}, {"suspiciousTransaction": true}]},
+      "requirement": {"action": "file the MROS report immediately and keep its record" }
+    },
+    {
+      "id": "GwG-10-2",
+      "kind": "duty",
+      "actor": "financial intermediary",
+      "statement": "After a report you keep the assets frozen until the prosecution authorities order otherwise, at most five working days.",
+      "article": "10",
+      "paragraph": "2",
+      "quote": "längstens aber fünf Werktage",
+      "appliesWhen": {"and": [{"financialIntermediary": true}, {"suspiciousTransaction": true}]},
+      "requirement": {"deadlineDays": 5}
+    },
+    {
+      "id": "GwG-11-1",
+      "kind": "saving",
+      "actor": "reporting person",
+      "statement": "A report in good faith, or a freeze under Art. 10, exposes you to no criminal or contractual liability.",
+      "article": "11",
+      "paragraph": "1",
+      "quote": "Wer guten Glaubens Meldung nach Artikel 9 erstattet oder eine Vermögenssperre nach Artikel 10 vornimmt, kann nicht wegen Verletzung des Amts-, Berufs- oder Geschäftsgeheimnisses belangt oder wegen Vertragsverletzung haftbar gemacht werden.",
+      "appliesWhen": {"suspiciousTransaction": true},
+      "requirement": {"none": true}
+    }
+  ]
+}

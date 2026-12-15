@@ -38,6 +38,7 @@ COMPANY_BOOL = [
     "consultedAdvisor", "solvencyThreatened", "hasBonds", "officeOrTechnicalStaff",
     "nightWork", "continuousOperation", "payEquityExempt", "payEquityEstablished",
     "vatRegistered", "issuesInvoices", "hasInputTax", "acquiresForeignServices", "importsGoods",
+    "financialIntermediary", "suspiciousTransaction", "unusualTransaction",
 ]
 COMPANY_NAT = ["employeesAtLeast", "turnoverAtLeast"]
 COMPANY_ENUM = {"legalFormIs", "sectorIs"}
@@ -324,6 +325,8 @@ def main() -> int:
         "",
         "namespace Company",
         "",
+        "-- The registry and provenance checks are large decidable evaluations.",
+        "set_option maxRecDepth 100000",
         "-- Evidence invariants over the generated act data (kernel-checked by decide).",
         "example : registrySound allRegistries allRules = true := by decide",
         "example : rulesProvenanced allRules = true := by decide",

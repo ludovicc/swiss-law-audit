@@ -106,16 +106,16 @@ needs it. Nothing in an act JSON can test a fact that the core does not define.
 
 ## Current state
 
-  Acts: nDSG (SR 235.1, version 2025-07-07), OR (SR 220, version 2026-10-01),
-        ArG (SR 822.11, version 2023-09-01), GlG (SR 151.1, version 2020-07-01),
-        MWSTG (SR 641.20, version 2025-03-31), AHVG (SR 831.10, 2026-01-01)
-        and UVG (SR 832.20, 2026-01-01)
-  Rules: 115 over 77 articles: 78 for companies, 37 for individuals
-  Profiles: exampleCompany and smallShop (companies), exampleEmployee,
-            harassedEmployee and youngApprentice (individuals)
+  Acts: nDSG (SR 235.1), OR (SR 220), ArG (SR 822.11), GlG (SR 151.1),
+        MWSTG (SR 641.20), AHVG (SR 831.10), UVG (SR 832.20) and GwG (SR 955.0),
+        each pinned to one Fedlex version in sources.json
+  Rules: 125 over 85 articles: 88 for companies, 37 for individuals
+  Profiles: three company profiles (exampleCompany, smallShop,
+            financialIntermediaryCompany) and three individual ones
+            (exampleEmployee, harassedEmployee, youngApprentice)
   Existing engines registered: 5 (DBG, ELG, ZGB, StGB, BV), never re-encoded
-  Independent legal review: none yet; all seven acts are AI-checked only.
-  Measured cost: fetch of seven acts 11 s, full Lean build 3 s, all checks 6 s,
+  Independent legal review: none yet; all eight acts are AI-checked only.
+  Measured cost: fetch of eight acts 12 s, full Lean build 3 s, all checks 6 s,
   zero LLM calls in the pipeline.
 
 ## Readings recorded as assumptions
@@ -170,10 +170,9 @@ Each is a legal reading, not a fact proved by the kernel:
     That is why smallShop was lowered to CHF 90,000. The 2.6 percent reduced
     rate and the 3.8 percent accommodation rate are stated as a calculation,
     not applied to a specific supply.
-  - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01,
-    ArG 2023-09-01, GlG 2020-07-01, MWSTG 2025-03-31, AHVG 2026-01-01,
-    UVG 2026-01-01). Rerunning fetch_act.py can advance them, and then
-    everything is regenerated and re-checked.
+  - The versions are pinned in sources.json (see the Current state list) and
+    rerunning fetch_act.py can advance them, and then everything is
+    regenerated and re-checked.
 
 ## Limits
 

@@ -134,7 +134,10 @@ together (AHVG with UVG, GlG with BehiG).
 - [x] UVG 832.20: insurance start and end, insured earnings, employer and employee
       premium shares, deduction limits, 14-day reporting, extension and
       replacement-cost powers (Arts. 3, 12, 15, 91, 92).
-- [ ] GwG 955.0: due diligence, identification, beneficial owner, reporting.
+- [x] GwG 955.0: identification, beneficial owner, nature and purpose, unusual
+      transactions, records and retention, organisation and training, MROS
+      reporting, five-day freeze and the good-faith saving (Arts. 3, 4, 6, 7,
+      8, 9, 10, 11), with a financial intermediary profile.
 - [x] GlG 151.1: discrimination and harassment ban, remedies, burden of proof,
       pay equity analysis for 100+ employees with its exemptions and review,
       employee information and listed-company publication (Arts. 3, 4, 5, 6,
@@ -280,5 +283,5 @@ assessment of "risk", "proportionality" or "good faith" (those escalate).
    input tax deduction).
 2. Send one modelled act to an independent legal reviewer and record the
    verdict in reviews.json.
-3. Encode GwG 955.0 (due diligence, identification, beneficial owner,
-   reporting) or AHVG/UVG, whichever the next digest shows to be cheaper.
+3. Encode SchKG 281.1 (seizure limits, wage garnishment, hardship) or KVG/BVG,
+   whichever the next digest shows to be cheaper.

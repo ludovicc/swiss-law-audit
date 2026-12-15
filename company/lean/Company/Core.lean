@@ -74,6 +74,9 @@ structure Company where
   hasInputTax : Bool := false
   acquiresForeignServices : Bool := false
   importsGoods : Bool := false
+  financialIntermediary : Bool := false
+  suspiciousTransaction : Bool := false
+  unusualTransaction : Bool := false
   deriving DecidableEq, Repr
 
 /-- The individual facts the rules may depend on. One person in several roles
@@ -154,6 +157,9 @@ inductive Condition where
   | hasInputTax
   | acquiresForeignServices
   | importsGoods
+  | financialIntermediary
+  | suspiciousTransaction
+  | unusualTransaction
   | ageAtLeast (n : Nat)
   | employed
   | workIncapacity
@@ -213,6 +219,9 @@ def Condition.holds : Condition → Facts → Bool
   | .hasInputTax, f => inCompany (fun c => c.hasInputTax) f
   | .acquiresForeignServices, f => inCompany (fun c => c.acquiresForeignServices) f
   | .importsGoods, f => inCompany (fun c => c.importsGoods) f
+  | .financialIntermediary, f => inCompany (fun c => c.financialIntermediary) f
+  | .suspiciousTransaction, f => inCompany (fun c => c.suspiciousTransaction) f
+  | .unusualTransaction, f => inCompany (fun c => c.unusualTransaction) f
   | .ageAtLeast n, f => inIndividual (fun p => decide (n ≤ p.age)) f
   | .employed, f => inIndividual (fun p => p.employed) f
   | .workIncapacity, f => inIndividual (fun p => p.workIncapacity) f
