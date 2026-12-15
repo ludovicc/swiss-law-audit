@@ -156,6 +156,58 @@ def rule_dsg_25_7 : Rule :=
     requirement := .deadlineDays 30,
     provenance := { sr := "235.1", article := "25", paragraph := "7", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt." } }
 
+def rule_dsg_13_1 : Rule :=
+  { id := "DSG-13-1",
+    subject := .company,
+    kind := .power,
+    actor := "controller",
+    statement := "You may have systems, products or services certified by a recognised independent body.",
+    appliesWhen := Condition.processesPersonalData,
+    requirement := .action "consider certification as evidence of your technical and organisational measures",
+    provenance := { sr := "235.1", article := "13", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die Hersteller von Datenbearbeitungssystemen oder -programmen sowie die Verantwortlichen und Auftragsbearbeiter können ihre Systeme, Produkte und Dienstleistungen einer Bewertung durch anerkannte unabhängige Zertifizierungsstellen unterziehen." } }
+
+def rule_dsg_16_1 : Rule :=
+  { id := "DSG-16-1",
+    subject := .company,
+    kind := .duty,
+    actor := "controller",
+    statement := "Disclosure abroad needs an adequacy decision or suitable guarantees.",
+    appliesWhen := Condition.and (Condition.processesPersonalData) (Condition.transfersAbroad),
+    requirement := .action "check adequacy or rely on a guarantee under Art. 16(2) and document it",
+    provenance := { sr := "235.1", article := "16", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Personendaten dürfen ins Ausland bekanntgegeben werden, wenn der Bundesrat festgestellt hat, dass die Gesetzgebung des betreffenden Staates oder das internationale Organ einen angemessenen Schutz gewährleistet." } }
+
+def rule_dsg_17_1 : Rule :=
+  { id := "DSG-17-1",
+    subject := .company,
+    kind := .duty,
+    actor := "controller",
+    statement := "The statutory exceptions to the cross-border rules must be identified and documented.",
+    appliesWhen := Condition.transfersAbroad,
+    overrides := [{ target := "DSG-16-1", kind := .exception, note := "An Art. 17 exception replaces the adequacy or guarantee requirement, but must be documented." }],
+    requirement := .action "document which Art. 17(1) exception you rely on",
+    provenance := { sr := "235.1", article := "17", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Abweichend von Artikel 16 Absätze 1 und 2 dürfen in den folgenden Fällen Personendaten ins Ausland bekanntgegeben werden:" } }
+
+def rule_dsg_23_1 : Rule :=
+  { id := "DSG-23-1",
+    subject := .company,
+    kind := .duty,
+    actor := "controller",
+    statement := "If a DPIA still shows high risk, consult the EDÖB before processing.",
+    appliesWhen := Condition.and (Condition.processesPersonalData) (Condition.highRiskProcessing),
+    requirement := .action "consult the EDÖB before starting the processing",
+    provenance := { sr := "235.1", article := "23", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Ergibt sich aus der Datenschutz-Folgenabschätzung, dass die geplante Bearbeitung trotz der vom Verantwortlichen vorgesehenen Massnahmen noch ein hohes Risiko für die Persönlichkeit oder die Grundrechte der betroffenen Person zur Folge hat, so holt er vorgängig die Stellungnahme des EDÖB ein." } }
+
+def rule_dsg_23_4 : Rule :=
+  { id := "DSG-23-4",
+    subject := .company,
+    kind := .exemption,
+    actor := "private controller",
+    statement := "A private controller may skip the EDÖB consultation after consulting its data protection advisor.",
+    appliesWhen := Condition.consultedAdvisor,
+    overrides := [{ target := "DSG-23-1", kind := .exception, note := "Only for private controllers and only after an advisor consultation that is documented." }],
+    requirement := .none,
+    provenance := { sr := "235.1", article := "23", paragraph := "4", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Der private Verantwortliche kann von der Konsultation des EDÖB absehen, wenn er die Datenschutzberaterin oder den Datenschutzberater nach Artikel 10 konsultiert hat." } }
+
 def rule_dsg_p_19 : Rule :=
   { id := "DSG-P-19",
     subject := .individual,
@@ -196,14 +248,54 @@ def rule_dsg_p_25_7 : Rule :=
     requirement := .deadlineDays 30,
     provenance := { sr := "235.1", article := "25", paragraph := "7", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die Auskunft wird in der Regel innerhalb von 30 Tagen erteilt." } }
 
+def rule_dsg_p_28 : Rule :=
+  { id := "DSG-P-28",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "You may ask for your data in a common electronic format, or for their transfer, when they were processed automatically on consent or contract.",
+    appliesWhen := Condition.and (Condition.dataProcessed) (Condition.portabilityRequest),
+    requirement := .action "request the data in a common electronic format, free of charge",
+    provenance := { sr := "235.1", article := "28", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Jede Person kann vom Verantwortlichen die Herausgabe ihrer Personendaten, die sie ihm bekanntgegeben hat, in einem gängigen elektronischen Format verlangen, wenn:" } }
+
+def rule_dsg_p_32_1 : Rule :=
+  { id := "DSG-P-32-1",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "You may ask for inaccurate personal data to be corrected.",
+    appliesWhen := Condition.and (Condition.dataProcessed) (Condition.inaccurateData),
+    requirement := .action "request rectification; check the two statutory exceptions first",
+    provenance := { sr := "235.1", article := "32", paragraph := "1", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Die betroffene Person kann verlangen, dass unrichtige Personendaten berichtigt werden, es sei denn:" } }
+
+def rule_dsg_p_32_2 : Rule :=
+  { id := "DSG-P-32-2",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "You may sue for protection of your personality: stop a processing, stop a disclosure, or have data erased or destroyed.",
+    appliesWhen := Condition.dataProcessed,
+    requirement := .action "consider a personality action (injunction, erasure, destruction)",
+    provenance := { sr := "235.1", article := "32", paragraph := "2", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Klagen zum Schutz der Persönlichkeit richten sich nach den Artikeln 28, 28a sowie 28g–28l des Zivilgesetzbuchs." } }
+
+def rule_dsg_p_32_3 : Rule :=
+  { id := "DSG-P-32-3",
+    subject := .individual,
+    kind := .power,
+    actor := "data subject",
+    statement := "If neither accuracy nor inaccuracy can be established, you may ask for a note of dispute.",
+    appliesWhen := Condition.accuracyDisputed,
+    requirement := .action "request a note of dispute on the record",
+    provenance := { sr := "235.1", article := "32", paragraph := "3", version := "2025-07-07", sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef", quote := "Kann weder die Richtigkeit noch die Unrichtigkeit der betreffenden Personendaten festgestellt werden, so kann die klagende Partei verlangen, dass ein Bestreitungsvermerk angebracht wird." } }
+
 def ndsgRules : List Rule :=
-  [rule_dsg_6_1, rule_dsg_6_2, rule_dsg_6_4, rule_dsg_8_1, rule_dsg_12_1, rule_dsg_12_5, rule_dsg_19_1, rule_dsg_19_5, rule_dsg_21_1, rule_dsg_21_2, rule_dsg_22_1, rule_dsg_24_1, rule_dsg_24_3, rule_dsg_25_1, rule_dsg_25_7, rule_dsg_p_19, rule_dsg_p_21, rule_dsg_p_25, rule_dsg_p_25_7]
+  [rule_dsg_6_1, rule_dsg_6_2, rule_dsg_6_4, rule_dsg_8_1, rule_dsg_12_1, rule_dsg_12_5, rule_dsg_19_1, rule_dsg_19_5, rule_dsg_21_1, rule_dsg_21_2, rule_dsg_22_1, rule_dsg_24_1, rule_dsg_24_3, rule_dsg_25_1, rule_dsg_25_7, rule_dsg_13_1, rule_dsg_16_1, rule_dsg_17_1, rule_dsg_23_1, rule_dsg_23_4, rule_dsg_p_19, rule_dsg_p_21, rule_dsg_p_25, rule_dsg_p_25_7, rule_dsg_p_28, rule_dsg_p_32_1, rule_dsg_p_32_2, rule_dsg_p_32_3]
 
 def ndsgRegistry : ActRegistry :=
   { sr := "235.1"
     title := "Bundesgesetz"
     version := "2025-07-07"
     sourceSha := "a99bce3dc59a5c3f25e69ed5e483380c0f1a9b57ec452fedb62e0e68b7baabef"
-    articles := [⟨"6", .covered⟩, ⟨"8", .covered⟩, ⟨"12", .covered⟩, ⟨"19", .covered⟩, ⟨"21", .covered⟩, ⟨"22", .covered⟩, ⟨"24", .covered⟩, ⟨"25", .covered⟩] }
+    articles := [⟨"6", .covered⟩, ⟨"8", .covered⟩, ⟨"12", .covered⟩, ⟨"13", .covered⟩, ⟨"16", .covered⟩, ⟨"17", .covered⟩, ⟨"19", .covered⟩, ⟨"21", .covered⟩, ⟨"22", .covered⟩, ⟨"23", .covered⟩, ⟨"24", .covered⟩, ⟨"25", .covered⟩, ⟨"28", .covered⟩, ⟨"32", .covered⟩] }
 
 end Company

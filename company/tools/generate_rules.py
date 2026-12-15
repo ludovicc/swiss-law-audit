@@ -34,11 +34,16 @@ PARSED_DIR = COMPANY / ".cache" / "parsed"
 COMPANY_BOOL = [
     "processesPersonalData", "usesProcessor", "lowProcessingRisk", "collectsDataDirectly",
     "usesAutomatedDecisions", "highRiskProcessing", "reportableBreach", "receivedAccessRequest",
-    "isListed", "controlsOtherCompanies", "hasAudit", "legalPerson",
+    "isListed", "controlsOtherCompanies", "hasAudit", "legalPerson", "transfersAbroad",
+    "consultedAdvisor", "solvencyThreatened", "hasBonds", "officeOrTechnicalStaff",
+    "nightWork", "continuousOperation",
 ]
 COMPANY_NAT = ["employeesAtLeast", "turnoverAtLeast"]
 COMPANY_ENUM = {"legalFormIs", "sectorIs"}
-INDIVIDUAL_BOOL = ["employed", "workIncapacity", "dataProcessed", "automatedDecision", "requestedAccess"]
+INDIVIDUAL_BOOL = [
+    "employed", "workIncapacity", "dataProcessed", "automatedDecision", "requestedAccess",
+    "portabilityRequest", "inaccurateData", "accuracyDisputed", "tenant", "familyDuties",
+]
 INDIVIDUAL_NAT = ["ageAtLeast", "yearsOfServiceAtLeast"]
 THRESHOLD_FIELDS = {
     "employeesAtLeast": ("company", "employees"),
@@ -289,7 +294,8 @@ def main() -> int:
             lines.append("def %s : Company :=" % p["name"])
         elif subject == "individual":
             order = ["age", "employed", "workIncapacity", "dataProcessed", "automatedDecision",
-                     "requestedAccess", "yearsOfService"]
+                     "requestedAccess", "yearsOfService", "portabilityRequest", "inaccurateData",
+                     "accuracyDisputed", "tenant", "familyDuties"]
             unknown = set(facts) - set(order)
             if unknown:
                 raise GenError("profile %s: unknown individual facts %s" % (p["name"], sorted(unknown)))

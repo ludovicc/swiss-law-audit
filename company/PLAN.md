@@ -92,24 +92,27 @@ Tier 4, later or never (score < 30 or low reach):
 - [x] fetch_act.py, generate_rules.py, check.py.
 - [x] nDSG and OR core rules, 4 profiles, evidence, reviews, CI.
 
-### Batch 1: finish the two seed acts (next)
+### Batch 1: finish the two seed acts (in progress)
 
-- [ ] nDSG: add Art. 13 (certification), 16 (cross-border), 17 (exceptions),
-      23 (data protection advisor), 28 (obligations of the controller),
-      32 (portability), 33 (right to be forgotten), 35 (contract processing).
-- [ ] nDSG individual: portability (Art. 32), erasure (Art. 32), objection.
-- [ ] OR: extend employment (Art. 328, 329d, 330b, 331, 336d, 337), tenancy
-      (Art. 253, 256, 266a-l, 269), and company law (Art. 620, 697, 698,
-      716b, 717, 725, 727, 958e).
-- [ ] Add the first override edges between real rules (nDSG 12(5) already,
-      add OR 324a(2) over 324a(1) and OR 329a age pair).
+- [x] nDSG: Art. 13 (certification), 16 (cross-border), 17 (exceptions),
+      23 (EDÖB consultation and the advisor exemption), 28 (portability),
+      32 (rectification, personality action, note of dispute).
+      Arts. 33 and 35 are excluded: 33 binds federal organs, 35 is a pilot
+      scheme of the Federal Council, neither addresses a company or person.
+- [ ] nDSG: Art. 6(6)-(7) consent, 9, 11, 14, 18, 30, 34 (federal organs).
+- [x] OR: employment (328, 329d, 330b, 336d, 337), tenancy (266a, 269),
+      company law (725, 727, 958e).
+- [ ] OR: further employment (329d done, add 331, 336c), tenancy
+      (253, 256, 266b-l), company law (620, 697, 698, 716b, 717).
+- [x] Override edges between real rules: DSG-12-5 over DSG-12-1,
+      DSG-17-1 over DSG-16-1, DSG-23-4 over DSG-23-1.
 - [ ] Independent review of one act, recorded in reviews.json.
 
 ### Batch 2: register existing engines before writing new ones
 
-- [ ] Add "existingEngines" to each act JSON (module, what it proves, its
-      limits) and show them in the registry report.
-- [ ] DBG, ELG, ZGB inheritance, StGB sentencing: register, do not re-encode.
+- [x] Register DBG, ELG, ZGB inheritance, StGB sentencing and the BV
+      reasoning engine in company/registry/engines.json, with scope and limit.
+- [ ] Show the registered engines in the registry report and in a web page.
 - [ ] Encode only the procedural and definitional obligations the engines do
       not cover, and link them to the engine's findings.
 
@@ -118,7 +121,9 @@ Tier 4, later or never (score < 30 or low reach):
 One act per round, in score order except where a pair is better modelled
 together (AHVG with UVG, GlG with BehiG).
 
-- [ ] ArG 822.11: maximum weekly hours, night work, rest, records.
+- [x] ArG 822.11: weekly maximum (45/50), 14-hour day, overtime caps and
+      supplement, breaks, night work permit and consent, continuous operation,
+      family-duties powers (Arts. 9, 10, 12, 13, 15, 16, 17, 24, 36).
 - [ ] MWSTG 641.20: registration threshold, tax period, invoicing, deduction.
 - [ ] AHVG 831.10 and UVG 832.20: contribution and insured-salary rules.
 - [ ] GwG 955.0: due diligence, identification, beneficial owner, reporting.
@@ -260,6 +265,9 @@ assessment of "risk", "proportionality" or "good faith" (those escalate).
 
 ## 11. Next three actions
 
-1. Finish Batch 1 for nDSG (the data-subject and controller articles listed).
-2. Register the four existing engines in their act JSON files.
-3. Claim and encode ArG 822.11, the first new Tier 2 act.
+1. Encode MWSTG 641.20 (registration threshold, tax period, invoicing,
+   input tax deduction).
+2. Send one modelled act to an independent legal reviewer and record the
+   verdict in reviews.json.
+3. Encode GwG 955.0 (due diligence, identification, beneficial owner,
+   reporting) or AHVG/UVG, whichever the next digest shows to be cheaper.

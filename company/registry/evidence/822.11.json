@@ -1,0 +1,79 @@
+{
+  "sr": "822.11",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/1966/57_57_57",
+  "lang": "de",
+  "version": "2023-09-01",
+  "sourceSha": "4c852a649f7fe5d85818fd3010f2fdd13b322d100e4d9a6a0a7b52770dc12682",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-de-xml-6.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "9": {
+      "heading": "",
+      "text": "Art. 91 Die wöchentliche Höchstarbeitszeit beträgt:a. 45 Stunden für Arbeitnehmer in industriellen Betrieben sowie für Büropersonal, technische und andere Angestellte, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels; b. 50 Stunden für alle übrigen Arbeitnehmer. 2 … 3 Für bestimmte Gruppen von Betrieben oder Arbeitnehmern kann die wöchentliche Höchstarbeitszeit durch Verordnung zeitweise um höchstens vier Stunden verlängert werden, sofern sie im Jahresdurchschnitt nicht überschritten wird. 4 Eine Verlängerung der wöchentlichen Höchstarbeitszeit um höchstens vier Stunden kann vom Staatssekretariat für Wirtschaft (SECO) für bestimmte Gruppen von Betrieben oder Arbeitnehmern oder für bestimmte Betriebe bewilligt werden, sofern und solange zwingende Gründe dies rechtfertigen. 5 Auf Büropersonal, technische und andere Angestellte, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels, die im gleichen Betrieb oder Betriebsteil zusammen mit Arbeitnehmern beschäftigt werden, für die eine längere wöchentliche Höchstarbeitszeit gilt, ist diese ebenfalls anwendbar.",
+      "rules": [
+        "ArG-9-45",
+        "ArG-9-50"
+      ]
+    },
+    "10": {
+      "heading": "",
+      "text": "Art. 101 Die Arbeit von 6 Uhr bis 20 Uhr gilt als Tagesarbeit, die Arbeit von 20 Uhr bis 23 Uhr ist Abendarbeit. Tages- und Abendarbeit sind bewilligungsfrei. Abendarbeit kann vom Arbeitgeber nach Anhörung der Arbeitnehmervertretung im Betrieb oder, wo eine solche nicht besteht, der betroffenen Arbeitnehmer eingeführt werden. 2 Beginn und Ende der betrieblichen Tages- und Abendarbeit können zwischen 5 Uhr und 24 Uhr anders festgelegt werden, wenn die Arbeitnehmervertretung im Betrieb oder, wo eine solche nicht besteht, die Mehrheit der betroffenen Arbeitnehmer dem zustimmt. Die betriebliche Tages- und Abendarbeit beträgt auch in diesem Falle höchstens 17 Stunden. 3 Die Tages- und Abendarbeit des einzelnen Arbeitnehmers muss mit Einschluss der Pausen und der Überzeit innerhalb von 14 Stunden liegen.",
+      "rules": [
+        "ArG-10-3"
+      ]
+    },
+    "12": {
+      "heading": "",
+      "text": "Art. 121 Die wöchentliche Höchstarbeitszeit darf ausnahmsweise überschritten werden:a. wegen Dringlichkeit der Arbeit oder ausserordentlichen Arbeitsandranges; b. für Inventaraufnahmen, Rechnungsabschlüsse und Liquidationsarbeiten; c. zur Vermeidung oder Beseitigung von Betriebsstörungen, soweit dem Arbeitgeber nicht andere Vorkehren zugemutet werden können. 2 Die Überzeit darf für den einzelnen Arbeitnehmer zwei Stunden im Tag nicht überschreiten, ausser an arbeitsfreien Werktagen oder in Notfällen, und im Kalenderjahr insgesamt nicht mehr betragen als:a. 170 Stunden für Arbeitnehmer mit einer wöchentlichen Höchstarbeitszeit von 45 Stunden; b. 140 Stunden für Arbeitnehmer mit einer wöchentlichen Höchstarbeitszeit von 50 Stunden. 3–4 …",
+      "rules": [
+        "ArG-12-2"
+      ]
+    },
+    "13": {
+      "heading": "",
+      "text": "Art. 131 Der Arbeitgeber hat den Arbeitnehmern für die Überzeitarbeit einen Lohnzuschlag von wenigstens 25 Prozent auszurichten, dem Büropersonal sowie den technischen und andern Angestellten, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels, jedoch nur für Überzeitarbeit, die 60 Stunden im Kalenderjahr übersteigt. 2 Wird Überzeitarbeit im Einverständnis mit dem einzelnen Arbeitnehmer innert eines angemessenen Zeitraums durch Freizeit von gleicher Dauer ausgeglichen, so ist kein Zuschlag auszurichten.",
+      "rules": [
+        "ArG-13-1"
+      ]
+    },
+    "15": {
+      "heading": "",
+      "text": "Art. 151 Die Arbeit ist durch Pausen von folgender Mindestdauer zu unterbrechen:a. eine Viertelstunde bei einer täglichen Arbeitszeit von mehr als fünfeinhalb Stunden; b. eine halbe Stunde bei einer täglichen Arbeitszeit von mehr als sieben Stunden; c. eine Stunde bei einer täglichen Arbeitszeit von mehr als neun Stunden. 2 Die Pausen gelten als Arbeitszeit, wenn die Arbeitnehmer ihren Arbeitsplatz nicht verlassen dürfen.",
+      "rules": [
+        "ArG-15-1"
+      ]
+    },
+    "16": {
+      "heading": "",
+      "text": "Art. 16Die Beschäftigung von Arbeitnehmern ausserhalb der betrieblichen Tages- und Abendarbeit nach Artikel 10 (Nachtarbeit) ist untersagt. Vorbehalten bleibt Artikel 17.",
+      "rules": [
+        "ArG-16-1"
+      ]
+    },
+    "17": {
+      "heading": "",
+      "text": "Art. 171 Ausnahmen vom Verbot der Nachtarbeit bedürfen der Bewilligung. 2 Dauernde oder regelmässig wiederkehrende Nachtarbeit wird bewilligt, sofern sie aus technischen oder wirtschaftlichen Gründen unentbehrlich ist. 3 Vorübergehende Nachtarbeit wird bewilligt, sofern ein dringendes Bedürfnis nachgewiesen wird. 4 Nachtarbeit zwischen 5 Uhr und 6 Uhr sowie zwischen 23 Uhr und 24 Uhr wird bewilligt, sofern ein dringendes Bedürfnis nachgewiesen wird. 5 Dauernde oder regelmässig wiederkehrende Nachtarbeit wird vom SECO, vorübergehende Nachtarbeit von der kantonalen Behörde bewilligt. 6 Der Arbeitgeber darf den Arbeitnehmer ohne dessen Einverständnis nicht zu Nachtarbeit heranziehen.",
+      "rules": [
+        "ArG-17-1",
+        "ArG-17-6"
+      ]
+    },
+    "24": {
+      "heading": "",
+      "text": "Art. 241 Der ununterbrochene Betrieb bedarf der Bewilligung. 2 Dauernder oder wiederkehrender ununterbrochener Betrieb wird bewilligt, sofern er aus technischen oder wirtschaftlichen Gründen unentbehrlich ist. 3 Vorübergehender ununterbrochener Betrieb wird bewilligt, sofern ein dringendes Bedürfnis nachgewiesen wird. 4 Dauernder oder wiederkehrender ununterbrochener Betrieb wird vom SECO, vorübergehender ununterbrochener Betrieb von der kantonalen Behörde bewilligt. 5 Durch Verordnung wird bestimmt, unter welchen zusätzlichen Voraussetzungen und wie weit bei ununterbrochenem Betrieb die tägliche und wöchentliche Höchstarbeitszeit verlängert und die Ruhezeit anders verteilt werden kann. Dabei darf in der Regel die wöchentliche Höchstarbeitszeit im Durchschnitt von 16 Wochen nicht überschritten werden. 6 Im Übrigen sind auf den ununterbrochenen Betrieb die Vorschriften über die Nacht- und Sonntagsarbeit anwendbar.",
+      "rules": [
+        "ArG-24-1"
+      ]
+    },
+    "36": {
+      "heading": "",
+      "text": "Art. 361 Bei der Festsetzung der Arbeits- und Ruhezeit ist auf Arbeitnehmer mit Familienpflichten besonders Rücksicht zu nehmen. Als Familienpflichten gelten die Erziehung von Kindern bis 15 Jahren sowie die Betreuung pflegebedürftiger Angehöriger oder nahe stehender Personen. 2 Diese Arbeitnehmer dürfen nur mit ihrem Einverständnis zu Überzeitarbeit herangezogen werden. Auf ihr Verlangen ist ihnen eine Mittagspause von wenigstens anderthalb Stunden zu gewähren. 3 Der Arbeitgeber hat der Arbeitnehmerin oder dem Arbeitnehmer gegen Vorlage eines ärztlichen Zeugnisses Urlaub für die Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung zu gewähren; der Urlaub ist auf die für die Betreuung erforderliche Dauer begrenzt, beträgt jedoch höchstens drei Tage pro Ereignis. 4 Ausser bei Kindern beträgt der Betreuungsurlaub höchstens zehn Tage pro Jahr.",
+      "rules": [
+        "ArG-P-36-1",
+        "ArG-P-36-3",
+        "ArG-P-36-4"
+      ]
+    }
+  }
+}

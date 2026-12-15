@@ -14,16 +14,20 @@ example : overridesResolve allRules = true := by decide
 
 -- Golden decisions: the exact obligation list per profile, in rule order.
 #guard (decide allRules (companyFacts exampleCompany)).map (fun o => o.ruleId) ==
-  ["OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7"]
+  ["OR-716a-1", "OR-716a-2", "OR-957-1", "OR-958-1", "OR-958-3", "OR-958f-1", "OR-728-1", "OR-328-1", "OR-725-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-19-1", "DSG-19-5", "DSG-21-1", "DSG-21-2", "DSG-24-3", "DSG-25-1", "DSG-25-7", "DSG-13-1", "DSG-16-1", "DSG-17-1", "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1"]
 #guard (decide allRules (individualFacts exampleEmployee)).map (fun o => o.ruleId) ==
-  ["OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7"]
+  ["OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7", "DSG-P-28", "DSG-P-32-2", "ArG-13-1", "ArG-P-36-1", "ArG-P-36-3", "ArG-P-36-4"]
 #guard (decide allRules (companyFacts smallShop)).map (fun o => o.ruleId) ==
-  ["OR-957-2", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5", "DSG-19-1"]
+  ["OR-957-2", "OR-328-1", "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5", "DSG-19-1", "DSG-13-1", "ArG-9-50", "ArG-10-3", "ArG-12-2", "ArG-15-1"]
 #guard (decide allRules (individualFacts youngApprentice)).map (fun o => o.ruleId) ==
-  ["OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-324a-1", "OR-P-324a-2", "OR-P-329a-1", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1"]
+  ["OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-324a-1", "OR-P-324a-2", "OR-P-329a-1", "OR-P-335-2", "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1", "OR-P-336d-1", "OR-P-337-1", "ArG-13-1"]
 
 -- Boundary pairs for every numeric threshold used by a rule:
 -- exactly n satisfies the threshold, n - 1 does not.
+example : (Condition.employeesAtLeast 1).holds (companyFacts { exampleCompany with employees := 0 }) = false :=
+  employeesAtLeast_below 1 (by decide) exampleCompany
+example : (Condition.employeesAtLeast 1).holds (companyFacts { exampleCompany with employees := 1 }) = true :=
+  employeesAtLeast_at 1 exampleCompany
 example : (Condition.employeesAtLeast 250).holds (companyFacts { exampleCompany with employees := 249 }) = false :=
   employeesAtLeast_below 250 (by decide) exampleCompany
 example : (Condition.employeesAtLeast 250).holds (companyFacts { exampleCompany with employees := 250 }) = true :=

@@ -37,6 +37,7 @@ REGISTRY_DIR = COMPANY / "registry"
 EVIDENCE_DIR = REGISTRY_DIR / "evidence"
 SOURCES_PATH = REGISTRY_DIR / "sources.json"
 REVIEWS_PATH = REGISTRY_DIR / "reviews.json"
+ENGINES_PATH = REGISTRY_DIR / "engines.json"
 FINDINGS_PATH = ROOT / "data" / "findings_verified.json"
 REPORT_PATH = REGISTRY_DIR / "corpus_report.json"
 LEVELS = ("ai-checked", "third-party", "expert")
@@ -142,6 +143,21 @@ def check_reviews(acts: list[dict]) -> tuple[list[str], str]:
     return errors, "%d of %d acts independently reviewed (third-party or expert)" % (human, len(acts))
 
 
+def check_engines() -> tuple[list[str], str]:
+    """Existing executable engines are registered, never re-encoded."""
+    if not ENGINES_PATH.exists():
+        return [], "no engine registry"
+    engines = load(ENGINES_PATH)
+    errors = []
+    for e in engines:
+        for k in ("sr", "shortTitle", "module", "path", "scope", "limit"):
+            if not e.get(k):
+                errors.append("engine %s: missing %s" % (e.get("module", "?"), k))
+        if e.get("path") and not (ROOT / e["path"]).exists():
+            errors.append("engine %s: %s does not exist" % (e.get("module", "?"), e["path"]))
+    return errors, "%d existing engines registered" % len(engines)
+
+
 def check_drift() -> list[str]:
     before = {p: sha(p) for p in generated_files() if p.exists()}
     gen = COMPANY / "tools" / "generate_rules.py"
@@ -234,6 +250,8 @@ def main() -> int:
     warnings = check_multilingual(acts, sources)
     rev_errors, rev_line = check_reviews(acts)
     errors += rev_errors
+    eng_errors, eng_line = check_engines()
+    errors += eng_errors
     errors += check_drift()
     if "--no-lean" not in args:
         errors += check_lean()
@@ -245,6 +263,7 @@ def main() -> int:
         len(acts), sum(len(a.get("rules", [])) for a in acts),
         len({(a["sr"], r["article"]) for a in acts for r in a.get("rules", [])})))
     print("review: " + rev_line)
+    print("engines: " + eng_line)
     for w in warnings:
         print("WARN " + w)
     for sr, slot in report.get("acts", {}).items():

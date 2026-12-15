@@ -106,12 +106,14 @@ needs it. Nothing in an act JSON can test a fact that the core does not define.
 
 ## Current state
 
-  Acts: nDSG (SR 235.1, version 2025-07-07) and OR (SR 220, version 2026-10-01)
-  Rules: 39 over 22 articles: 25 for companies, 14 for individuals
+  Acts: nDSG (SR 235.1, version 2025-07-07), OR (SR 220, version 2026-10-01)
+        and ArG (SR 822.11, version 2023-09-01)
+  Rules: 73 over 47 articles: 44 for companies, 29 for individuals
   Profiles: exampleCompany and smallShop (companies),
             exampleEmployee and youngApprentice (individuals)
-  Independent legal review: none yet; both acts are AI-checked only.
-  Measured cost: fetch of both acts 5.6 s, full Lean build 3 s, all checks 4 s,
+  Existing engines registered: 5 (DBG, ELG, ZGB, StGB, BV), never re-encoded
+  Independent legal review: none yet; all three acts are AI-checked only.
+  Measured cost: fetch of three acts 7 s, full Lean build 3 s, all checks 5 s,
   zero LLM calls in the pipeline.
 
 ## Readings recorded as assumptions
@@ -142,16 +144,29 @@ Each is a legal reading, not a fact proved by the kernel:
   - A rule only applies to its own subject (Rule.subjectPresent): a company
     rule whose condition is a negation cannot fire on an individual, and
     conversely.
-  - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01).
-    Rerunning fetch_act.py can advance them, and then everything is regenerated
-    and re-checked.
+  - nDSG cross-border disclosure (Art. 16, 17) is modelled as an action to
+    check adequacy or a guarantee, not as a computed adequacy status; the
+    EDÖB consultation (Art. 23) triggers on the high-risk fact.
+  - nDSG portability (Art. 28) folds its two statutory conditions into the
+    dataProcessed and portabilityRequest facts; the Art. 32 remedies are
+    powers of the data subject.
+  - ArG Art. 9's 45/50 hour split is the officeOrTechnicalStaff fact; the
+    industrial-establishment criterion is folded into that fact. The 25
+    percent overtime supplement (Art. 13) is a power of the employee, and the
+    60-hour threshold for office staff is stated in the action, not tested.
+  - ArG family duties (Art. 36) is one fact. The statutory definition
+    (children under 15, dependent relatives) is not modelled, and the
+    employer's duties are stated as the employee's powers.
+  - The versions are pinned in sources.json (nDSG 2025-07-07, OR 2026-10-01,
+    ArG 2023-09-01). Rerunning fetch_act.py can advance them, and then
+    everything is regenerated and re-checked.
 
 ## Limits
 
-  - Only two acts are modelled. The remaining company-relevant acts (GwG,
-    MWSTG, UVG, AHVG, ArG, BEHG, ...) are not covered, and individual guidance
-    covers only employment and data-subject rights, not tenancy, social
-    insurance, tax or family law.
+  - Only three acts are modelled. The remaining company-relevant acts (GwG,
+    MWSTG, UVG, AHVG, BEHG, ...) are not covered, and individual guidance
+    covers only employment, tenancy basics and data-subject rights, not
+    social insurance, tax or family law.
   - The extraction from XML to facts is code, not proof; the registry records
     the exact source hashes so a reader can refetch and compare.
   - Rules are hand-encoded, and a quote match proves the words exist, not that

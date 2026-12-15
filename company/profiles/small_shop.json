@@ -20,8 +20,9 @@
     "hasAudit": false
   },
   "expectedAll": [
-    "OR-957-2",
+    "OR-957-2", "OR-328-1",
     "DSG-6-1", "DSG-6-2", "DSG-6-4", "DSG-8-1", "DSG-12-1", "DSG-12-5",
-    "DSG-19-1"
+    "DSG-19-1", "DSG-13-1",
+    "ArG-9-50", "ArG-10-3", "ArG-12-2", "ArG-15-1"
   ]
 }

@@ -8,6 +8,20 @@
   "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20261001/de/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20261001-de-xml-5.xml",
   "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
   "articles": {
+    "266a": {
+      "heading": "",
+      "text": "Art. 266a1 Die Parteien können das unbefristete Mietverhältnis unter Einhaltung der gesetzlichen Fristen und Termine kündigen, sofern sie keine längere Frist oder keinen anderen Termin vereinbart haben. 2 Halten die Parteien die Frist oder den Termin nicht ein, so gilt die Kündigung für den nächstmöglichen Termin.",
+      "rules": [
+        "OR-P-266a-1"
+      ]
+    },
+    "269": {
+      "heading": "",
+      "text": "Art. 269Mietzinse sind missbräuchlich, wenn damit ein übersetzter Ertrag aus der Mietsache erzielt wird oder wenn sie auf einem offensichtlich übersetzten Kaufpreis beruhen.",
+      "rules": [
+        "OR-P-269-1"
+      ]
+    },
     "321a": {
       "heading": "",
       "text": "Art. 321a1 Der Arbeitnehmer hat die ihm übertragene Arbeit sorgfältig auszuführen und die berechtigten Interessen des Arbeitgebers in guten Treuen zu wahren. 2 Er hat Maschinen, Arbeitsgeräte, technische Einrichtungen und Anlagen sowie Fahrzeuge des Arbeitgebers fachgerecht zu bedienen und diese sowie Material, die ihm zur Ausführung der Arbeit zur Verfügung gestellt werden, sorgfältig zu behandeln. 3 Während der Dauer des Arbeitsverhältnisses darf der Arbeitnehmer keine Arbeit gegen Entgelt für einen Dritten leisten, soweit er dadurch seine Treuepflicht verletzt, insbesondere den Arbeitgeber konkurrenziert. 4 Der Arbeitnehmer darf geheim zu haltende Tatsachen, wie namentlich Fabrikations- und Geschäftsgeheimnisse, von denen er im Dienst des Arbeitgebers Kenntnis erlangt, während des Arbeitsverhältnisses nicht verwerten oder anderen mitteilen; auch nach dessen Beendigung bleibt er zur Verschwiegenheit verpflichtet, soweit es zur Wahrung der berechtigten Interessen des Arbeitgebers erforderlich ist.",
@@ -31,12 +45,34 @@
         "OR-P-324a-2"
       ]
     },
+    "328": {
+      "heading": "",
+      "text": "Art. 3281 Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmers zu achten und zu schützen, auf dessen Gesundheit gebührend Rücksicht zu nehmen und für die Wahrung der Sittlichkeit zu sorgen. Er muss insbesondere dafür sorgen, dass Arbeitnehmerinnen und Arbeitnehmer nicht sexuell belästigt werden und dass den Opfern von sexuellen Belästigungen keine weiteren Nachteile entstehen. 2 Er hat zum Schutz von Leben, Gesundheit und persönlicher Integrität der Arbeitnehmerinnen und Arbeitnehmer die Massnahmen zu treffen, die nach der Erfahrung notwendig, nach dem Stand der Technik anwendbar und den Verhältnissen des Betriebes oder Haushaltes angemessen sind, soweit es mit Rücksicht auf das einzelne Arbeitsverhältnis und die Natur der Arbeitsleistung ihm billigerweise zugemutet werden kann.",
+      "rules": [
+        "OR-328-1"
+      ]
+    },
     "329a": {
       "heading": "",
       "text": "Art. 329a1 Der Arbeitgeber hat dem Arbeitnehmer jedes Dienstjahr wenigstens vier Wochen, dem Arbeitnehmer bis zum vollendeten 20. Altersjahr wenigstens fünf Wochen Ferien zu gewähren. 2 … 3 Für ein unvollständiges Dienstjahr sind Ferien entsprechend der Dauer des Arbeitsverhältnisses im betreffenden Dienstjahr zu gewähren.",
       "rules": [
         "OR-P-329a-1",
         "OR-P-329a-2"
+      ]
+    },
+    "329d": {
+      "heading": "",
+      "text": "Art. 329d1 Der Arbeitgeber hat dem Arbeitnehmer für die Ferien den gesamten darauf entfallenden Lohn und eine angemessene Entschädigung für ausfallenden Naturallohn zu entrichten. 2 Die Ferien dürfen während der Dauer des Arbeitsverhältnisses nicht durch Geldleistungen oder andere Vergünstigungen abgegolten werden. 3 Leistet der Arbeitnehmer während der Ferien entgeltliche Arbeit für einen Dritten und werden dadurch die berechtigten Interessen des Arbeitgebers verletzt, so kann dieser den Ferienlohn verweigern und bereits bezahlten Ferienlohn zurückverlangen.",
+      "rules": [
+        "OR-P-329d-1",
+        "OR-P-329d-2"
+      ]
+    },
+    "330b": {
+      "heading": "",
+      "text": "Art. 330b1 Wurde das Arbeitsverhältnis auf unbestimmte Zeit oder für mehr als einen Monat eingegangen, so muss der Arbeitgeber spätestens einen Monat nach Beginn des Arbeitsverhältnisses den Arbeitnehmer schriftlich informieren über:a. die Namen der Vertragsparteien; b. das Datum des Beginns des Arbeitsverhältnisses; c. die Funktion des Arbeitnehmers; d. den Lohn und allfällige Lohnzuschläge; e. die wöchentliche Arbeitszeit. 2 Werden Vertragselemente, die nach Absatz 1 mitteilungspflichtig sind, während des Arbeitsverhältnisses geändert, so sind die Änderungen dem Arbeitnehmer spätestens einen Monat nachdem sie wirksam geworden sind, schriftlich mitzuteilen.",
+      "rules": [
+        "OR-P-330b-1"
       ]
     },
     "335": {
@@ -53,6 +89,20 @@
         "OR-P-336-1"
       ]
     },
+    "336d": {
+      "heading": "",
+      "text": "Art. 336d1 Nach Ablauf der Probezeit darf der Arbeitnehmer das Arbeitsverhältnis nicht kündigen, wenn ein Vorgesetzter, dessen Funktionen er auszuüben vermag, oder der Arbeitgeber selbst unter den in Artikel 336c Absatz 1 Buchstabe a angeführten Voraussetzungen an der Ausübung der Tätigkeit verhindert ist und der Arbeitnehmer dessen Tätigkeit während der Verhinderung zu übernehmen hat. 2 Artikel 336c Absätze 2 und 3 sind entsprechend anwendbar.",
+      "rules": [
+        "OR-P-336d-1"
+      ]
+    },
+    "337": {
+      "heading": "",
+      "text": "Art. 3371 Aus wichtigen Gründen kann der Arbeitgeber wie der Arbeitnehmer jederzeit das Arbeitsverhältnis fristlos auflösen; er muss die fristlose Vertragsauflösung schriftlich begründen, wenn die andere Partei dies verlangt. 2 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Kündigenden nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf. 3 Über das Vorhandensein solcher Umstände entscheidet der Richter nach seinem Ermessen, darf aber in keinem Fall die unverschuldete Verhinderung des Arbeitnehmers an der Arbeitsleistung als wichtigen Grund anerkennen.",
+      "rules": [
+        "OR-P-337-1"
+      ]
+    },
     "341": {
       "heading": "",
       "text": "Art. 3411 Während der Dauer des Arbeitsverhältnisses und eines Monats nach dessen Beendigung kann der Arbeitnehmer auf Forderungen, die sich aus unabdingbaren Vorschriften des Gesetzes oder aus unabdingbaren Bestimmungen eines Gesamtarbeitsvertrages ergeben, nicht verzichten. 2 Die allgemeinen Vorschriften über die Verjährung sind auf Forderungen aus dem Arbeitsverhältnis anwendbar.",
@@ -66,6 +116,21 @@
       "rules": [
         "OR-716a-1",
         "OR-716a-2"
+      ]
+    },
+    "725": {
+      "heading": "",
+      "text": "Art. 7251 Der Verwaltungsrat überwacht die Zahlungsfähigkeit der Gesellschaft. 2 Droht die Gesellschaft zahlungsunfähig zu werden, so ergreift der Verwaltungsrat Massnahmen zur Sicherstellung der Zahlungsfähigkeit. Er trifft, soweit erforderlich, weitere Massnahmen zur Sanierung der Gesellschaft oder beantragt der Generalversammlung solche, soweit sie in deren Zuständigkeit fallen. Er reicht nötigenfalls ein Gesuch um Nachlassstundung ein. 3 Der Verwaltungsrat handelt mit der gebotenen Eile.",
+      "rules": [
+        "OR-725-1",
+        "OR-725-2"
+      ]
+    },
+    "727": {
+      "heading": "",
+      "text": "Art. 7271 Folgende Gesellschaften müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung durch eine Revisionsstelle ordentlich prüfen lassen:1. Publikumsgesellschaften; als solche gelten Gesellschaften, die:a. Beteiligungspapiere an einer Börse kotiert haben, b. Anleihensobligationen ausstehend haben, c. mindestens 20 Prozent der Aktiven oder des Umsatzes zur Konzernrechnung einer Gesellschaft nach Buchstabe a oder b beitragen; 2. Gesellschaften, die zwei der nachstehenden Grössen in zwei aufeinander folgenden Geschäftsjahren überschreiten:a. Bilanzsumme von 20 Millionen Franken, b. Umsatzerlös von 40 Millionen Franken, c. 250 Vollzeitstellen im Jahresdurchschnitt; 3. Gesellschaften, die zur Erstellung einer Konzernrechnung verpflichtet sind. 1bis Erfolgt die Rechnungslegung nicht in Franken, so ist zur Festlegung der Werte gemäss Absatz 1 Ziffer 2 für die Bilanzsumme der Umrechnungskurs zum Bilanzstichtag und für den Umsatzerlös der Jahresdurchschnittskurs massgebend. 2 Eine ordentliche Revision muss auch dann vorgenommen werden, wenn Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, dies verlangen. 3 Verlangt das Gesetz keine ordentliche Revision der Jahresrechnung, so können die Statuten vorsehen oder kann die Generalversammlung beschliessen, dass die Jahresrechnung ordentlich geprüft wird.",
+      "rules": [
+        "OR-727-1"
       ]
     },
     "728": {
@@ -89,6 +154,13 @@
       "rules": [
         "OR-958-1",
         "OR-958-3"
+      ]
+    },
+    "958e": {
+      "heading": "",
+      "text": "Art. 958e1 Jahresrechnung und Konzernrechnung sind nach der Genehmigung durch das zuständige Organ mit den Revisionsberichten entweder im Schweizerischen Handelsamtsblatt zu veröffentlichen oder jeder Person, die es innerhalb eines Jahres nach der Genehmigung verlangt, auf deren Kosten in einer Ausfertigung zuzustellen, wenn das Unternehmen:1. Anleihensobligationen ausstehend hat; oder 2. Beteiligungspapiere an einer Börse kotiert hat. 2 Die übrigen Unternehmen müssen den Gläubigern, die ein schutzwürdiges Interesse nachweisen, Einsicht in den Geschäftsbericht und in die Revisionsberichte gewähren. Im Streitfall entscheidet das Gericht. 3 Nutzt das Unternehmen eine Verzichtsmöglichkeit gemäss Artikel 961d Absatz 1, 962 Absatz 3 oder 963a Absatz 1 Ziffer 2, so richten sich die Veröffentlichung und die Einsichtnahme nach den Vorschriften für die eigene Jahresrechnung.",
+      "rules": [
+        "OR-958e-1"
       ]
     },
     "958f": {

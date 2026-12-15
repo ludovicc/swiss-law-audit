@@ -60,6 +60,13 @@ structure Company where
   isListed : Bool := false
   controlsOtherCompanies : Bool := false
   hasAudit : Bool := false
+  transfersAbroad : Bool := false
+  consultedAdvisor : Bool := false
+  solvencyThreatened : Bool := false
+  hasBonds : Bool := false
+  officeOrTechnicalStaff : Bool := false
+  nightWork : Bool := false
+  continuousOperation : Bool := false
   deriving DecidableEq, Repr
 
 /-- The individual facts the rules may depend on. One person in several roles
@@ -72,6 +79,11 @@ structure Individual where
   automatedDecision : Bool := false
   requestedAccess : Bool := false
   yearsOfService : Nat := 0
+  portabilityRequest : Bool := false
+  inaccurateData : Bool := false
+  accuracyDisputed : Bool := false
+  tenant : Bool := false
+  familyDuties : Bool := false
   deriving DecidableEq, Repr
 
 /-- One subject of guidance: a company, an individual, or both facts at once
@@ -117,6 +129,13 @@ inductive Condition where
   | isListed
   | controlsOtherCompanies
   | hasAudit
+  | transfersAbroad
+  | consultedAdvisor
+  | solvencyThreatened
+  | hasBonds
+  | officeOrTechnicalStaff
+  | nightWork
+  | continuousOperation
   | ageAtLeast (n : Nat)
   | employed
   | workIncapacity
@@ -124,6 +143,11 @@ inductive Condition where
   | automatedDecision
   | requestedAccess
   | yearsOfServiceAtLeast (n : Nat)
+  | portabilityRequest
+  | inaccurateData
+  | accuracyDisputed
+  | tenant
+  | familyDuties
   | and (a b : Condition)
   | or (a b : Condition)
   | not (a : Condition)
@@ -153,6 +177,13 @@ def Condition.holds : Condition → Facts → Bool
   | .isListed, f => inCompany (fun c => c.isListed) f
   | .controlsOtherCompanies, f => inCompany (fun c => c.controlsOtherCompanies) f
   | .hasAudit, f => inCompany (fun c => c.hasAudit) f
+  | .transfersAbroad, f => inCompany (fun c => c.transfersAbroad) f
+  | .consultedAdvisor, f => inCompany (fun c => c.consultedAdvisor) f
+  | .solvencyThreatened, f => inCompany (fun c => c.solvencyThreatened) f
+  | .hasBonds, f => inCompany (fun c => c.hasBonds) f
+  | .officeOrTechnicalStaff, f => inCompany (fun c => c.officeOrTechnicalStaff) f
+  | .nightWork, f => inCompany (fun c => c.nightWork) f
+  | .continuousOperation, f => inCompany (fun c => c.continuousOperation) f
   | .ageAtLeast n, f => inIndividual (fun p => decide (n ≤ p.age)) f
   | .employed, f => inIndividual (fun p => p.employed) f
   | .workIncapacity, f => inIndividual (fun p => p.workIncapacity) f
@@ -160,6 +191,11 @@ def Condition.holds : Condition → Facts → Bool
   | .automatedDecision, f => inIndividual (fun p => p.automatedDecision) f
   | .requestedAccess, f => inIndividual (fun p => p.requestedAccess) f
   | .yearsOfServiceAtLeast n, f => inIndividual (fun p => decide (n ≤ p.yearsOfService)) f
+  | .portabilityRequest, f => inIndividual (fun p => p.portabilityRequest) f
+  | .inaccurateData, f => inIndividual (fun p => p.inaccurateData) f
+  | .accuracyDisputed, f => inIndividual (fun p => p.accuracyDisputed) f
+  | .tenant, f => inIndividual (fun p => p.tenant) f
+  | .familyDuties, f => inIndividual (fun p => p.familyDuties) f
   | .and a b, f => a.holds f && b.holds f
   | .or a b, f => a.holds f || b.holds f
   | .not a, f => !a.holds f

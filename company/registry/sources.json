@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T22:44:19+00:00",
-  "audit_date": "2026-12-14",
+  "generated_at": "2026-12-15T00:02:19+00:00",
+  "audit_date": "2026-12-15",
   "method": "Fedlex SPARQL work + XML manifestation lookup; latest dateApplicability <= audit date per language; sha256 of each XML file",
   "acts": {
     "220": {
@@ -2112,6 +2112,143 @@
         "it": {
           "missing": [],
           "extra": []
+        }
+      }
+    },
+    "822.11": {
+      "eli": "https://www.fedlex.admin.ch/eli/cc/1966/57_57_57",
+      "title": "Bundesgesetz",
+      "languages": {
+        "de": {
+          "version": "2023-09-01",
+          "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-de-xml-6.xml",
+          "sha256": "4c852a649f7fe5d85818fd3010f2fdd13b322d100e4d9a6a0a7b52770dc12682",
+          "bytes": 141565,
+          "articles": 83,
+          "duplicates": []
+        },
+        "fr": {
+          "version": "2023-09-01",
+          "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-fr-xml-6.xml",
+          "sha256": "239ed62474b3738802a9a27b5425c8121a847abc34111b3518377e68312bce49",
+          "bytes": 151314,
+          "articles": 83,
+          "duplicates": []
+        },
+        "it": {
+          "version": "2023-09-01",
+          "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20230901-it-xml-6.xml",
+          "sha256": "b6cfe6ce1fc77b40a95dad1f0844bf1ea1e1ee2fff8aa30af628102220913cac",
+          "bytes": 139888,
+          "articles": 83,
+          "duplicates": []
+        }
+      },
+      "articleList": [
+        "1",
+        "2",
+        "3",
+        "3a",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "15a",
+        "16",
+        "17",
+        "17a",
+        "17b",
+        "17c",
+        "17d",
+        "17e",
+        "18",
+        "19",
+        "20",
+        "20a",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33und34",
+        "35",
+        "35a",
+        "35b",
+        "36",
+        "36a",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "44a",
+        "44b",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "66",
+        "67–70",
+        "71",
+        "72",
+        "73",
+        "74"
+      ],
+      "divergences": {
+        "fr": {
+          "missing": [
+            "33und34",
+            "67–70"
+          ],
+          "extra": [
+            "33et34",
+            "67à70"
+          ]
+        },
+        "it": {
+          "missing": [
+            "33und34",
+            "67–70"
+          ],
+          "extra": [
+            "33e34",
+            "67a70"
+          ]
         }
       }
     }

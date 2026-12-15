@@ -1,0 +1,167 @@
+{
+  "sr": "822.11",
+  "module": "ArG",
+  "shortTitle": "ArG",
+  "longTitle": "Bundesgesetz über die Arbeit in Industrie, Gewerbe und Handel",
+  "whyCompanyRelevant": "Every employer: maximum hours, rest, night work, health protection and family duties.",
+  "articles": {
+    "9": "covered",
+    "10": "covered",
+    "12": "covered",
+    "13": "covered",
+    "15": "covered",
+    "16": "covered",
+    "17": "covered",
+    "24": "covered",
+    "36": "covered"
+  },
+  "rules": [
+    {
+      "id": "ArG-9-45",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Office, technical and other staff, including sales staff of large retailers, work at most 45 hours a week.",
+      "article": "9",
+      "paragraph": "1",
+      "quote": "45 Stunden für Arbeitnehmer in industriellen Betrieben sowie für Büropersonal, technische und andere Angestellte, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels",
+      "appliesWhen": {"and": [{"employeesAtLeast": 1}, {"officeOrTechnicalStaff": true}]},
+      "requirement": {"action": "keep the weekly working time at or below 45 hours on average"}
+    },
+    {
+      "id": "ArG-9-50",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "All other employees work at most 50 hours a week.",
+      "article": "9",
+      "paragraph": "1",
+      "quote": "50 Stunden für alle übrigen Arbeitnehmer.",
+      "appliesWhen": {"and": [{"employeesAtLeast": 1}, {"not": {"officeOrTechnicalStaff": true}}]},
+      "requirement": {"action": "keep the weekly working time at or below 50 hours on average"}
+    },
+    {
+      "id": "ArG-10-3",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "A single employee's day and evening work, including breaks and overtime, must lie within 14 hours.",
+      "article": "10",
+      "paragraph": "3",
+      "quote": "Die Tages- und Abendarbeit des einzelnen Arbeitnehmers muss mit Einschluss der Pausen und der Überzeit innerhalb von 14 Stunden liegen.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "schedule within a 14-hour window per employee per day"}
+    },
+    {
+      "id": "ArG-12-2",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Overtime is limited to two hours a day and to 170 or 140 hours a year, depending on the weekly maximum.",
+      "article": "12",
+      "paragraph": "2",
+      "quote": "Die Überzeit darf für den einzelnen Arbeitnehmer zwei Stunden im Tag nicht überschreiten, ausser an arbeitsfreien Werktagen oder in Notfällen, und im Kalenderjahr insgesamt nicht mehr betragen als:",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"calculation": "max 2 h/day; 170 h/year where the weekly maximum is 45 h, 140 h/year where it is 50 h"}
+    },
+    {
+      "id": "ArG-13-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "employee",
+      "statement": "Overtime carries a wage supplement of at least 25 percent, or compensatory time off of equal length.",
+      "article": "13",
+      "paragraph": "1",
+      "quote": "Der Arbeitgeber hat den Arbeitnehmern für die Überzeitarbeit einen Lohnzuschlag von wenigstens 25 Prozent auszurichten, dem Büropersonal sowie den technischen und andern Angestellten, mit Einschluss des Verkaufspersonals in Grossbetrieben des Detailhandels, jedoch nur für Überzeitarbeit, die 60 Stunden im Kalenderjahr übersteigt.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "claim the 25 percent supplement or time off of equal length by agreement"}
+    },
+    {
+      "id": "ArG-15-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Work is interrupted by breaks: 15 minutes over 5.5 hours, 30 minutes over 7 hours, one hour over 9 hours.",
+      "article": "15",
+      "paragraph": "1",
+      "quote": "Die Arbeit ist durch Pausen von folgender Mindestdauer zu unterbrechen:",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"calculation": "break >= 15 min if daily work > 5.5 h, >= 30 min if > 7 h, >= 60 min if > 9 h"}
+    },
+    {
+      "id": "ArG-16-1",
+      "kind": "prohibition",
+      "actor": "employer",
+      "statement": "Night work outside the establishment's day and evening work is prohibited without an exception.",
+      "article": "16",
+      "paragraph": "1",
+      "quote": "Die Beschäftigung von Arbeitnehmern ausserhalb der betrieblichen Tages- und Abendarbeit nach Artikel 10 (Nachtarbeit) ist untersagt. Vorbehalten bleibt Artikel 17.",
+      "appliesWhen": {"nightWork": true},
+      "requirement": {"action": "stop night work unless a permit under Art. 17 exists"}
+    },
+    {
+      "id": "ArG-17-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Exceptions to the night-work prohibition need a permit.",
+      "article": "17",
+      "paragraph": "1",
+      "quote": "Ausnahmen vom Verbot der Nachtarbeit bedürfen der Bewilligung.",
+      "appliesWhen": {"nightWork": true},
+      "requirement": {"action": "apply for the permit (SECO for permanent, cantonal authority for temporary night work)"}
+    },
+    {
+      "id": "ArG-17-6",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Night work may not be assigned without the employee's consent.",
+      "article": "17",
+      "paragraph": "6",
+      "quote": "Der Arbeitgeber darf den Arbeitnehmer ohne dessen Einverständnis nicht zu Nachtarbeit heranziehen.",
+      "appliesWhen": {"nightWork": true},
+      "requirement": {"action": "obtain and record each employee's consent"}
+    },
+    {
+      "id": "ArG-24-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Continuous operation needs a permit.",
+      "article": "24",
+      "paragraph": "1",
+      "quote": "Der ununterbrochene Betrieb bedarf der Bewilligung.",
+      "appliesWhen": {"continuousOperation": true},
+      "requirement": {"action": "obtain the permit before running continuously"}
+    },
+    {
+      "id": "ArG-P-36-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "employee with family duties",
+      "statement": "With family duties you get special consideration in scheduling, overtime only with your consent, and a 1.5-hour lunch on request.",
+      "article": "36",
+      "paragraph": "1",
+      "quote": "Bei der Festsetzung der Arbeits- und Ruhezeit ist auf Arbeitnehmer mit Familienpflichten besonders Rücksicht zu nehmen.",
+      "appliesWhen": {"familyDuties": true},
+      "requirement": {"action": "claim special scheduling, refuse overtime without consent, ask for the 1.5-hour lunch"}
+    },
+    {
+      "id": "ArG-P-36-3",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "employee with family duties",
+      "statement": "With a doctor's certificate you get up to three days of care leave per event for an ill family member or partner.",
+      "article": "36",
+      "paragraph": "3",
+      "quote": "Der Arbeitgeber hat der Arbeitnehmerin oder dem Arbeitnehmer gegen Vorlage eines ärztlichen Zeugnisses Urlaub für die Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung zu gewähren; der Urlaub ist auf die für die Betreuung erforderliche Dauer begrenzt, beträgt jedoch höchstens drei Tage pro Ereignis.",
+      "appliesWhen": {"familyDuties": true},
+      "requirement": {"deadlineDays": 3}
+    },
+    {
+      "id": "ArG-P-36-4",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "employee with family duties",
+      "statement": "Except for children, care leave is at most ten days a year.",
+      "article": "36",
+      "paragraph": "4",
+      "quote": "Ausser bei Kindern beträgt der Betreuungsurlaub höchstens zehn Tage pro Jahr.",
+      "appliesWhen": {"familyDuties": true},
+      "requirement": {"threshold": 10}
+    }
+  ]
+}

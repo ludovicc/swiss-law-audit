@@ -106,6 +106,56 @@ def rule_or_728_1 : Rule :=
     requirement := .action "check auditor independence against Art. 728(2) and document it",
     provenance := { sr := "220", article := "728", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Die Revisionsstelle muss unabhängig sein und sich ihr Prüfungsurteil objektiv bilden." } }
 
+def rule_or_328_1 : Rule :=
+  { id := "OR-328-1",
+    subject := .company,
+    kind := .duty,
+    actor := "employer",
+    statement := "The employer respects and protects the employee's personality, takes due account of health and prevents sexual harassment and its consequences.",
+    appliesWhen := Condition.employeesAtLeast 1,
+    requirement := .action "adopt and enforce personality and health protection measures, including against sexual harassment",
+    provenance := { sr := "220", article := "328", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitgeber hat im Arbeitsverhältnis die Persönlichkeit des Arbeitnehmers zu achten und zu schützen, auf dessen Gesundheit gebührend Rücksicht zu nehmen und für die Wahrung der Sittlichkeit zu sorgen." } }
+
+def rule_or_725_1 : Rule :=
+  { id := "OR-725-1",
+    subject := .company,
+    kind := .duty,
+    actor := "board of directors",
+    statement := "The board oversees the company's solvency.",
+    appliesWhen := Condition.legalFormIs .corporation,
+    requirement := .action "monitor liquidity and solvency continuously",
+    provenance := { sr := "220", article := "725", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Verwaltungsrat überwacht die Zahlungsfähigkeit der Gesellschaft." } }
+
+def rule_or_725_2 : Rule :=
+  { id := "OR-725-2",
+    subject := .company,
+    kind := .duty,
+    actor := "board of directors",
+    statement := "If insolvency threatens, the board secures solvency, takes restructuring measures or applies for a debt-restructuring moratorium.",
+    appliesWhen := Condition.and (Condition.legalFormIs .corporation) (Condition.solvencyThreatened),
+    requirement := .action "act with the required urgency: secure liquidity, restructure, or file for a moratorium",
+    provenance := { sr := "220", article := "725", paragraph := "2", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Droht die Gesellschaft zahlungsunfähig zu werden, so ergreift der Verwaltungsrat Massnahmen zur Sicherstellung der Zahlungsfähigkeit. Er trifft, soweit erforderlich, weitere Massnahmen zur Sanierung der Gesellschaft oder beantragt der Generalversammlung solche, soweit sie in deren Zuständigkeit fallen. Er reicht nötigenfalls ein Gesuch um Nachlassstundung ein." } }
+
+def rule_or_727_1 : Rule :=
+  { id := "OR-727-1",
+    subject := .company,
+    kind := .duty,
+    actor := "company",
+    statement := "Listed companies have their annual accounts audited by an auditor.",
+    appliesWhen := Condition.isListed,
+    requirement := .action "have the annual accounts audited; the full size thresholds of Art. 727 are not modelled",
+    provenance := { sr := "220", article := "727", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Folgende Gesellschaften müssen ihre Jahresrechnung und gegebenenfalls ihre Konzernrechnung durch eine Revisionsstelle ordentlich prüfen lassen:" } }
+
+def rule_or_958e_1 : Rule :=
+  { id := "OR-958e-1",
+    subject := .company,
+    kind := .duty,
+    actor := "company",
+    statement := "Companies with bonds outstanding or listed securities publish the accounts and audit report, or deliver them on request.",
+    appliesWhen := Condition.or (Condition.isListed) (Condition.hasBonds),
+    requirement := .action "publish the accounts or deliver them on request",
+    provenance := { sr := "220", article := "958e", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Jahresrechnung und Konzernrechnung sind nach der Genehmigung durch das zuständige Organ mit den Revisionsberichten entweder im Schweizerischen Handelsamtsblatt zu veröffentlichen oder jeder Person, die es innerhalb eines Jahres nach der Genehmigung verlangt, auf deren Kosten in einer Ausfertigung zuzustellen, wenn das Unternehmen:" } }
+
 def rule_or_p_321a_1 : Rule :=
   { id := "OR-P-321a-1",
     subject := .individual,
@@ -206,14 +256,84 @@ def rule_or_p_341_1 : Rule :=
     requirement := .action "do not waive mandatory claims; take advice before signing any waiver",
     provenance := { sr := "220", article := "341", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Während der Dauer des Arbeitsverhältnisses und eines Monats nach dessen Beendigung kann der Arbeitnehmer auf Forderungen, die sich aus unabdingbaren Vorschriften des Gesetzes oder aus unabdingbaren Bestimmungen eines Gesamtarbeitsvertrages ergeben, nicht verzichten." } }
 
+def rule_or_p_329d_1 : Rule :=
+  { id := "OR-P-329d-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "You receive your full wage, plus compensation for benefits in kind, during holidays.",
+    appliesWhen := Condition.employed,
+    requirement := .action "claim full holiday pay",
+    provenance := { sr := "220", article := "329d", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Der Arbeitgeber hat dem Arbeitnehmer für die Ferien den gesamten darauf entfallenden Lohn und eine angemessene Entschädigung für ausfallenden Naturallohn zu entrichten." } }
+
+def rule_or_p_329d_2 : Rule :=
+  { id := "OR-P-329d-2",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "Holidays must be taken in time, not paid out while the employment lasts.",
+    appliesWhen := Condition.employed,
+    requirement := .action "take the holidays in kind; refuse a cash substitute",
+    provenance := { sr := "220", article := "329d", paragraph := "2", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Die Ferien dürfen während der Dauer des Arbeitsverhältnisses nicht durch Geldleistungen oder andere Vergünstigungen abgegolten werden." } }
+
+def rule_or_p_330b_1 : Rule :=
+  { id := "OR-P-330b-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employer",
+    statement := "For an open-ended or over-one-month employment, your employer must inform you in writing within one month of the start.",
+    appliesWhen := Condition.employed,
+    requirement := .deadlineMonths 1,
+    provenance := { sr := "220", article := "330b", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Wurde das Arbeitsverhältnis auf unbestimmte Zeit oder für mehr als einen Monat eingegangen, so muss der Arbeitgeber spätestens einen Monat nach Beginn des Arbeitsverhältnisses den Arbeitnehmer schriftlich informieren über:" } }
+
+def rule_or_p_336d_1 : Rule :=
+  { id := "OR-P-336d-1",
+    subject := .individual,
+    kind := .duty,
+    actor := "employee",
+    statement := "After the trial period you may not resign while you have to take over the duties of a prevented superior.",
+    appliesWhen := Condition.employed,
+    requirement := .action "check this blocking period before giving notice",
+    provenance := { sr := "220", article := "336d", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Nach Ablauf der Probezeit darf der Arbeitnehmer das Arbeitsverhältnis nicht kündigen, wenn ein Vorgesetzter, dessen Funktionen er auszuüben vermag, oder der Arbeitgeber selbst unter den in Artikel 336c Absatz 1 Buchstabe a angeführten Voraussetzungen an der Ausübung der Tätigkeit verhindert ist und der Arbeitnehmer dessen Tätigkeit während der Verhinderung zu übernehmen hat." } }
+
+def rule_or_p_337_1 : Rule :=
+  { id := "OR-P-337-1",
+    subject := .individual,
+    kind := .power,
+    actor := "employee",
+    statement := "For good cause you may end the employment immediately; you may ask for written reasons.",
+    appliesWhen := Condition.employed,
+    requirement := .action "terminate immediately for good cause and request written reasons",
+    provenance := { sr := "220", article := "337", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Aus wichtigen Gründen kann der Arbeitgeber wie der Arbeitnehmer jederzeit das Arbeitsverhältnis fristlos auflösen; er muss die fristlose Vertragsauflösung schriftlich begründen, wenn die andere Partei dies verlangt." } }
+
+def rule_or_p_266a_1 : Rule :=
+  { id := "OR-P-266a-1",
+    subject := .individual,
+    kind := .power,
+    actor := "tenant",
+    statement := "You may terminate an open-ended tenancy respecting the statutory periods and dates, unless a longer period was agreed.",
+    appliesWhen := Condition.tenant,
+    requirement := .action "check the notice period and date before terminating",
+    provenance := { sr := "220", article := "266a", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Die Parteien können das unbefristete Mietverhältnis unter Einhaltung der gesetzlichen Fristen und Termine kündigen, sofern sie keine längere Frist oder keinen anderen Termin vereinbart haben." } }
+
+def rule_or_p_269_1 : Rule :=
+  { id := "OR-P-269-1",
+    subject := .individual,
+    kind := .power,
+    actor := "tenant",
+    statement := "A rent that yields an excessive return or rests on an obviously excessive purchase price is abusive; you may challenge it.",
+    appliesWhen := Condition.tenant,
+    requirement := .action "challenge the rent before the conciliation authority",
+    provenance := { sr := "220", article := "269", paragraph := "1", version := "2026-10-01", sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94", quote := "Mietzinse sind missbräuchlich, wenn damit ein übersetzter Ertrag aus der Mietsache erzielt wird oder wenn sie auf einem offensichtlich übersetzten Kaufpreis beruhen." } }
+
 def orCompanyRules : List Rule :=
-  [rule_or_716a_1, rule_or_716a_2, rule_or_957_1, rule_or_957_2, rule_or_958_1, rule_or_958_3, rule_or_958f_1, rule_or_962_1, rule_or_963_1, rule_or_728_1, rule_or_p_321a_1, rule_or_p_321a_4, rule_or_p_322_1, rule_or_p_324a_1, rule_or_p_324a_2, rule_or_p_329a_1, rule_or_p_329a_2, rule_or_p_335_2, rule_or_p_336_1, rule_or_p_341_1]
+  [rule_or_716a_1, rule_or_716a_2, rule_or_957_1, rule_or_957_2, rule_or_958_1, rule_or_958_3, rule_or_958f_1, rule_or_962_1, rule_or_963_1, rule_or_728_1, rule_or_328_1, rule_or_725_1, rule_or_725_2, rule_or_727_1, rule_or_958e_1, rule_or_p_321a_1, rule_or_p_321a_4, rule_or_p_322_1, rule_or_p_324a_1, rule_or_p_324a_2, rule_or_p_329a_1, rule_or_p_329a_2, rule_or_p_335_2, rule_or_p_336_1, rule_or_p_341_1, rule_or_p_329d_1, rule_or_p_329d_2, rule_or_p_330b_1, rule_or_p_336d_1, rule_or_p_337_1, rule_or_p_266a_1, rule_or_p_269_1]
 
 def orCompanyRegistry : ActRegistry :=
   { sr := "220"
     title := "Bundesgesetz"
     version := "2026-10-01"
     sourceSha := "b5aab27bc6d2e5a569e84b23b5396d3507ce6dc665270f1c48ffb86d1ec12d94"
-    articles := [⟨"321a", .covered⟩, ⟨"322", .covered⟩, ⟨"324a", .covered⟩, ⟨"329a", .covered⟩, ⟨"335", .covered⟩, ⟨"336", .covered⟩, ⟨"341", .covered⟩, ⟨"716a", .covered⟩, ⟨"728", .covered⟩, ⟨"957", .covered⟩, ⟨"958", .covered⟩, ⟨"958f", .covered⟩, ⟨"962", .covered⟩, ⟨"963", .covered⟩] }
+    articles := [⟨"266a", .covered⟩, ⟨"269", .covered⟩, ⟨"321a", .covered⟩, ⟨"322", .covered⟩, ⟨"324a", .covered⟩, ⟨"328", .covered⟩, ⟨"329a", .covered⟩, ⟨"329d", .covered⟩, ⟨"330b", .covered⟩, ⟨"335", .covered⟩, ⟨"336", .covered⟩, ⟨"336d", .covered⟩, ⟨"337", .covered⟩, ⟨"341", .covered⟩, ⟨"716a", .covered⟩, ⟨"725", .covered⟩, ⟨"727", .covered⟩, ⟨"728", .covered⟩, ⟨"957", .covered⟩, ⟨"958", .covered⟩, ⟨"958e", .covered⟩, ⟨"958f", .covered⟩, ⟨"962", .covered⟩, ⟨"963", .covered⟩] }
 
 end Company

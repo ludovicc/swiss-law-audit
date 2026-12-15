@@ -1,0 +1,42 @@
+[
+  {
+    "sr": "642.11",
+    "shortTitle": "DBG",
+    "module": "DbgFormal",
+    "path": "dbg-formalization/lean/DbgFormal.lean",
+    "scope": "Executable 2026 federal direct tax engine (Art. 16 to 36): bracket tariff, deductions, minimum levy, marriage penalty and bonus, with a 20-case differential test against the official ESTV calculator.",
+    "limit": "The theorems are closed instances at literal amounts; they are not general monotonicity proofs over all incomes."
+  },
+  {
+    "sr": "831.30",
+    "shortTitle": "ELG",
+    "module": "ElgFormal",
+    "path": "elg-formalization/lean/ElgFormal.lean",
+    "scope": "Executable 2026 supplementary benefits engine (Art. 9, 9a, 10, 11): wealth thresholds, recognised expenses, countable income, minimum benefit, wealth and poverty-trap cliffs.",
+    "limit": "Closed-instance theorems; the cantonal health-insurance lump sum and rent ceilings are parameters, not a full 26-canton model."
+  },
+  {
+    "sr": "210",
+    "shortTitle": "ZGB",
+    "module": "ZgbInheritance",
+    "path": "zgb-formalization/lean/ZgbInheritance.lean",
+    "scope": "Inheritance and forced heirship (Art. 457 to 473) after the 2023 reform: statutory shares, quotas, 100 percent estate conservation, the Art. 472 and 473 cliffs.",
+    "limit": "Closed-instance theorems over representative estates; no probate procedure or cantonal practice."
+  },
+  {
+    "sr": "311.0",
+    "shortTitle": "StGB",
+    "module": "StgbSentencing",
+    "path": "stgb-formalization/lean/StgbSentencing.lean",
+    "scope": "Offence tiers, concurrence (Asperationsprinzip) and limitation periods (Art. 10, 34, 40, 49, 97, 99, 101, 103, 109): monotonicity, cap preservation and the 3-year and 1-year cliffs.",
+    "limit": "Closed-instance theorems; sentencing discretion and Art. 47 circumstances are not modelled."
+  },
+  {
+    "sr": "101",
+    "shortTitle": "BV",
+    "module": "SwissLegalReasoning",
+    "path": "bv-reasoning/lean/SwissLegalReasoning.lean",
+    "scope": "Constitutional and deontic reasoning: Art. 36 and 49 BV, the four-prong restriction test with the inviolable core, federal supremacy, lex superior/specialis/posterior conflict resolution, and Art. 14 PublG multilingual authenticity.",
+    "limit": "A doctrinal model, not an executable case decider; the conflict order is an assumption stated in the module."
+  }
+]

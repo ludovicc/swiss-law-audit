@@ -3,13 +3,14 @@
 
 import Company.Acts.OrCompanyRules
 import Company.Acts.NdsgRules
+import Company.Acts.ArGRules
 
 namespace Company
 
 def allRules : List Rule :=
-  orCompanyRules ++ ndsgRules
+  orCompanyRules ++ ndsgRules ++ arGRules
 
 def allRegistries : List ActRegistry :=
-  [orCompanyRegistry, ndsgRegistry]
+  [orCompanyRegistry, ndsgRegistry, arGRegistry]
 
 end Company

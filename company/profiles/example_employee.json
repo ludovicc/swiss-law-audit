@@ -9,11 +9,18 @@
     "dataProcessed": true,
     "automatedDecision": true,
     "requestedAccess": true,
-    "yearsOfService": 5
+    "yearsOfService": 5,
+    "portabilityRequest": true,
+    "inaccurateData": false,
+    "accuracyDisputed": false,
+    "tenant": false,
+    "familyDuties": true
   },
   "expectedAll": [
     "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2",
-    "OR-P-336-1", "OR-P-341-1",
-    "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7"
+    "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1",
+    "OR-P-336d-1", "OR-P-337-1",
+    "DSG-P-19", "DSG-P-21", "DSG-P-25", "DSG-P-25-7", "DSG-P-28", "DSG-P-32-2",
+    "ArG-13-1", "ArG-P-36-1", "ArG-P-36-3", "ArG-P-36-4"
   ]
 }
