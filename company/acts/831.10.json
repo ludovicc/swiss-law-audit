@@ -1,0 +1,82 @@
+{
+  "sr": "831.10",
+  "module": "Ahvg",
+  "shortTitle": "AHVG",
+  "longTitle": "Bundesgesetz über die Alters- und Hinterlassenenversicherung",
+  "whyCompanyRelevant": "Every employer: contribution to AHV/IV/EO, deduction from wages, payment and liability.",
+  "articles": {
+    "12": "covered",
+    "13": "covered",
+    "14": "covered",
+    "52": "covered"
+  },
+  "rules": [
+    {
+      "id": "AHVG-12-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Every employer with a Swiss establishment, or employing insured people in its household, is liable to contribute.",
+      "article": "12",
+      "paragraph": "2",
+      "quote": "Beitragspflichtig sind alle Arbeitgeber, die in der Schweiz eine Betriebsstätte haben oder in ihrem Haushalt obligatorisch versicherte Personen beschäftigen.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "register with a compensation office before the first wage payment"}
+    },
+    {
+      "id": "AHVG-13-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "The employer contribution is 4.35 percent of the relevant wages paid to contributing persons.",
+      "article": "13",
+      "paragraph": "1",
+      "quote": "Der Arbeitgeberbeitrag beträgt 4,35 Prozent der Summe der an beitragspflichtige Personen bezahlten massgebenden Löhne.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"calculation": "4.35 percent of the relevant wage sum (AHV, IV and EO shares included)"}
+    },
+    {
+      "id": "AHVG-14-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Employee contributions are deducted at each wage payment and paid periodically together with the employer contribution.",
+      "article": "14",
+      "paragraph": "1",
+      "quote": "Die Beiträge vom Einkommen aus unselbständiger Erwerbstätigkeit sind bei jeder Lohnzahlung in Abzug zu bringen und vom Arbeitgeber zusammen mit dem Arbeitgeberbeitrag periodisch zu entrichten.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "deduct and remit within the period set by the compensation office"}
+    },
+    {
+      "id": "AHVG-14-5",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "employee",
+      "statement": "Even where small wages are exempt, you can require the employer to pay contributions.",
+      "article": "14",
+      "paragraph": "5",
+      "quote": "Der Arbeitnehmer kann jedoch in jedem Fall verlangen, dass der Arbeitgeber die Beiträge entrichtet.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "ask the employer in writing to pay contributions on your wage"}
+    },
+    {
+      "id": "AHVG-52-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "An employer who damages the insurance intentionally or by gross negligence must compensate it.",
+      "article": "52",
+      "paragraph": "1",
+      "quote": "Fügt ein Arbeitgeber durch absichtliche oder grobfahrlässige Missachtung von Vorschriften der Versicherung einen Schaden zu, so hat er diesen zu ersetzen.",
+      "appliesWhen": {"employeesAtLeast": 1},
+      "requirement": {"action": "keep contribution records that can rebut a damage claim"}
+    },
+    {
+      "id": "AHVG-52-2",
+      "kind": "duty",
+      "actor": "board and officers",
+      "statement": "For a legal person, board members and persons in charge of management or liquidation are subsidiarily liable.",
+      "article": "52",
+      "paragraph": "2",
+      "quote": "Handelt es sich beim Arbeitgeber um eine juristische Person, so haften subsidiär die Mitglieder der Verwaltung und alle mit der Geschäftsführung oder Liquidation befassten Personen.",
+      "appliesWhen": {"legalPerson": true},
+      "requirement": {"action": "pay the contributions on time; personal liability follows"}
+    }
+  ]
+}

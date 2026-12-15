@@ -128,7 +128,10 @@ together (AHVG with UVG, GlG with BehiG).
       showing tax without registration, input tax, quarterly settlement, net tax
       rate method, acquisition tax, import deferral, annual correction
       (Arts. 10, 25, 26, 27, 28, 35, 37, 45, 63, 72).
-- [ ] AHVG 831.10 and UVG 832.20: contribution and insured-salary rules.
+- [x] AHVG 831.10: employer contribution duty, 4.35 percent, deduction and remittance,
+      employee's right to have contributions paid, damage liability and the
+      subsidiary liability of the board (Arts. 12, 13, 14, 52).
+- [ ] UVG 832.20: insured salary, premiums, accident reporting.
 - [ ] GwG 955.0: due diligence, identification, beneficial owner, reporting.
 - [x] GlG 151.1: discrimination and harassment ban, remedies, burden of proof,
       pay equity analysis for 100+ employees with its exemptions and review,
