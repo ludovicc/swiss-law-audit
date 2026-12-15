@@ -157,7 +157,11 @@ would be the wrong model. Resolved:
       SubjectKind.party, so a party rule is checked against party facts.
 - [x] VwVG 172.021 encoded (Arts. 11, 24, 26, 29, 30, 32, 50, 52, 55, 64),
       exercised by the company and the employee profiles.
-- [ ] BGG 173.110, ZPO 272: appeals, deadlines, remedies, costs.
+- [x] BGG 173.110: legal writing content, standstill periods, no extension,
+      restoration, oral hearing, public hearing, cash-expense advance, free
+      legal aid, cost allocation and party compensation (Arts. 42, 46, 47, 50,
+      57, 59, 63, 64, 66, 68).
+- [ ] ZPO 272: civil procedure deadlines, conciliation, evidence, costs.
 - [ ] BV 101: only the company-relevant guarantees (property, economic
       freedom, equal treatment, legal hearing), each as an open-ended rule
       that escalates.
