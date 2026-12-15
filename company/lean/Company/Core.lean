@@ -114,6 +114,10 @@ structure Party where
   deadlineMissed : Bool := false
   restorationRequested : Bool := false
   filesRequested : Bool := false
+  debtor : Bool := false
+  creditor : Bool := false
+  objectionFiled : Bool := false
+  wageEarner : Bool := false
   deriving DecidableEq, Repr
 
 /-- One subject of guidance: a company, an individual, a party to a procedure,
@@ -208,6 +212,10 @@ inductive Condition where
   | deadlineMissed
   | restorationRequested
   | filesRequested
+  | debtor
+  | creditor
+  | objectionFiled
+  | wageEarner
   | swissResident
   | hasHealthInsurance
   | needsMedicalTreatment
@@ -281,6 +289,10 @@ def Condition.holds : Condition → Facts → Bool
   | .deadlineMissed, f => inParty (fun p => p.deadlineMissed) f
   | .restorationRequested, f => inParty (fun p => p.restorationRequested) f
   | .filesRequested, f => inParty (fun p => p.filesRequested) f
+  | .debtor, f => inParty (fun p => p.debtor) f
+  | .creditor, f => inParty (fun p => p.creditor) f
+  | .objectionFiled, f => inParty (fun p => p.objectionFiled) f
+  | .wageEarner, f => inParty (fun p => p.wageEarner) f
   | .swissResident, f => inIndividual (fun p => p.swissResident) f
   | .hasHealthInsurance, f => inIndividual (fun p => p.hasHealthInsurance) f
   | .needsMedicalTreatment, f => inIndividual (fun p => p.needsMedicalTreatment) f

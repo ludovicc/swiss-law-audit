@@ -142,7 +142,10 @@ together (AHVG with UVG, GlG with BehiG).
       pay equity analysis for 100+ employees with its exemptions and review,
       employee information and listed-company publication (Arts. 3, 4, 5, 6,
       8, 10, 13a, 13b, 13d, 13g, 13h).
-- [ ] SchKG 281.1: seizure limits, wage garnishment, hardship.
+- [x] SchKG 281.1: objection within ten days, partial objection, continuation
+      after 20 days and its one-year expiry, unseizable items, income seizure and
+      its one-year limit, the new-assets objection and its 20-day court claim,
+      and arrest for creditors (Arts. 74, 88, 92, 93, 265a, 271).
 - [x] KVG 832.10: compulsory insurance and its three-month deadline, free choice
       of insurer, benefits for illness, premiums, cost sharing (franchise plus
       10 percent) and cantonal premium reduction (Arts. 3, 4, 25, 61, 64, 65).

@@ -1,0 +1,58 @@
+{
+  "sr": "281.1",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/11/529_488_529",
+  "lang": "de",
+  "version": "2026-01-01",
+  "sourceSha": "cc7ef0971b4a63f66cffb656fb98b785a6a72fbc37ab6ac4dcfea178f68aaeb2",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20260101/de/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20260101-de-xml-3.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "74": {
+      "heading": "",
+      "text": "Art. 741 Will der Betriebene Rechtsvorschlag erheben, so hat er dies sofort dem Überbringer des Zahlungsbefehls oder innert zehn Tagen nach der Zustellung dem Betreibungsamt mündlich oder schriftlich zu erklären. 2 Bestreitet der Betriebene die Forderung nur teilweise, so hat er den bestrittenen Betrag genau anzugeben; unterlässt er dies, so gilt die ganze Forderung als bestritten. 3 Die Erklärung des Rechtsvorschlags ist dem Betriebenen auf Verlangen gebührenfrei zu bescheinigen.",
+      "rules": [
+        "SchKG-74-1",
+        "SchKG-74-2"
+      ]
+    },
+    "88": {
+      "heading": "",
+      "text": "Art. 881 Ist die Betreibung nicht durch Rechtsvorschlag oder durch gerichtlichen Entscheid eingestellt worden, so kann der Gläubiger frühestens 20 Tage nach der Zustellung des Zahlungsbefehls das Fortsetzungsbegehren stellen. 2 Dieses Recht erlischt ein Jahr nach der Zustellung des Zahlungsbefehls. Ist Rechtsvorschlag erhoben worden, so steht diese Frist zwischen der Einleitung und der Erledigung eines dadurch veranlassten Gerichts- oder Verwaltungsverfahrens still. 3 Der Eingang des Fortsetzungsbegehrens wird dem Gläubiger auf Verlangen gebührenfrei bescheinigt. 4 Eine Forderungssumme in fremder Währung kann auf Begehren des Gläubigers nach dem Kurs am Tage des Fortsetzungsbegehrens erneut in die Landeswährung umgerechnet werden.",
+      "rules": [
+        "SchKG-88-1",
+        "SchKG-88-2"
+      ]
+    },
+    "92": {
+      "heading": "",
+      "text": "Art. 921 Unpfändbar sind:1. die dem Schuldner und seiner Familie zum persönlichen Gebrauch dienenden Gegenstände wie Kleider, Effekten, Hausgeräte, Möbel oder andere bewegliche Sachen, soweit sie unentbehrlich sind; 1a. Tiere, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden; 2. die religiösen Erbauungsbücher und Kultusgegenstände; 3. die Werkzeuge, Gerätschaften, Instrumente und Bücher, soweit sie für den Schuldner und seine Familie zur Ausübung des Berufs notwendig sind; 4. nach der Wahl des Schuldners entweder zwei Milchkühe oder Rinder, oder vier Ziegen oder Schafe, sowie Kleintiere nebst dem zum Unterhalt und zur Streu auf vier Monate erforderlichen Futter und Stroh, soweit die Tiere für die Ernährung des Schuldners und seiner Familie oder zur Aufrechterhaltung seines Betriebes unentbehrlich sind; 5. die dem Schuldner und seiner Familie für die zwei auf die Pfändung folgenden Monate notwendigen Nahrungs- und Feuerungsmittel oder die zu ihrer Anschaffung erforderlichen Barmittel oder Forderungen; 6. die Bekleidungs-, Ausrüstungs- und Bewaffnungsgegenstände, das Dienstpferd und der Sold eines Angehörigen der Armee, das Taschengeld einer zivildienstleistenden Person sowie die Bekleidungs- und Ausrüstungsgegenstände und die Entschädigung eines Schutzdienstpflichtigen; 7. das Stammrecht der nach den Artikeln 516–520 OR bestellten Leibrenten; 8. Fürsorgeleistungen und die Unterstützungen von Seiten der Hilfs-, Kranken- und Fürsorgekassen, Sterbefallvereine und ähnlicher Anstalten; 9. Renten, Kapitalabfindung und andere Leistungen, die dem Opfer oder seinen Angehörigen für Körperverletzung, Gesundheitsstörung oder Tötung eines Menschen ausgerichtet werden, soweit solche Leistungen Genugtuung, Ersatz für Heilungskosten oder für die Anschaffung von Hilfsmitteln darstellen; 9a. die Renten gemäss Artikel 20 des Bundesgesetzes vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung oder gemäss Artikel 50 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung, die Leistungen gemäss Artikel 12 des Bundesgesetzes vom 19. März 1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung sowie die Leistungen der Familienausgleichskassen; 10. Ansprüche auf Vorsorge- und Freizügigkeitsleistungen gegen eine Einrichtung der beruflichen Vorsorge vor Eintritt der Fälligkeit; 11. Vermögenswerte eines ausländischen Staates oder einer ausländischen Zentralbank, die hoheitlichen Zwecken dienen. 2 Gegenstände, bei denen von vornherein anzunehmen ist, dass der Überschuss des Verwertungserlöses über die Kosten so gering wäre, dass sich eine Wegnahme nicht rechtfertigt, dürfen nicht gepfändet werden. Sie sind aber mit der Schätzungssumme in der Pfändungsurkunde vorzumerken. 3 Gegenstände nach Absatz 1 Ziffern 1–3 von hohem Wert sind pfändbar; sie dürfen dem Schuldner jedoch nur weggenommen werden, sofern der Gläubiger vor der Wegnahme Ersatzgegenstände von gleichem Gebrauchswert oder den für ihre Anschaffung erforderlichen Betrag zur Verfügung stellt. 4 Vorbehalten bleiben die besonderen Bestimmungen über die Unpfändbarkeit des Bundesgesetzes vom 2. April 1908 über den Versicherungsvertrag (Art. 79 Abs. 2 und 80 VVG), des Urheberrechtsgesetzes vom 9. Oktober 1992 (Art. 18 URG) und des Strafgesetzbuches (Art. 378 Abs. 2 StGB).",
+      "rules": [
+        "SchKG-92-1"
+      ]
+    },
+    "93": {
+      "heading": "",
+      "text": "Art. 931 Erwerbseinkommen jeder Art, Nutzniessungen und ihre Erträge, Leibrenten sowie Unterhaltsbeiträge, Pensionen und Leistungen jeder Art, die einen Erwerbsausfall oder Unterhaltsanspruch abgelten, namentlich Renten und Kapitalabfindungen, die nicht nach Artikel 92 unpfändbar sind, können so weit gepfändet werden, als sie nach dem Ermessen des Betreibungsbeamten für den Schuldner und seine Familie nicht unbedingt notwendig sind. 2 Solches Einkommen kann längstens für die Dauer eines Jahres gepfändet werden; die Frist beginnt mit dem Pfändungsvollzug. Nehmen mehrere Gläubiger an der Pfändung teil, so läuft die Frist von der ersten Pfändung an, die auf Begehren eines Gläubigers der betreffenden Gruppe (Art. 110 und 111) vollzogen worden ist. 3 Erhält das Amt während der Dauer einer solchen Pfändung Kenntnis davon, dass sich die für die Bestimmung des pfändbaren Betrages massgebenden Verhältnisse geändert haben, so passt es die Pfändung den neuen Verhältnissen an. 4 Auf Antrag des Schuldners weist das Amt den Arbeitgeber des Schuldners an, während der Dauer der Einkommenspfändung zusätzlich den für die Bezahlung der laufenden Prämien- und Kostenbeteiligungsforderungen der obligatorischen Krankenpflegeversicherung erforderlichen Betrag an das Amt zu überweisen, soweit diese Prämien und Kostenbeteiligungen zum Existenzminimum des Schuldners gehören. Das Amt begleicht damit die laufenden Prämien- und Kostenbeteiligungsforderungen direkt beim Versicherer.",
+      "rules": [
+        "SchKG-93-1",
+        "SchKG-93-2"
+      ]
+    },
+    "265a": {
+      "heading": "",
+      "text": "Art. 265a1 Erhebt der Schuldner Rechtsvorschlag mit der Begründung, er sei nicht zu neuem Vermögen gekommen, so legt das Betreibungsamt den Rechtsvorschlag dem Richter des Betreibungsortes vor. Dieser hört die Parteien an und entscheidet; gegen den Entscheid ist kein Rechtsmittel zulässig. 2 Der Richter bewilligt den Rechtsvorschlag, wenn der Schuldner seine Einkommens- und Vermögensverhältnisse darlegt und glaubhaft macht, dass er nicht zu neuem Vermögen gekommen ist. 3 Bewilligt der Richter den Rechtsvorschlag nicht, so stellt er den Umfang des neuen Vermögens fest (Art. 265 Abs. 2). Vermögenswerte Dritter, über die der Schuldner wirtschaftlich verfügt, kann der Richter pfändbar erklären, wenn das Recht des Dritten auf einer Handlung beruht, die der Schuldner in der dem Dritten erkennbaren Absicht vorgenommen hat, die Bildung neuen Vermögens zu vereiteln. 4 Der Schuldner und der Gläubiger können innert 20 Tagen nach der Eröffnung des Entscheides über den Rechtsvorschlag beim Richter des Betreibungsortes Klage auf Bestreitung oder Feststellung des neuen Vermögens einreichen.",
+      "rules": [
+        "SchKG-265a-1",
+        "SchKG-265a-4"
+      ]
+    },
+    "271": {
+      "heading": "",
+      "text": "Art. 2711 Der Gläubiger kann für eine fällige Forderung, soweit diese nicht durch ein Pfand gedeckt ist, Vermögensstücke des Schuldners, die sich in der Schweiz befinden, mit Arrest belegen lassen:1. wenn der Schuldner keinen festen Wohnsitz hat; 2. wenn der Schuldner in der Absicht, sich der Erfüllung seiner Verbindlichkeiten zu entziehen, Vermögensgegenstände beiseite schafft, sich flüchtig macht oder Anstalten zur Flucht trifft; 3. wenn der Schuldner auf der Durchreise begriffen ist oder zu den Personen gehört, welche Messen und Märkte besuchen, für Forderungen, die ihrer Natur nach sofort zu erfüllen sind; 4. wenn der Schuldner nicht in der Schweiz wohnt, kein anderer Arrestgrund gegeben ist, die Forderung aber einen genügenden Bezug zur Schweiz aufweist oder auf einer Schuldanerkennung im Sinne von Artikel 82 Absatz 1 beruht; 5. wenn der Gläubiger gegen den Schuldner einen provisorischen oder einen definitiven Verlustschein besitzt; 6. wenn der Gläubiger gegen den Schuldner einen definitiven Rechtsöffnungstitel besitzt. 2 In den unter den Ziffern 1 und 2 genannten Fällen kann der Arrest auch für eine nicht verfallene Forderung verlangt werden; derselbe bewirkt gegenüber dem Schuldner die Fälligkeit der Forderung. 3 Im unter Absatz 1 Ziffer 6 genannten Fall entscheidet das Gericht bei ausländischen Entscheiden, die nach dem Übereinkommen vom 30. Oktober 2007 über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen zu vollstrecken sind, auch über deren Vollstreckbarkeit.",
+      "rules": [
+        "SchKG-271-1"
+      ]
+    }
+  }
+}

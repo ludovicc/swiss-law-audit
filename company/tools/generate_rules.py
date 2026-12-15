@@ -50,7 +50,7 @@ INDIVIDUAL_BOOL = [
     "swissResident", "hasHealthInsurance", "needsMedicalTreatment", "modestMeans",
 ]
 INDIVIDUAL_NAT = ["ageAtLeast", "yearsOfServiceAtLeast"]
-PARTY_BOOL = ["hasRepresentative", "rulingReceived", "deadlineMissed", "restorationRequested", "filesRequested"]
+PARTY_BOOL = ["hasRepresentative", "rulingReceived", "deadlineMissed", "restorationRequested", "filesRequested", "debtor", "creditor", "objectionFiled", "wageEarner"]
 STRUCT_BOOL = ["isParty"]
 THRESHOLD_FIELDS = {
     "employeesAtLeast": ("company", "employees"),

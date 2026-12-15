@@ -37,7 +37,11 @@
     "rulingReceived": true,
     "deadlineMissed": false,
     "restorationRequested": false,
-    "filesRequested": true
+    "filesRequested": true,
+    "debtor": true,
+    "creditor": false,
+    "objectionFiled": false,
+    "wageEarner": false
   },
   "expectedAll": [
     "BV-26-1", "BV-27-1", "BV-29-1", "BV-29-2", "BV-29-3", "BV-30-1", "BV-36-1",
@@ -54,6 +58,7 @@
     "DSG-13-1", "DSG-16-1", "DSG-17-1",
     "ZPO-53-1", "ZPO-53-2", "ZPO-53-3", "ZPO-62-1", "ZPO-63-1", "ZPO-95-1",
     "ZPO-197-1", "ZPO-209-3", "ZPO-311-1", "ZPO-317-1", "ZPO-318-1",
+    "SchKG-74-1", "SchKG-92-1", "SchKG-265a-1", "SchKG-265a-4",
     "MWSTG-10-1", "MWSTG-25-1", "MWSTG-26-1", "MWSTG-28-1", "MWSTG-35-1",
     "MWSTG-37-1", "MWSTG-45-1", "MWSTG-72-1",
     "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1",

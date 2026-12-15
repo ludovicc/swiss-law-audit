@@ -38,7 +38,7 @@ def exampleCompany : Company :=
     hasBvgLiableEmployees := true }
 
 def exampleCompanyFacts : Facts :=
-  { company := some exampleCompany, party := some { hasRepresentative := true, rulingReceived := true, deadlineMissed := false, restorationRequested := false, filesRequested := true } }
+  { company := some exampleCompany, party := some { hasRepresentative := true, rulingReceived := true, deadlineMissed := false, restorationRequested := false, filesRequested := true, debtor := true, creditor := false, objectionFiled := false, wageEarner := false } }
 
 def exampleEmployee : Individual :=
   { age := 32,
@@ -59,7 +59,7 @@ def exampleEmployee : Individual :=
     dismissalAfterComplaint := false }
 
 def exampleEmployeeFacts : Facts :=
-  { individual := some exampleEmployee, party := some { hasRepresentative := false, rulingReceived := true, deadlineMissed := true, restorationRequested := true, filesRequested := true } }
+  { individual := some exampleEmployee, party := some { hasRepresentative := false, rulingReceived := true, deadlineMissed := true, restorationRequested := true, filesRequested := true, debtor := true, creditor := true, objectionFiled := false, wageEarner := true } }
 
 def financialIntermediaryCompany : Company :=
   { legalForm := .corporation,

@@ -8,6 +8,7 @@ import Company.Acts.BggRules
 import Company.Acts.OrCompanyRules
 import Company.Acts.NdsgRules
 import Company.Acts.ZpoRules
+import Company.Acts.SchkgRules
 import Company.Acts.MwstgRules
 import Company.Acts.ArGRules
 import Company.Acts.AhvgRules
@@ -19,9 +20,9 @@ import Company.Acts.GwgRules
 namespace Company
 
 def allRules : List Rule :=
-  bvRules ++ glGRules ++ vwvgRules ++ bggRules ++ orCompanyRules ++ ndsgRules ++ zpoRules ++ mwstgRules ++ arGRules ++ ahvgRules ++ bvgRules ++ kvgRules ++ uvgRules ++ gwgRules
+  bvRules ++ glGRules ++ vwvgRules ++ bggRules ++ orCompanyRules ++ ndsgRules ++ zpoRules ++ schkgRules ++ mwstgRules ++ arGRules ++ ahvgRules ++ bvgRules ++ kvgRules ++ uvgRules ++ gwgRules
 
 def allRegistries : List ActRegistry :=
-  [bvRegistry, glGRegistry, vwvgRegistry, bggRegistry, orCompanyRegistry, ndsgRegistry, zpoRegistry, mwstgRegistry, arGRegistry, ahvgRegistry, bvgRegistry, kvgRegistry, uvgRegistry, gwgRegistry]
+  [bvRegistry, glGRegistry, vwvgRegistry, bggRegistry, orCompanyRegistry, ndsgRegistry, zpoRegistry, schkgRegistry, mwstgRegistry, arGRegistry, ahvgRegistry, bvgRegistry, kvgRegistry, uvgRegistry, gwgRegistry]
 
 end Company

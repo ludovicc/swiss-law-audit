@@ -1,0 +1,137 @@
+{
+  "sr": "281.1",
+  "module": "Schkg",
+  "shortTitle": "SchKG",
+  "longTitle": "Bundesgesetz über Schuldbetreibung und Konkurs",
+  "whyCompanyRelevant": "Every company and person as debtor or creditor: payment summons, objection, seizure, wage garnishment, arrest.",
+  "articles": {
+    "74": "covered",
+    "88": "covered",
+    "92": "covered",
+    "93": "covered",
+    "265a": "covered",
+    "271": "covered"
+  },
+  "rules": [
+    {
+      "id": "SchKG-74-1",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor",
+      "statement": "You may object to the payment summons immediately or within ten days of service.",
+      "article": "74",
+      "paragraph": "1",
+      "quote": "Will der Betriebene Rechtsvorschlag erheben, so hat er dies sofort dem Überbringer des Zahlungsbefehls oder innert zehn Tagen nach der Zustellung dem Betreibungsamt mündlich oder schriftlich zu erklären.",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}]},
+      "requirement": {"deadlineDays": 10}
+    },
+    {
+      "id": "SchKG-74-2",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor",
+      "statement": "A partial objection must state the disputed amount exactly, otherwise the whole claim counts as disputed.",
+      "article": "74",
+      "paragraph": "2",
+      "quote": "Bestreitet der Betriebene die Forderung nur teilweise, so hat er den bestrittenen Betrag genau anzugeben; unterlässt er dies, so gilt die ganze Forderung als bestritten.",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}, {"objectionFiled": true}]},
+      "requirement": {"action": "state the disputed amount exactly and keep the confirmation" }
+    },
+    {
+      "id": "SchKG-88-1",
+      "subject": "party",
+      "kind": "power",
+      "actor": "creditor",
+      "statement": "You may request continuation earliest 20 days after the payment summons, if enforcement is not stayed.",
+      "article": "88",
+      "paragraph": "1",
+      "quote": "Ist die Betreibung nicht durch Rechtsvorschlag oder durch gerichtlichen Entscheid eingestellt worden, so kann der Gläubiger frühestens 20 Tage nach der Zustellung des Zahlungsbefehls das Fortsetzungsbegehren stellen.",
+      "appliesWhen": {"and": [{"isParty": true}, {"creditor": true}]},
+      "requirement": {"deadlineDays": 20}
+    },
+    {
+      "id": "SchKG-88-2",
+      "subject": "party",
+      "kind": "power",
+      "actor": "creditor",
+      "statement": "The right to continue expires one year after the payment summons; it stands still during an objection procedure.",
+      "article": "88",
+      "paragraph": "2",
+      "quote": "Dieses Recht erlischt ein Jahr nach der Zustellung des Zahlungsbefehls.",
+      "appliesWhen": {"and": [{"isParty": true}, {"creditor": true}]},
+      "requirement": {"deadlineMonths": 12}
+    },
+    {
+      "id": "SchKG-92-1",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor",
+      "statement": "Items needed for personal use and the existential minimum are not seizable; you may claim them.",
+      "article": "92",
+      "paragraph": "1",
+      "quote": "Unpfändbar sind:",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}]},
+      "requirement": {"action": "list the unseizable items at the seizure" }
+    },
+    {
+      "id": "SchKG-93-1",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor",
+      "statement": "Income seizure covers earned income and pensions only above the existential minimum.",
+      "article": "93",
+      "paragraph": "1",
+      "quote": "Erwerbseinkommen jeder Art",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}, {"wageEarner": true}]},
+      "requirement": {"action": "claim the family budget minimum in the seizure calculation" }
+    },
+    {
+      "id": "SchKG-93-2",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor",
+      "statement": "Income can be seized for at most one year from the seizure.",
+      "article": "93",
+      "paragraph": "2",
+      "quote": "Solches Einkommen kann längstens für die Dauer eines Jahres gepfändet werden; die Frist beginnt mit dem Pfändungsvollzug.",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}, {"wageEarner": true}]},
+      "requirement": {"deadlineMonths": 12}
+    },
+    {
+      "id": "SchKG-265a-1",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor",
+      "statement": "If you object that you have acquired no new assets, the court of the enforcement place decides.",
+      "article": "265a",
+      "paragraph": "1",
+      "quote": "Erhebt der Schuldner Rechtsvorschlag mit der Begründung, er sei nicht zu neuem Vermögen gekommen, so legt das Betreibungsamt den Rechtsvorschlag dem Richter des Betreibungsortes vor.",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}]},
+      "requirement": {"action": "show your income and assets to support the objection" }
+    },
+    {
+      "id": "SchKG-265a-4",
+      "subject": "party",
+      "kind": "power",
+      "actor": "debtor or creditor",
+      "statement": "Within 20 days of the decision on the objection either side may sue to dispute or establish the new assets.",
+      "article": "265a",
+      "paragraph": "4",
+      "quote": "Der Schuldner und der Gläubiger können innert 20 Tagen nach der Eröffnung des Entscheides über den Rechtsvorschlag beim Richter des Betreibungsortes Klage auf Bestreitung oder Feststellung des neuen Vermögens einreichen.",
+      "appliesWhen": {"and": [{"isParty": true}, {"debtor": true}]},
+      "requirement": {"deadlineDays": 20}
+    },
+    {
+      "id": "SchKG-271-1",
+      "subject": "party",
+      "kind": "power",
+      "actor": "creditor",
+      "statement": "For a due claim you may request arrest of the debtor's assets in Switzerland on the grounds of Art. 271.",
+      "article": "271",
+      "paragraph": "1",
+      "quote": "Der Gläubiger kann für eine fällige Forderung, soweit diese nicht durch ein Pfand gedeckt ist, Vermögensstücke des Schuldners, die sich in der Schweiz befinden, mit Arrest belegen lassen:",
+      "appliesWhen": {"and": [{"isParty": true}, {"creditor": true}]},
+      "requirement": {"action": "file the arrest request with the grounds and security" }
+    }
+  ]
+}
