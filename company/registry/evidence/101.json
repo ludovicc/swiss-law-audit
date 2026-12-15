@@ -1,0 +1,106 @@
+{
+  "sr": "101",
+  "title": "Bundesverfassung",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/1999/404",
+  "lang": "de",
+  "version": "2026-03-08",
+  "sourceSha": "f48642e1e67de38aace68de0a77430d57e0961cd532211d0c2c98d6ba5b3e35c",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20260308/de/xml/fedlex-data-admin-ch-eli-cc-1999-404-20260308-de-xml.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "7": {
+      "heading": "Menschenwürde",
+      "text": "Art. 7Menschenwürde Die Würde des Menschen ist zu achten und zu schützen.",
+      "rules": [
+        "BV-7-1"
+      ]
+    },
+    "8": {
+      "heading": "Rechtsgleichheit",
+      "text": "Art. 8Rechtsgleichheit 1 Alle Menschen sind vor dem Gesetz gleich. 2 Niemand darf diskriminiert werden, namentlich nicht wegen der Herkunft, der Rasse, des Geschlechts, des Alters, der Sprache, der sozialen Stellung, der Lebensform, der religiösen, weltanschaulichen oder politischen Überzeugung oder wegen einer körperlichen, geistigen oder psychischen Behinderung. 3 Mann und Frau sind gleichberechtigt. Das Gesetz sorgt für ihre rechtliche und tatsächliche Gleichstellung, vor allem in Familie, Ausbildung und Arbeit. Mann und Frau haben Anspruch auf gleichen Lohn für gleichwertige Arbeit. 4 Das Gesetz sieht Massnahmen zur Beseitigung von Benachteiligungen der Behinderten vor.",
+      "rules": [
+        "BV-8-1",
+        "BV-8-3"
+      ]
+    },
+    "9": {
+      "heading": "Schutz vor Willkür und Wahrung von Treu und Glauben",
+      "text": "Art. 9Schutz vor Willkür und Wahrung von Treu und Glauben Jede Person hat Anspruch darauf, von den staatlichen Organen ohne Willkür und nach Treu und Glauben behandelt zu werden.",
+      "rules": [
+        "BV-9-1"
+      ]
+    },
+    "26": {
+      "heading": "Eigentumsgarantie",
+      "text": "Art. 26Eigentumsgarantie 1 Das Eigentum ist gewährleistet. 2 Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, werden voll entschädigt.",
+      "rules": [
+        "BV-26-1"
+      ]
+    },
+    "27": {
+      "heading": "Wirtschaftsfreiheit",
+      "text": "Art. 27Wirtschaftsfreiheit 1 Die Wirtschaftsfreiheit ist gewährleistet. 2 Sie umfasst insbesondere die freie Wahl des Berufes sowie den freien Zugang zu einer privatwirtschaftlichen Erwerbstätigkeit und deren freie Ausübung.",
+      "rules": [
+        "BV-27-1"
+      ]
+    },
+    "29": {
+      "heading": "Allgemeine Verfahrensgarantien",
+      "text": "Art. 29Allgemeine Verfahrensgarantien 1 Jede Person hat in Verfahren vor Gerichts- und Verwaltungsinstanzen Anspruch auf gleiche und gerechte Behandlung sowie auf Beurteilung innert angemessener Frist. 2 Die Parteien haben Anspruch auf rechtliches Gehör. 3 Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint. Soweit es zur Wahrung ihrer Rechte notwendig ist, hat sie ausserdem Anspruch auf unentgeltlichen Rechtsbeistand.",
+      "rules": [
+        "BV-29-1",
+        "BV-29-2",
+        "BV-29-3"
+      ]
+    },
+    "30": {
+      "heading": "Gerichtliche Verfahren",
+      "text": "Art. 30Gerichtliche Verfahren 1 Jede Person, deren Sache in einem gerichtlichen Verfahren beurteilt werden muss, hat Anspruch auf ein durch Gesetz geschaffenes, zuständiges, unabhängiges und unparteiisches Gericht. Ausnahmegerichte sind untersagt. 2 Jede Person, gegen die eine Zivilklage erhoben wird, hat Anspruch darauf, dass die Sache vom Gericht des Wohnsitzes beurteilt wird. Das Gesetz kann einen anderen Gerichtsstand vorsehen. 3 Gerichtsverhandlung und Urteilsverkündung sind öffentlich. Das Gesetz kann Ausnahmen vorsehen.",
+      "rules": [
+        "BV-30-1"
+      ]
+    },
+    "36": {
+      "heading": "Einschränkungen von Grundrechten",
+      "text": "Art. 36Einschränkungen von Grundrechten 1 Einschränkungen von Grundrechten bedürfen einer gesetzlichen Grundlage. Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht anders abwendbarer Gefahr. 2 Einschränkungen von Grundrechten müssen durch ein öffentliches Interesse oder durch den Schutz von Grundrechten Dritter gerechtfertigt sein. 3 Einschränkungen von Grundrechten müssen verhältnismässig sein. 4 Der Kerngehalt der Grundrechte ist unantastbar.",
+      "rules": [
+        "BV-36-1"
+      ]
+    },
+    "49": {
+      "heading": "Vorrang und Einhaltung des Bundesrechts",
+      "text": "Art. 49Vorrang und Einhaltung des Bundesrechts 1 Bundesrecht geht entgegenstehendem kantonalem Recht vor. 2 Der Bund wacht über die Einhaltung des Bundesrechts durch die Kantone.",
+      "rules": [
+        "BV-49-1"
+      ]
+    },
+    "127": {
+      "heading": "Grundsätze der Besteuerung",
+      "text": "Art. 127Grundsätze der Besteuerung 1 Die Ausgestaltung der Steuern, namentlich der Kreis der Steuerpflichtigen, der Gegenstand der Steuer und deren Bemessung, ist in den Grundzügen im Gesetz selbst zu regeln. 2 Soweit es die Art der Steuer zulässt, sind dabei insbesondere die Grundsätze der Allgemeinheit und der Gleichmässigkeit der Besteuerung sowie der Grundsatz der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit zu beachten. 3 Die interkantonale Doppelbesteuerung ist untersagt. Der Bund trifft die erforderlichen Massnahmen.",
+      "rules": [
+        "BV-127-1"
+      ]
+    },
+    "128": {
+      "heading": "Direkte Steuern*",
+      "text": "Art. 128Direkte Steuern* 1 Der Bund kann eine direkte Steuer erheben:a. von höchstens 11,5 Prozent auf dem Einkommen der natürlichen Personen; b. von höchstens 8,5 Prozent auf dem Reinertrag der juristischen Personen; c. … 2 Der Bund nimmt bei der Festsetzung der Tarife auf die Belastung durch die direkten Steuern der Kantone und Gemeinden Rücksicht. 3 Bei der Steuer auf dem Einkommen der natürlichen Personen werden die Folgen der kalten Progression periodisch ausgeglichen. 4 Die Steuer wird von den Kantonen veranlagt und eingezogen. Vom Rohertrag der Steuer fallen ihnen mindestens 17 Prozent zu. Der Anteil kann bis auf 15 Prozent gesenkt werden, sofern die Auswirkungen des Finanzausgleichs dies erfordern.",
+      "rules": [
+        "BV-128-1"
+      ]
+    },
+    "190": {
+      "heading": "Massgebendes Recht",
+      "text": "Art. 190Massgebendes Recht Bundesgesetze und Völkerrecht sind für das Bundesgericht und die anderen rechtsanwendenden Behörden massgebend.",
+      "rules": [
+        "BV-190-1"
+      ]
+    },
+    "191": {
+      "heading": "Zugang zum Bundesgericht",
+      "text": "Art. 191Zugang zum Bundesgericht 1 Das Gesetz gewährleistet den Zugang zum Bundesgericht. 2 Für Streitigkeiten, die keine Rechtsfrage von grundsätzlicher Bedeutung betreffen, kann es eine Streitwertgrenze vorsehen. 3 Für bestimmte Sachgebiete kann das Gesetz den Zugang zum Bundesgericht ausschliessen. 4 Für offensichtlich unbegründete Beschwerden kann das Gesetz ein vereinfachtes Verfahren vorsehen.",
+      "rules": [
+        "BV-191-1"
+      ]
+    }
+  }
+}

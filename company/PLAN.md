@@ -165,9 +165,12 @@ would be the wrong model. Resolved:
       pendens, refiling after withdrawal, cost concepts, conciliation, claim
       authorisation period, tenancy 30-day period, appeal deadline, new facts
       and appeal court powers (Arts. 53, 62, 63, 95, 197, 209, 311, 317, 318).
-- [ ] BV 101: only the company-relevant guarantees (property, economic
-      freedom, equal treatment, legal hearing), each as an open-ended rule
-      that escalates.
+- [x] BV 101: dignity, equality including equal pay, good faith, property,
+      economic freedom, procedural guarantees, free legal aid, independent
+      court, restriction test, federal supremacy, tax principles and tax cap,
+      binding federal law, access to the Federal Court (Arts. 7, 8, 9, 26, 27,
+      29, 30, 36, 49, 127, 128, 190, 191). Most guarantees escalate as
+      open-ended.
 
 ### Batch 5: cantonal (not started here)
 

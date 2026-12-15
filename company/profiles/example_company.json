@@ -39,6 +39,8 @@
     "filesRequested": true
   },
   "expectedAll": [
+    "BV-26-1", "BV-27-1", "BV-29-1", "BV-29-2", "BV-29-3", "BV-30-1", "BV-36-1",
+    "BV-49-1", "BV-127-1", "BV-128-1", "BV-190-1", "BV-191-1",
     "GLG-3-1", "GLG-3-2", "GLG-4-1", "GLG-13a-1", "GLG-13a-2", "GLG-13d-1", "GLG-13g-1",
     "VwVG-26-1", "VwVG-29-1", "VwVG-30-1", "VwVG-32-1", "VwVG-50-1", "VwVG-52-1",
     "VwVG-52-2", "VwVG-55-1", "VwVG-64-1",

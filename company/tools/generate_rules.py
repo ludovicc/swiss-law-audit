@@ -99,6 +99,10 @@ def cond_to_lean(d, subject: str) -> str:
         return expr
     if key == "not":
         return "Condition.not (%s)" % cond_to_lean(val, subject)
+    if key == "always":
+        if val is not True:
+            raise GenError("always takes true")
+        return "Condition.always"
     if key not in vocabulary(subject):
         raise GenError("condition %r is not available to a %s rule" % (key, subject))
     if key in COMPANY_BOOL or key in INDIVIDUAL_BOOL or key in PARTY_BOOL or key in STRUCT_BOOL:

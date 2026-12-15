@@ -15,6 +15,16 @@
         "CH00117"
       ]
     },
+    "101": {
+      "count": 2,
+      "byType": {
+        "ref_nonexistent_article": 2
+      },
+      "ids": [
+        "CH00112",
+        "CH00113"
+      ]
+    },
     "641.20": {
       "count": 2,
       "byType": {
