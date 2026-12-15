@@ -161,7 +161,10 @@ would be the wrong model. Resolved:
       restoration, oral hearing, public hearing, cash-expense advance, free
       legal aid, cost allocation and party compensation (Arts. 42, 46, 47, 50,
       57, 59, 63, 64, 66, 68).
-- [ ] ZPO 272: civil procedure deadlines, conciliation, evidence, costs.
+- [x] ZPO 272: right to be heard with file access and response time, lis
+      pendens, refiling after withdrawal, cost concepts, conciliation, claim
+      authorisation period, tenancy 30-day period, appeal deadline, new facts
+      and appeal court powers (Arts. 53, 62, 63, 95, 197, 209, 311, 317, 318).
 - [ ] BV 101: only the company-relevant guarantees (property, economic
       freedom, equal treatment, legal hearing), each as an open-ended rule
       that escalates.

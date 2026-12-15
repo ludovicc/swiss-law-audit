@@ -1,0 +1,78 @@
+{
+  "sr": "272",
+  "title": "Schweizerische Zivilprozessordnung",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/2010/262",
+  "lang": "de",
+  "version": "2026-07-01",
+  "sourceSha": "fe97ce8d73996ddeb6ee52bf5e4306797bfcddb24c265409b915f768b52b01f5",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20260701/de/xml/fedlex-data-admin-ch-eli-cc-2010-262-20260701-de-xml-4.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "53": {
+      "heading": "Rechtliches Gehör",
+      "text": "Art. 53Rechtliches Gehör 1 Die Parteien haben Anspruch auf rechtliches Gehör. 2 Insbesondere können sie die Akten einsehen und Kopien anfertigen lassen, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen. 3 Sie dürfen zu sämtlichen Eingaben der Gegenpartei Stellung nehmen. Das Gericht setzt ihnen dazu eine Frist von mindestens zehn Tagen an. Nach unbenutztem Ablauf der Frist wird Verzicht angenommen.",
+      "rules": [
+        "ZPO-53-1",
+        "ZPO-53-2",
+        "ZPO-53-3"
+      ]
+    },
+    "62": {
+      "heading": "Beginn der Rechtshängigkeit",
+      "text": "Art. 62Beginn der Rechtshängigkeit 1 Die Einreichung eines Schlichtungsgesuches, einer Klage, eines Gesuches oder eines gemeinsamen Scheidungsbegehrens begründet Rechtshängigkeit. 2 Der Eingang dieser Eingaben wird den Parteien bestätigt.",
+      "rules": [
+        "ZPO-62-1"
+      ]
+    },
+    "63": {
+      "heading": "Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart",
+      "text": "Art. 63Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart 1 Wird eine Eingabe, die mangels Zuständigkeit zurückgezogen oder auf die nicht eingetreten wurde, innert eines Monates seit dem Rückzug oder dem Nichteintretensentscheid bei der zuständigen Schlichtungsbehörde oder beim zuständigen Gericht neu eingereicht oder wird sie gemäss Artikel 143 Absatz 1bis weitergeleitet, so gilt als Zeitpunkt der Rechtshängigkeit das Datum der ersten Einreichung. 2 Gleiches gilt, wenn eine Klage nicht im richtigen Verfahren eingereicht wurde. 3 Vorbehalten bleiben die besonderen gesetzlichen Klagefristen nach dem SchKG.",
+      "rules": [
+        "ZPO-63-1"
+      ]
+    },
+    "95": {
+      "heading": "Begriffe",
+      "text": "Art. 95Begriffe 1 Prozesskosten sind:a. die Gerichtskosten; b. die Parteientschädigung. 2 Gerichtskosten sind:a. die Pauschalen für das Schlichtungsverfahren; b. die Pauschalen für den Entscheid (Entscheidgebühr); c. die Kosten der Beweisführung; d. die Kosten für die Übersetzung; e. die Kosten für die Vertretung des Kindes (Art. 299 und 300). 3 Als Parteientschädigung gilt:a. der Ersatz notwendiger Auslagen; b. die Kosten einer berufsmässigen Vertretung; c. in begründeten Fällen: eine angemessene Umtriebsentschädigung, wenn eine Partei nicht berufsmässig vertreten ist.",
+      "rules": [
+        "ZPO-95-1"
+      ]
+    },
+    "197": {
+      "heading": "Grundsatz",
+      "text": "Art. 197Grundsatz Dem Entscheidverfahren geht ein Schlichtungsversuch vor einer Schlichtungsbehörde voraus.",
+      "rules": [
+        "ZPO-197-1"
+      ]
+    },
+    "209": {
+      "heading": "Klagebewilligung",
+      "text": "Art. 209Klagebewilligung 1 Kommt es zu keiner Einigung, so hält die Schlichtungsbehörde dies im Protokoll fest und erteilt die Klagebewilligung:a. bei der Anfechtung von Miet- und Pachtzinserhöhungen: dem Vermieter oder Verpächter; b. in den übrigen Fällen: der klagenden Partei. 2 Die Klagebewilligung enthält:a. die Namen und Adressen der Parteien und allfälliger Vertretungen; b. das Rechtsbegehren der klagenden Partei mit Streitgegenstand und eine allfällige Widerklage; c. das Datum der Einleitung des Schlichtungsverfahrens; d. die Verfügung über die Kosten des Schlichtungsverfahrens; e. das Datum der Klagebewilligung; f. die Unterschrift der Schlichtungsbehörde. 3 Nach Eröffnung berechtigt die Klagebewilligung während dreier Monate zur Einreichung der Klage beim Gericht. 4 In Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht beträgt die Klagefrist 30 Tage.",
+      "rules": [
+        "ZPO-209-3",
+        "ZPO-209-4"
+      ]
+    },
+    "311": {
+      "heading": "Einreichen der Berufung",
+      "text": "Art. 311Einreichen der Berufung 1 Die Berufung ist bei der Rechtsmittelinstanz innert 30 Tagen seit Zustellung des begründeten Entscheides beziehungsweise seit der nachträglichen Zustellung der Entscheidbegründung (Art. 239) schriftlich und begründet einzureichen. 2 Der angefochtene Entscheid ist beizulegen.",
+      "rules": [
+        "ZPO-311-1"
+      ]
+    },
+    "317": {
+      "heading": "Neue Tatsachen, neue Beweismittel und Klageänderung",
+      "text": "Art. 317Neue Tatsachen, neue Beweismittel und Klageänderung 1 Neue Tatsachen und Beweismittel werden nur noch berücksichtigt, wenn sie:a. ohne Verzug vorgebracht werden; und b. trotz zumutbarer Sorgfalt nicht schon vor erster Instanz vorgebracht werden konnten. 1bis Hat die Rechtsmittelinstanz den Sachverhalt von Amtes wegen zu erforschen, so berücksichtigt sie neue Tatsachen und Beweismittel bis zur Urteilsberatung. 2 Eine Klageänderung ist nur noch zulässig, wenn:a. die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und b. sie auf neuen Tatsachen oder Beweismitteln beruht.",
+      "rules": [
+        "ZPO-317-1"
+      ]
+    },
+    "318": {
+      "heading": "Entscheid",
+      "text": "Art. 318Entscheid 1 Die Rechtsmittelinstanz kann:a. den angefochtenen Entscheid bestätigen; b. neu entscheiden; oder c. die Sache an die erste Instanz zurückweisen, wenn:1. ein wesentlicher Teil der Klage nicht beurteilt wurde, oder 2. der Sachverhalt in wesentlichen Teilen zu vervollständigen ist. 2 Für die Eröffnung und Begründung des Entscheides gilt Artikel 239 sinngemäss. 3 Trifft die Rechtsmittelinstanz einen neuen Entscheid, so entscheidet sie auch über die Prozesskosten des erstinstanzlichen Verfahrens.",
+      "rules": [
+        "ZPO-318-1"
+      ]
+    }
+  }
+}

@@ -108,15 +108,15 @@ needs it. Nothing in an act JSON can test a fact that the core does not define.
 
   Acts: nDSG (SR 235.1), OR (SR 220), ArG (SR 822.11), GlG (SR 151.1),
         MWSTG (SR 641.20), AHVG (SR 831.10), UVG (SR 832.20), GwG (SR 955.0),
-        VwVG (SR 172.021) and BGG (SR 173.110), each pinned to one Fedlex
-        version in sources.json
-  Rules: 149 over 105 articles: 88 for companies, 37 for individuals and
-        24 for the party role shared by both
+        VwVG (SR 172.021), BGG (SR 173.110) and ZPO (SR 272), each pinned to
+        one Fedlex version in sources.json
+  Rules: 161 over 114 articles: 88 for companies, 38 for individuals and
+        35 for the party role shared by both
   Profiles: three company profiles, three individual ones, each with a Facts
             view, plus a party role where procedure facts are set
   Existing engines registered: 5 (DBG, ELG, ZGB, StGB, BV), never re-encoded
-  Independent legal review: none yet; all ten acts are AI-checked only.
-  Measured cost: fetch of ten acts 14 s, full Lean build 3 s, all checks 6 s,
+  Independent legal review: none yet; all eleven acts are AI-checked only.
+  Measured cost: fetch of eleven acts 15 s, full Lean build 3 s, all checks 6 s,
   zero LLM calls in the pipeline.
 
 ## Readings recorded as assumptions
