@@ -18,10 +18,17 @@
     "discriminationVictim": false,
     "harassmentVictim": false,
     "applicationRejected": false,
-    "dismissalAfterComplaint": false
+    "dismissalAfterComplaint": false,
+    "hasRepresentative": false,
+    "rulingReceived": true,
+    "deadlineMissed": true,
+    "restorationRequested": true,
+    "filesRequested": true
   },
   "expectedAll": [
     "GLG-P-6-1",
+    "VwVG-11-1", "VwVG-24-1", "VwVG-24-2", "VwVG-26-1", "VwVG-29-1", "VwVG-30-1",
+    "VwVG-32-1", "VwVG-50-1", "VwVG-52-1", "VwVG-52-2", "VwVG-55-1", "VwVG-64-1",
     "OR-P-321a-1", "OR-P-321a-4", "OR-P-322-1", "OR-P-329a-2", "OR-P-335-2",
     "OR-P-336-1", "OR-P-341-1", "OR-P-329d-1", "OR-P-329d-2", "OR-P-330b-1",
     "OR-P-336d-1", "OR-P-337-1",

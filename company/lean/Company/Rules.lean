@@ -2,6 +2,7 @@
 -- Rebuild: python3 company/tools/fetch_act.py && python3 company/tools/generate_rules.py
 
 import Company.Acts.GlGRules
+import Company.Acts.VwvgRules
 import Company.Acts.OrCompanyRules
 import Company.Acts.NdsgRules
 import Company.Acts.MwstgRules
@@ -13,9 +14,9 @@ import Company.Acts.GwgRules
 namespace Company
 
 def allRules : List Rule :=
-  glGRules ++ orCompanyRules ++ ndsgRules ++ mwstgRules ++ arGRules ++ ahvgRules ++ uvgRules ++ gwgRules
+  glGRules ++ vwvgRules ++ orCompanyRules ++ ndsgRules ++ mwstgRules ++ arGRules ++ ahvgRules ++ uvgRules ++ gwgRules
 
 def allRegistries : List ActRegistry :=
-  [glGRegistry, orCompanyRegistry, ndsgRegistry, mwstgRegistry, arGRegistry, ahvgRegistry, uvgRegistry, gwgRegistry]
+  [glGRegistry, vwvgRegistry, orCompanyRegistry, ndsgRegistry, mwstgRegistry, arGRegistry, ahvgRegistry, uvgRegistry, gwgRegistry]
 
 end Company

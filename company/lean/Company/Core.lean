@@ -100,16 +100,30 @@ structure Individual where
   dismissalAfterComplaint : Bool := false
   deriving DecidableEq, Repr
 
-/-- One subject of guidance: a company, an individual, or both facts at once
-    (a sole proprietorship is a company and its owner an individual). -/
+/-- Procedure facts: a party role that a company and an individual can both
+    hold. Kept apart from the entity facts so a procedural rule never has to be
+    duplicated per entity type. -/
+structure Party where
+  hasRepresentative : Bool := false
+  rulingReceived : Bool := false
+  deadlineMissed : Bool := false
+  restorationRequested : Bool := false
+  filesRequested : Bool := false
+  deriving DecidableEq, Repr
+
+/-- One subject of guidance: a company, an individual, a party to a procedure,
+    or several of these facts at once. -/
 structure Facts where
   company : Option Company := none
   individual : Option Individual := none
+  party : Option Party := none
   deriving DecidableEq, Repr
 
 def companyFacts (c : Company) : Facts := { company := some c }
 
 def individualFacts (p : Individual) : Facts := { individual := some p }
+
+def partyFacts (p : Party) : Facts := { party := some p }
 
 /-- Evaluate a company predicate, false when no company facts are present. -/
 def inCompany (p : Company → Bool) (f : Facts) : Bool :=
@@ -121,6 +135,12 @@ def inCompany (p : Company → Bool) (f : Facts) : Bool :=
 def inIndividual (p : Individual → Bool) (f : Facts) : Bool :=
   match f.individual with
   | some i => p i
+  | none => false
+
+/-- Evaluate a party predicate, false when no party facts are present. -/
+def inParty (p : Party → Bool) (f : Facts) : Bool :=
+  match f.party with
+  | some x => p x
   | none => false
 
 /-- A condition over Facts. The constructors are the whole vocabulary: a rule
@@ -176,6 +196,12 @@ inductive Condition where
   | harassmentVictim
   | applicationRejected
   | dismissalAfterComplaint
+  | isParty
+  | hasRepresentative
+  | rulingReceived
+  | deadlineMissed
+  | restorationRequested
+  | filesRequested
   | and (a b : Condition)
   | or (a b : Condition)
   | not (a : Condition)
@@ -238,6 +264,12 @@ def Condition.holds : Condition → Facts → Bool
   | .harassmentVictim, f => inIndividual (fun p => p.harassmentVictim) f
   | .applicationRejected, f => inIndividual (fun p => p.applicationRejected) f
   | .dismissalAfterComplaint, f => inIndividual (fun p => p.dismissalAfterComplaint) f
+  | .isParty, f => f.party.isSome
+  | .hasRepresentative, f => inParty (fun p => p.hasRepresentative) f
+  | .rulingReceived, f => inParty (fun p => p.rulingReceived) f
+  | .deadlineMissed, f => inParty (fun p => p.deadlineMissed) f
+  | .restorationRequested, f => inParty (fun p => p.restorationRequested) f
+  | .filesRequested, f => inParty (fun p => p.filesRequested) f
   | .and a b, f => a.holds f && b.holds f
   | .or a b, f => a.holds f || b.holds f
   | .not a, f => !a.holds f
@@ -260,6 +292,10 @@ theorem company_atom_false_for_individual (p : Individual) :
 /-- An individual atom is false when only company facts are given. -/
 theorem individual_atom_false_for_company (c : Company) :
     Condition.employed.holds (companyFacts c) = false := rfl
+
+/-- A party atom is false when no party facts are given. -/
+theorem party_atom_false_for_company (c : Company) :
+    Condition.rulingReceived.holds (companyFacts c) = false := rfl
 
 /-- The exact meaning of a headcount threshold. -/
 theorem employeesAtLeast_iff (n : Nat) (c : Company) :
@@ -349,6 +385,7 @@ theorem holds_or_elim {a b : Condition} {f : Facts}
 inductive SubjectKind where
   | company
   | individual
+  | party
   deriving DecidableEq, Repr
 
 /-- The kind of norm a provision states. -/
@@ -429,6 +466,7 @@ def Rule.subjectPresent (r : Rule) (f : Facts) : Bool :=
   match r.subject with
   | .company => f.company.isSome
   | .individual => f.individual.isSome
+  | .party => f.party.isSome
 
 def Rule.applicable (r : Rule) (f : Facts) : Bool := r.subjectPresent f && r.appliesWhen.holds f
 

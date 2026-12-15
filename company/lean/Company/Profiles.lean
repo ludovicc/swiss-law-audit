@@ -36,6 +36,9 @@ def exampleCompany : Company :=
     acquiresForeignServices := true,
     importsGoods := false }
 
+def exampleCompanyFacts : Facts :=
+  { company := some exampleCompany, party := some { hasRepresentative := true, rulingReceived := true, deadlineMissed := false, restorationRequested := false, filesRequested := true } }
+
 def exampleEmployee : Individual :=
   { age := 32,
     employed := true,
@@ -53,6 +56,9 @@ def exampleEmployee : Individual :=
     harassmentVictim := false,
     applicationRejected := false,
     dismissalAfterComplaint := false }
+
+def exampleEmployeeFacts : Facts :=
+  { individual := some exampleEmployee, party := some { hasRepresentative := false, rulingReceived := true, deadlineMissed := true, restorationRequested := true, filesRequested := true } }
 
 def financialIntermediaryCompany : Company :=
   { legalForm := .corporation,
@@ -80,6 +86,9 @@ def financialIntermediaryCompany : Company :=
     suspiciousTransaction := true,
     unusualTransaction := true }
 
+def financialIntermediaryCompanyFacts : Facts :=
+  { company := some financialIntermediaryCompany }
+
 def harassedEmployee : Individual :=
   { age := 40,
     employed := true,
@@ -98,6 +107,9 @@ def harassedEmployee : Individual :=
     applicationRejected := false,
     dismissalAfterComplaint := false }
 
+def harassedEmployeeFacts : Facts :=
+  { individual := some harassedEmployee }
+
 def smallShop : Company :=
   { legalForm := .soleProprietorship,
     sector := .retail,
@@ -115,6 +127,9 @@ def smallShop : Company :=
     controlsOtherCompanies := false,
     hasAudit := false }
 
+def smallShopFacts : Facts :=
+  { company := some smallShop }
+
 def youngApprentice : Individual :=
   { age := 17,
     employed := true,
@@ -123,5 +138,8 @@ def youngApprentice : Individual :=
     automatedDecision := false,
     requestedAccess := false,
     yearsOfService := 1 }
+
+def youngApprenticeFacts : Facts :=
+  { individual := some youngApprentice }
 
 end Company

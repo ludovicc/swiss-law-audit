@@ -1,0 +1,84 @@
+{
+  "sr": "172.021",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/1969/737_757_755",
+  "lang": "de",
+  "version": "2022-07-01",
+  "sourceSha": "d8cd2e21deafd15414329ef564a685b630f4d18aef5488149ef459e61018e687",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/737_757_755/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1969-737_757_755-20220701-de-xml-15.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "11": {
+      "heading": "",
+      "text": "Art. 111 Auf jeder Stufe des Verfahrens kann die Partei sich, wenn sie nicht persönlich zu handeln hat, vertreten oder, soweit die Dringlichkeit einer amtlichen Untersuchung es nicht ausschliesst, verbeiständen lassen. 2 Die Behörde kann den Vertreter auffordern, sich durch schriftliche Vollmacht auszuweisen. 3 Solange die Partei die Vollmacht nicht widerruft, macht die Behörde ihre Mitteilungen an den Vertreter.",
+      "rules": [
+        "VwVG-11-1"
+      ]
+    },
+    "24": {
+      "heading": "",
+      "text": "Art. 241 Ist der Gesuchsteller oder sein Vertreter unverschuldeterweise abgehalten worden, binnen Frist zu handeln, so wird diese wieder hergestellt, sofern er unter Angabe des Grundes innert 30 Tagen nach Wegfall des Hindernisses darum ersucht und die versäumte Rechtshandlung nachholt; vorbehalten bleibt Artikel 32 Absatz 2. 2 Absatz 1 ist nicht anwendbar auf Fristen, die in Patentsachen gegenüber dem Eidgenössischen Institut für geistiges Eigentum zu wahren sind.",
+      "rules": [
+        "VwVG-24-1",
+        "VwVG-24-2"
+      ]
+    },
+    "26": {
+      "heading": "",
+      "text": "Art. 261 Die Partei oder ihr Vertreter hat Anspruch darauf, in ihrer Sache folgende Akten am Sitze der verfügenden oder einer durch diese zu bezeichnenden kantonalen Behörde einzusehen:a. Eingaben von Parteien und Vernehmlassungen von Behörden; b. alle als Beweismittel dienenden Aktenstücke; c. Niederschriften eröffneter Verfügungen. 1bis Die Behörde kann die Aktenstücke auf elektronischem Weg zur Einsichtnahme zustellen, wenn die Partei oder ihr Vertreter damit einverstanden ist. 2 Die verfügende Behörde kann eine Gebühr für die Einsichtnahme in die Akten einer erledigten Sache beziehen; der Bundesrat regelt die Bemessung der Gebühr.",
+      "rules": [
+        "VwVG-26-1"
+      ]
+    },
+    "29": {
+      "heading": "",
+      "text": "Art. 29Die Parteien haben Anspruch auf rechtliches Gehör.",
+      "rules": [
+        "VwVG-29-1"
+      ]
+    },
+    "30": {
+      "heading": "",
+      "text": "Art. 301 Die Behörde hört die Parteien an, bevor sie verfügt. 2 Sie braucht die Parteien nicht anzuhören vor:a. Zwischenverfügungen, die nicht selbständig durch Beschwerde anfechtbar sind; b. Verfügungen, die durch Einsprache anfechtbar sind; c. Verfügungen, in denen die Behörde den Begehren der Parteien voll entspricht; d. Vollstreckungsverfügungen; e. anderen Verfügungen in einem erstinstanzlichen Verfahren, wenn Gefahr im Verzuge ist, den Parteien die Beschwerde gegen die Verfügung zusteht und ihnen keine andere Bestimmung des Bundesrechts einen Anspruch auf vorgängige Anhörung gewährleistet.",
+      "rules": [
+        "VwVG-30-1"
+      ]
+    },
+    "32": {
+      "heading": "",
+      "text": "Art. 321 Die Behörde würdigt, bevor sie verfügt, alle erheblichen und rechtzeitigen Vorbringen der Parteien. 2 Verspätete Parteivorbringen, die ausschlaggebend erscheinen, kann sie trotz der Verspätung berücksichtigen.",
+      "rules": [
+        "VwVG-32-1"
+      ]
+    },
+    "50": {
+      "heading": "",
+      "text": "Art. 501 Die Beschwerde ist innerhalb von 30 Tagen nach Eröffnung der Verfügung einzureichen. 2 Gegen das unrechtmässige Verweigern oder Verzögern einer Verfügung kann jederzeit Beschwerde geführt werden.",
+      "rules": [
+        "VwVG-50-1"
+      ]
+    },
+    "52": {
+      "heading": "",
+      "text": "Art. 521 Die Beschwerdeschrift hat die Begehren, deren Begründung mit Angabe der Beweismittel und die Unterschrift des Beschwerdeführers oder seines Vertreters zu enthalten; die Ausfertigung der angefochtenen Verfügung und die als Beweismittel angerufenen Urkunden sind beizulegen, soweit der Beschwerdeführer sie in Händen hat. 2 Genügt die Beschwerde diesen Anforderungen nicht oder lassen die Begehren des Beschwerdeführers oder deren Begründung die nötige Klarheit vermissen und stellt sich die Beschwerde nicht als offensichtlich unzulässig heraus, so räumt die Beschwerdeinstanz dem Beschwerdeführer eine kurze Nachfrist zur Verbesserung ein. 3 Sie verbindet diese Nachfrist mit der Androhung, nach unbenutztem Fristablauf auf Grund der Akten zu entscheiden oder, wenn Begehren, Begründung oder Unterschrift fehlen, auf die Beschwerde nicht einzutreten.",
+      "rules": [
+        "VwVG-52-1",
+        "VwVG-52-2"
+      ]
+    },
+    "55": {
+      "heading": "",
+      "text": "Art. 551 Die Beschwerde hat aufschiebende Wirkung. 2 Hat die Verfügung nicht eine Geldleistung zum Gegenstand, so kann die Vorinstanz darin einer allfälligen Beschwerde die aufschiebende Wirkung entziehen; dieselbe Befugnis steht der Beschwerdeinstanz, ihrem Vorsitzenden oder dem Instruktionsrichter nach Einreichung der Beschwerde zu. 3 Die Beschwerdeinstanz, ihr Vorsitzender oder der Instruktionsrichter kann die von der Vorinstanz entzogene aufschiebende Wirkung wiederherstellen; über ein Begehren um Wiederherstellung der aufschiebenden Wirkung ist ohne Verzug zu entscheiden. 4 Wird die aufschiebende Wirkung willkürlich entzogen oder einem Begehren um Wiederherstellung der aufschiebenden Wirkung willkürlich nicht oder verspätet entsprochen, so haftet für den daraus erwachsenden Schaden die Körperschaft oder autonome Anstalt, in deren Namen die Behörde verfügt hat. 5 Vorbehalten bleiben die Bestimmungen anderer Bundesgesetze, nach denen eine Beschwerde keine aufschiebende Wirkung hat.",
+      "rules": [
+        "VwVG-55-1"
+      ]
+    },
+    "64": {
+      "heading": "",
+      "text": "Art. 641 Die Beschwerdeinstanz kann der ganz oder teilweise obsiegenden Partei von Amtes wegen oder auf Begehren eine Entschädigung für ihr erwachsene notwendige und verhältnismässig hohe Kosten zusprechen. 2 Die Entschädigung wird in der Entscheidungsformel beziffert und der Körperschaft oder autonomen Anstalt auferlegt, in deren Namen die Vorinstanz verfügt hat, soweit sie nicht einer unterliegenden Gegenpartei auferlegt werden kann. 3 Einer unterliegenden Gegenpartei kann sie je nach deren Leistungsfähigkeit auferlegt werden, wenn sich die Partei mit selbständigen Begehren am Verfahren beteiligt hat. 4 Die Körperschaft oder autonome Anstalt, in deren Namen die Vorinstanz verfügt hat, haftet für die einer unterliegenden Gegenpartei auferlegte Entschädigung, soweit sich diese als uneinbringlich herausstellt. 5 Der Bundesrat regelt die Bemessung der Entschädigung. Vorbehalten bleiben Artikel 16 Absatz 1 Buchstabe a des Verwaltungsgerichtsgesetzes vom 17. Juni 2005 und Artikel 73 des Strafbehördenorganisationsgesetzes vom 19. März 2010.",
+      "rules": [
+        "VwVG-64-1"
+      ]
+    }
+  }
+}
