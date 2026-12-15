@@ -146,7 +146,10 @@ together (AHVG with UVG, GlG with BehiG).
 - [x] KVG 832.10: compulsory insurance and its three-month deadline, free choice
       of insurer, benefits for illness, premiums, cost sharing (franchise plus
       10 percent) and cantonal premium reduction (Arts. 3, 4, 25, 61, 64, 65).
-- [ ] BVG 831.40: occupational pension, vesting, benefits.
+- [x] BVG 831.40: compulsory affiliation and the wage threshold, coordinated
+      salary, age credits, early and deferred retirement, retirement assets and
+      minimum interest, pension versus quarter lump sum (Arts. 2, 7, 8, 13, 15,
+      16, 37).
 
 ### Batch 4: procedure and constitutional frame
 

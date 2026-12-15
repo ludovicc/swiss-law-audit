@@ -26,7 +26,8 @@
     "importsGoods": false,
     "financialIntermediary": true,
     "suspiciousTransaction": true,
-    "unusualTransaction": true
+    "unusualTransaction": true,
+    "hasBvgLiableEmployees": true
   },
   "expectedAll": [
     "BV-26-1", "BV-27-1", "BV-36-1", "BV-49-1", "BV-127-1", "BV-128-1",
@@ -36,6 +37,7 @@
     "DSG-13-1", "MWSTG-10-1", "MWSTG-25-1", "MWSTG-26-1", "MWSTG-35-1",
     "MWSTG-37-1", "MWSTG-72-1", "ArG-9-45", "ArG-10-3", "ArG-12-2", "ArG-15-1",
     "AHVG-12-1", "AHVG-13-1", "AHVG-14-1", "AHVG-52-1", "AHVG-52-2",
+    "BVG-2-1", "BVG-7-1", "BVG-8-1", "BVG-16-1",
     "UVG-3-1", "UVG-3-2", "UVG-15-1", "UVG-15-2", "UVG-91-1", "UVG-91-2",
     "UVG-92-4", "GwG-3-1", "GwG-4-1", "GwG-6-1", "GwG-6-2", "GwG-7-1",
     "GwG-7-3", "GwG-8-1", "GwG-9-1", "GwG-10-2", "GwG-11-1"

@@ -77,6 +77,7 @@ structure Company where
   financialIntermediary : Bool := false
   suspiciousTransaction : Bool := false
   unusualTransaction : Bool := false
+  hasBvgLiableEmployees : Bool := false
   deriving DecidableEq, Repr
 
 /-- The individual facts the rules may depend on. One person in several roles
@@ -184,6 +185,7 @@ inductive Condition where
   | financialIntermediary
   | suspiciousTransaction
   | unusualTransaction
+  | hasBvgLiableEmployees
   | ageAtLeast (n : Nat)
   | employed
   | workIncapacity
@@ -256,6 +258,7 @@ def Condition.holds : Condition → Facts → Bool
   | .financialIntermediary, f => inCompany (fun c => c.financialIntermediary) f
   | .suspiciousTransaction, f => inCompany (fun c => c.suspiciousTransaction) f
   | .unusualTransaction, f => inCompany (fun c => c.unusualTransaction) f
+  | .hasBvgLiableEmployees, f => inCompany (fun c => c.hasBvgLiableEmployees) f
   | .ageAtLeast n, f => inIndividual (fun p => decide (n ≤ p.age)) f
   | .employed, f => inIndividual (fun p => p.employed) f
   | .workIncapacity, f => inIndividual (fun p => p.workIncapacity) f

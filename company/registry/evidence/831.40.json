@@ -1,0 +1,62 @@
+{
+  "sr": "831.40",
+  "title": "Bundesgesetz",
+  "eli": "https://www.fedlex.admin.ch/eli/cc/1983/797_797_797",
+  "lang": "de",
+  "version": "2025-01-01",
+  "sourceSha": "84ca9774ceb0186d9088e62466d93c787c0e3187b524c041d279044255e5e0d9",
+  "sourceUrl": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20250101-de-xml-13.xml",
+  "note": "Normalised official German text of every article cited by a rule. Quote checks run offline against this file; registry/sources.json records the XML hash it was extracted from.",
+  "articles": {
+    "2": {
+      "heading": "Obligatorische Versicherung der Arbeitnehmer und der Arbeitslosen",
+      "text": "Art. 2Obligatorische Versicherung der Arbeitnehmer und der Arbeitslosen 1 Arbeitnehmer, die das 17. Altersjahr überschritten haben und bei einem Arbeitgeber einen Jahreslohn von mehr als 22 680 Franken beziehen (Art. 7), unterstehen der obligatorischen Versicherung. 2 Ist der Arbeitnehmer weniger als ein Jahr lang bei einem Arbeitgeber beschäftigt, so gilt als Jahreslohn der Lohn, den er bei ganzjähriger Beschäftigung erzielen würde. 3 Bezüger von Taggeldern der Arbeitslosenversicherung unterstehen für die Risiken Tod und Invalidität der obligatorischen Versicherung. 4 Der Bundesrat regelt die Versicherungspflicht für Arbeitnehmer in Berufen mit häufig wechselnden oder befristeten Anstellungen. Er bestimmt, welche Arbeitnehmer aus besonderen Gründen nicht der obligatorischen Versicherung unterstellt sind.",
+      "rules": [
+        "BVG-2-1"
+      ]
+    },
+    "7": {
+      "heading": "Mindestlohn und Alter",
+      "text": "Art. 7Mindestlohn und Alter 1 Arbeitnehmer, die bei einem Arbeitgeber einen Jahreslohn von mehr als 22 680 Franken beziehen, unterstehen ab 1. Januar nach Vollendung des 17. Altersjahres für die Risiken Tod und Invalidität, ab 1. Januar nach Vollendung des 24. Altersjahres auch für das Alter der obligatorischen Versicherung. 2 Dieser Lohn entspricht dem massgebenden Lohn nach dem Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung (AHVG). Der Bundesrat kann Abweichungen zulassen.",
+      "rules": [
+        "BVG-7-1"
+      ]
+    },
+    "8": {
+      "heading": "Koordinierter Lohn",
+      "text": "Art. 8Koordinierter Lohn 1 Zu versichern ist der Teil des Jahreslohnes von 26 460 bis und mit 90 720 Franken. Dieser Teil wird koordinierter Lohn genannt. 2 Beträgt der koordinierte Lohn weniger als 3780 Franken im Jahr, so muss er auf diesen Betrag aufgerundet werden. 3 Sinkt der Jahreslohn vorübergehend wegen Krankheit, Unfall, Arbeitslosigkeit, Elternschaft, Adoption oder aus ähnlichen Gründen, so behält der bisherige koordinierte Lohn mindestens so lange Gültigkeit, als die Lohnfortzahlungspflicht des Arbeitgebers nach Artikel 324a des Obligationenrechts (OR) bestehen würde oder ein Mutterschaftsurlaub nach Artikel 329f OR, ein Urlaub des andern Elternteils nach den Artikeln 329g und 329gbis OR, ein Betreuungsurlaub nach Artikel 329i OR oder ein Adoptionsurlaub nach Artikel 329j OR dauert. Die versicherte Person kann jedoch die Herabsetzung des koordinierten Lohnes verlangen.",
+      "rules": [
+        "BVG-8-1"
+      ]
+    },
+    "13": {
+      "heading": "Referenzalter, Alter für den Vorbezug und den Aufschub",
+      "text": "Art. 13Referenzalter, Alter für den Vorbezug und den Aufschub 1 Das Referenzalter der beruflichen Vorsorge entspricht dem Referenzalter nach Artikel 21 Absatz 1 AHVG. 2 Die versicherte Person kann die Altersleistung ab dem vollendeten 63. Altersjahr vorbeziehen und bis zur Vollendung des 70. Altersjahres aufschieben. 3 Die Vorsorgeeinrichtungen können innerhalb der in Artikel 1 Absatz 3 festgelegten Grenzen ein tieferes Alter für den Leistungsbezug vorsehen.",
+      "rules": [
+        "BVG-13-2"
+      ]
+    },
+    "15": {
+      "heading": "Altersguthaben",
+      "text": "Art. 15Altersguthaben 1 Das Altersguthaben besteht aus:a. den Altersgutschriften samt Zinsen für die Zeit, während der der Versicherte der Vorsorgeeinrichtung angehört hat, oder längstens bis zum Erreichen des Referenzalters; b. den Altersguthaben samt Zinsen, die von den vorhergehenden Einrichtungen überwiesen und dem Versicherten gutgeschrieben worden sind; c. den Rückzahlungen von Vorbezügen nach Artikel 30d Absatz 6; d. den Beträgen, die im Rahmen eines Vorsorgeausgleichs nach Artikel 22c Absatz 2 FZG überwiesen und gutgeschrieben worden sind; e. den Beträgen, die im Rahmen eines Wiedereinkaufs nach Artikel 22d Absatz 1 FZG gutgeschrieben worden sind. 2 Der Bundesrat legt den Mindestzins fest. Dabei berücksichtigt er die Entwicklung der Rendite marktgängiger Anlagen, insbesondere der Bundesobligationen, sowie zusätzlich der Aktien, Anleihen und Liegenschaften. 3 Der Bundesrat überprüft den Mindestzinssatz mindestens alle zwei Jahre. Er konsultiert dabei die Eidgenössische Kommission für berufliche Vorsorge und die Sozialpartner. 4 Er regelt die Festlegung des Anteils des Altersguthabens am gesamten Vorsorgeguthaben in Fällen, in denen dieser Anteil nicht mehr ermittelt werden kann.",
+      "rules": [
+        "BVG-15-1"
+      ]
+    },
+    "16": {
+      "heading": "Altersgutschriften",
+      "text": "Art. 16Altersgutschriften Die Altersgutschriften werden jährlich in Prozenten des koordinierten Lohnes berechnet. Dabei gelten folgende Ansätze: Altersjahr Ansatz in Prozenten des koordinierten Lohnes 25–34 7 35–44 10 45–54 15 55–65 18",
+      "rules": [
+        "BVG-16-1"
+      ]
+    },
+    "37": {
+      "heading": "Form der Leistungen",
+      "text": "Art. 37Form der Leistungen 1 Alters-, Hinterlassenen- und Invalidenleistungen werden in der Regel als Rente ausgerichtet. 2 Die versicherte Person kann verlangen, dass ihr ein Viertel ihres Altersguthabens, das für die Berechnung der tatsächlich bezogenen Altersleistungen (Art. 13–13b) massgebend ist, als einmalige Kapitalabfindung ausgerichtet wird. 3 Die Vorsorgeeinrichtung kann an Stelle der Rente eine Kapitalabfindung ausrichten, wenn die Alters- oder die Invalidenrente weniger als 10 Prozent, die Witwen- oder Witwerrente weniger als 6 Prozent oder die Waisenrente weniger als 2 Prozent der Mindestaltersrente der AHV beträgt. 4 Die Vorsorgeeinrichtung kann in ihrem Reglement vorsehen, dass:a. die Anspruchsberechtigten eine Kapitalabfindung an Stelle einer Alters-, Hinterlassenen- oder Invalidenrente wählen können; b. die Anspruchsberechtigten eine bestimmte Frist für die Geltendmachung der Kapitalabfindung einhalten müssen. 5 …",
+      "rules": [
+        "BVG-37-1",
+        "BVG-37-2"
+      ]
+    }
+  }
+}

@@ -34,7 +34,8 @@ def exampleCompany : Company :=
     issuesInvoices := true,
     hasInputTax := true,
     acquiresForeignServices := true,
-    importsGoods := false }
+    importsGoods := false,
+    hasBvgLiableEmployees := true }
 
 def exampleCompanyFacts : Facts :=
   { company := some exampleCompany, party := some { hasRepresentative := true, rulingReceived := true, deadlineMissed := false, restorationRequested := false, filesRequested := true } }
@@ -84,7 +85,8 @@ def financialIntermediaryCompany : Company :=
     importsGoods := false,
     financialIntermediary := true,
     suspiciousTransaction := true,
-    unusualTransaction := true }
+    unusualTransaction := true,
+    hasBvgLiableEmployees := true }
 
 def financialIntermediaryCompanyFacts : Facts :=
   { company := some financialIntermediaryCompany }

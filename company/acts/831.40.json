@@ -1,0 +1,110 @@
+{
+  "sr": "831.40",
+  "module": "Bvg",
+  "shortTitle": "BVG",
+  "longTitle": "Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge",
+  "whyCompanyRelevant": "Every employer with employees subject to AHV: pension fund affiliation, contributions, vested benefits.",
+  "articles": {
+    "2": "covered",
+    "7": "covered",
+    "8": "covered",
+    "13": "covered",
+    "15": "covered",
+    "16": "covered",
+    "37": "covered"
+  },
+  "rules": [
+    {
+      "id": "BVG-2-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Employees over 17 with an annual wage above CHF 22,680 are subject to compulsory occupational pension insurance.",
+      "article": "2",
+      "paragraph": "1",
+      "quote": "Arbeitnehmer, die das 17. Altersjahr überschritten haben und bei einem Arbeitgeber einen Jahreslohn von mehr als 22 680 Franken beziehen (Art. 7), unterstehen der obligatorischen Versicherung.",
+      "appliesWhen": {"hasBvgLiableEmployees": true},
+      "requirement": {"action": "affiliate with a pension fund and register each liable employee" }
+    },
+    {
+      "id": "BVG-7-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Death and disability cover starts on 1 January after 17, retirement savings on 1 January after 24, for wages above CHF 22,680.",
+      "article": "7",
+      "paragraph": "1",
+      "quote": "unterstehen ab 1. Januar nach Vollendung des 17. Altersjahres für die Risiken Tod und Invalidität",
+      "appliesWhen": {"hasBvgLiableEmployees": true},
+      "requirement": {"calculation": "risks death/disability from Jan 1 after 17, age from Jan 1 after 24, wage more than 22,680"}
+    },
+    {
+      "id": "BVG-8-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "The insured part of the wage is CHF 26,460 to 90,720, the coordinated salary, rounded up to at least CHF 3,780.",
+      "article": "8",
+      "paragraph": "1",
+      "quote": "Zu versichern ist der Teil des Jahreslohnes von 26 460 bis und mit 90 720 Franken. Dieser Teil wird koordinierter Lohn genannt.",
+      "appliesWhen": {"hasBvgLiableEmployees": true},
+      "requirement": {"calculation": "coordinated salary = clamp(wage, 26,460, 90,720), minimum 3,780"}
+    },
+    {
+      "id": "BVG-16-1",
+      "kind": "duty",
+      "actor": "employer",
+      "statement": "Age credits are a yearly percentage of the coordinated salary, rising with age.",
+      "article": "16",
+      "paragraph": "1",
+      "quote": "Die Altersgutschriften werden jährlich in Prozenten des koordinierten Lohnes berechnet.",
+      "appliesWhen": {"hasBvgLiableEmployees": true},
+      "requirement": {"calculation": "age credits 7 percent (25-34), 10 (35-44), 15 (45-54), 18 (55-65)"}
+    },
+    {
+      "id": "BVG-13-2",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "You can draw the retirement benefit from age 63 and defer it until age 70.",
+      "article": "13",
+      "paragraph": "2",
+      "quote": "Die versicherte Person kann die Altersleistung ab dem vollendeten 63. Altersjahr vorbeziehen und bis zur Vollendung des 70. Altersjahres aufschieben.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "ask the pension fund for the early or deferred draw terms" }
+    },
+    {
+      "id": "BVG-15-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "Your retirement assets consist of the age credits with interest; the Federal Council sets a minimum interest rate.",
+      "article": "15",
+      "paragraph": "2",
+      "quote": "Der Bundesrat legt den Mindestzins fest.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "check the annual statement for the credited interest and the retirement assets" }
+    },
+    {
+      "id": "BVG-37-1",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "Retirement, survivor and disability benefits are as a rule paid as a pension.",
+      "article": "37",
+      "paragraph": "1",
+      "quote": "Alters-, Hinterlassenen- und Invalidenleistungen werden in der Regel als Rente ausgerichtet.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "compare the pension with the lump-sum option before retiring" }
+    },
+    {
+      "id": "BVG-37-2",
+      "subject": "individual",
+      "kind": "power",
+      "actor": "insured person",
+      "statement": "You can ask that a quarter of your retirement assets be paid as a lump sum.",
+      "article": "37",
+      "paragraph": "2",
+      "quote": "Die versicherte Person kann verlangen, dass ihr ein Viertel ihres Altersguthabens, das für die Berechnung der tatsächlich bezogenen Altersleistungen (Art. 13–13b) massgebend ist, als einmalige Kapitalabfindung ausgerichtet wird.",
+      "appliesWhen": {"employed": true},
+      "requirement": {"action": "request the quarter lump sum in time; tax consequences follow" }
+    }
+  ]
+}

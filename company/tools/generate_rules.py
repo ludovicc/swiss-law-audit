@@ -39,6 +39,7 @@ COMPANY_BOOL = [
     "nightWork", "continuousOperation", "payEquityExempt", "payEquityEstablished",
     "vatRegistered", "issuesInvoices", "hasInputTax", "acquiresForeignServices", "importsGoods",
     "financialIntermediary", "suspiciousTransaction", "unusualTransaction",
+    "hasBvgLiableEmployees",
 ]
 COMPANY_NAT = ["employeesAtLeast", "turnoverAtLeast"]
 COMPANY_ENUM = {"legalFormIs", "sectorIs"}
